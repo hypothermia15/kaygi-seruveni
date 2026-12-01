@@ -6,7 +6,7 @@ Game.WORDS_HEIGHT_BOTTOM = 205;
 sfx("cheers");
 ```
 
-r: Cheers!
+r: Şerefe!
 
 ```
 publish("act3",["roofhunter",1]);
@@ -23,41 +23,41 @@ publish("act3",["roofhunter",3]);
 publish("act3",["roofhong",3]);
 ```
 
-h2: *Ah* that hits the spot.
+h2: *Ah,* tam isabet!
 
 ```
 publish("act3",["roofhunter",2]);
 publish("act3",["roofhong",2]);
 ```
 
-r: You know, kid...
+r: Biliyor musun ufaklık...
 
 ```
 publish("act3",["roofhunter",3]);
 publish("act3",["roofhong",6]);
 ```
 
-h2: Specifically, the spots hit are my left and right amygdala.
+h2: Daha doğrusu, tam sol ve sağ amigdalama isabet etti.
 
 ```
 publish("act3",["roofhunter",8]);
 publish("act3",["roofhong",5]);
 ```
 
-r: You remind me of myself when I was younger. Back when I was tormented by the animal in my head.
+r: Bana gençliğimi hatırlatıyorsun. Kafamdaki hayvanın bana işkence ettiği günleri.
 
 ```
 publish("act3",["roofhunter",9]);
 publish("act3",["roofhong",2]);
 ```
 
-r: I'm so grateful I can pay it forward, and help you kill the beast the way I killed mine.
+r: Bu iyiliği devredebilmek harika; benimkini öldürdüğüm gibi senin canavarını da yok etmene yardım edeceğim.
 
 ```
 publish("act3",["roofhunter",2]);
 ```
 
-r: Hey, quick question: truth or da--
+r: Hey, hızlı bir soru: doğruluk mu cesa--
 
 ```
 publish("act3",["roofhunter",3]);
@@ -65,7 +65,7 @@ publish("act3",["roofhong",7]);
 publish("act3-alpha", ["dizzyhong",0]);
 ```
 
-h2: DARE!
+h2: CESARET!
 
 ```
 publish("act3-alpha", ["dizzyhong",1]);
@@ -73,14 +73,14 @@ publish("act3",["roofhunter",10]);
 publish("act3",["roofhong",2]);
 ```
 
-r: Haha! Good.
+r: Haha! Güzel.
 
 ```
 publish("act3",["roofhunter",21]);
 publish("act3",["roofhong",4]);
 ```
 
-r: Ok. You see that baby-blue swimming pool down there?
+r: Tamam. Aşağıdaki o bebek mavisi yüzme havuzunu görüyor musun?
 
 ```
 publish("act3-alpha", ["dizzyhong",0]);
@@ -88,14 +88,14 @@ publish("act3",["roofhunter",11]);
 publish("act3",["roofhong",9]);
 ```
 
-h2: Yeah? Six floors down?
+h2: Evet? Altı kat aşağıdakini mi?
 
 ```
 publish("act3",["roofhunter",10]);
 publish("act3",["roofhong",8]);
 ```
 
-r: Jump in.
+r: Atla.
 
 ```
 publish("act3",["roofhunter",11]);
@@ -108,39 +108,39 @@ h2: ...
 publish("act3",["roofhong",11]);
 ```
 
-h2: Wait, what?
+h2: Bir dakika, ne?
 
 ```
 publish("act3",["roofhong",10]);
 publish("act3",["roofhunter",2]);
 ```
 
-r: The animal's started whining, hasn't it?
+r: Hayvan sızlanmaya başladı bile, değil mi?
 
 ```
 publish("act3",["roofhunter",23]);
 ```
 
-r: *Oh nooooo it's dangerous, don't do iiiiit.*
+r: *Ay hayıııır çok tehlikeli, sakın yapmaaaa.*
 
 ```
 publish("act3",["roofhunter",22]);
 ```
 
-r: But that's exactly why we need death-defying thrills! Party hard! Carpe diem! Snort coke off a hooker's ^ass^, #YOLO!
+r: Ama tam da bu yüzden ölüme meydan okuyan heyecanlar lazım! Çılgınca parti! Carpe diem! Sabaha kadar ^dağıt^, #YOLO!
 
 ```
 publish("act3",["roofhunter",10]);
 ```
 
-r: Show that animal we don't give two *^dick^s* about its ^bitch^ing! Jump in.
+r: O hayvana zırlamalarını *^zerre^* umursamadığımızı göster! Atla.
 
 ```
 publish("act3",["roofhunter",11]);
 publish("act3",["roofhong",13]);
 ```
 
-h2: Uh, but sometimes, um... fear has a point...
+h2: Şey, ama bazen, hani... korkunun da bir bildiği vardır...
 
 ```
 publish("act3",["roofhunter",5]);
@@ -156,43 +156,43 @@ publish("act3",["roofhunter",6]);
 publish("act3",["dd",1]);
 ```
 
-r: I'm sorry, did you fall for that McMindfulness propaganda that claims feeling bad is *good?*
+r: Pardon da, kötü hissetmenin *iyi* olduğunu savunan o "McFarkındalık" propagandasına mı kandın?
 
 ```
 publish("act3",["roofhunter",17]);
 ```
 
-r: The ^assholes^ who run this world give the rest of *us* anxiety and depression,
+r: Bu dünyayı yöneten ^alçaklar^ geri kalan *bizlere* kaygı ve depresyon yüklüyor,
 
 ```
 publish("act3",["roofhunter",18]);
 ```
 
-r: Then make TED Talks to tell us to "accept" being ^fucked^ over, and "embrace" that sadistic demon in our heads!
+r: Sonra da TED konuşmalarıyla ^canımıza okunmasını^ "kabullenmemizi", kafamızdaki o sadist iblisi "kucaklamamızı" söylüyorlar!
 
 ```
 publish("act3",["roofhunter",6]);
 ```
 
-r: Kid, I know that *you* know that animal *hurts* people like us. It *tortures* people like us.
+r: Ufaklık, o hayvanın bizim gibilerin canını *yaktığını* *sen* de biliyorsun. Bize *işkence* ediyor.
 
 ```
 publish("act3",["roofhunter",19]);
 ```
 
-r: It's not our friend. It's a rabid beast, which either needs to be *tranquilized*,
+r: O bizim dostumuz değil. Kuduz bir canavar; ya *uyuşturulması* gerekir,
 
 ```
 publish("act3",["roofhunter",20]);
 ```
 
-r: Or have a *bullet put in its skull*.
+r: Ya da *kafasına bir kurşun sıkılması*.
 
 ```
 publish("act3",["roofhunter",27]);
 ```
 
-r: Otherwise, you're going to let it win.
+r: Yoksa onun kazanmasına izin vermiş olursun.
 
 ```
 publish("act3",["roofhunter",31]);
@@ -200,7 +200,7 @@ publish("act3",["roofhong",14]);
 publish("act3",["dd",2]);
 ```
 
-h2: No. You're wrong.
+h2: Hayır. Yanılıyorsun.
 
 ```
 publish("act3",["roofhunter",13]);
@@ -210,7 +210,7 @@ music('battle_dark', {volume:1.0}, function(){
 });
 ```
 
-h2: I'm not going to let it win.
+h2: Kazanmasına izin vermeyeceğim.
 
 ```
 publish("act3",["roofhunter",25]);
@@ -219,7 +219,7 @@ publish("act3-alpha", ["transition",1]);
 publish("act3",["dd",6]);
 ```
 
-r: ^Fuck^ yeah! I believe in you, babe! Kill it! <3
+r: ^Helal^ be! Sana inanıyorum canım! Gebert onu! <3
 
 (#act3a)
 
@@ -240,13 +240,13 @@ _.act3_bb_body = 1;
 publish("hp_show");
 ```
 
-b: no no no no no no
+b: hayır hayır hayır hayır hayır
 
-n: THIS CHAPTER HAS TWO POSSIBLE ENDINGS. ONE IS *VERY, VERY BAD.*
+n: BU BÖLÜMÜN İKİ OLASI SONU VAR. BİRİ *ÇOK, AMA ÇOK KÖTÜ.*
 
-b: NO NO NO NO NO NO NO NO NO NO NO NO NO NO
+b: HAYIR HAYIR HAYIR HAYIR HAYIR HAYIR HAYIR HAYIR
 
-n: CHOOSE WISELY. PROTECT YOUR HUMAN
+n: AKILLICA SEÇ. İNSANINI KORU
 
 `bb({ eyes:"oh_crap", mouth:"normal_talk", MOUTH_LOCK:true });`
 
@@ -254,24 +254,24 @@ b: AAAAAAAAAAAAAAAAAA
 
 `bb({ mouth:"normal" });`
 
-n: GOOD LUCK
+n: İYİ ŞANSLAR
 
 ```
 Game.clearText();
 bb({ eyes:"start" });
 ```
 
-[Human, you could actually DIE here!](#act3a_harm) `Game.OVERRIDE_CHOICE_LINE=true`
+[İnsan, burada gerçekten ÖLEBİLİRSİN!](#act3a_harm) `Game.OVERRIDE_CHOICE_LINE=true`
 
-[This is stupid and self-destructive!](#act3a_bad) `Game.OVERRIDE_CHOICE_LINE=true`
+[Bu aptalca ve kendini mahvetmek!](#act3a_bad) `Game.OVERRIDE_CHOICE_LINE=true`
 
-[These sickos aren't really your friends!](#act3a_alone) `Game.OVERRIDE_CHOICE_LINE=true`
+[Bu kaçıklar senin gerçek dostun değil!](#act3a_alone) `Game.OVERRIDE_CHOICE_LINE=true`
 
 # act3a_harm
 
 `bb({ MOUTH_LOCK:true, mouth:"normal_talk" });`
 
-b: H--
+b: İ--
 
 (#act3a_after)
 
@@ -279,7 +279,7 @@ b: H--
 
 `bb({ MOUTH_LOCK:true, mouth:"normal_talk" });`
 
-b: T--
+b: B--
 
 (#act3a_after)
 
@@ -287,7 +287,7 @@ b: T--
 
 `bb({ MOUTH_LOCK:true, mouth:"normal_talk" });`
 
-b: T--
+b: B--
 
 (#act3a_after)
 
@@ -307,9 +307,9 @@ hong({ body:"normal" });
 bb({ body:"normal_"+_.act3_bb_body, mouth:"normal", eyes:"normal" });
 ```
 
-h: You know, I might've believed you... if you hadn't tried that a zillion times before.
+h: Biliyor musun, sana inanabilirdim... tabii bunu daha önce milyon kez denememiş olsaydın.
 
-h: You're the wolf who cried wolf.
+h: Sen yalancı çobanlık yapan kurtsun.
 
 ```
 bb({ eyes:"sad" });
@@ -354,43 +354,43 @@ hong({ body:"normal" });
 bb({ body:"normal_"+_.act3_bb_body, mouth:"normal", eyes:"normal" });
 ```
 
-h: You tried that too.
+h: Bunu da denemiştin.
 
-b: human, please...
+b: insan, lütfen...
 
 `hong({ eyes:"look_right" });`
 
-h: Oh I'm *sorry* Big Pharma doesn't approve of my self-medication.
+h: Ay *kusura bakma*, İlaç Tekelleri kendi kendimi tedavi etmemi onaylamıyormuş.
 
-h: Look ^asshole^, we *all* have a way of shutting you the ^fuck^ up.
+h: Bak ^sersem^, *hepimizin* ^lanet^ sesini kesmenin bir yolu var.
 
 `hong({ body:"look_up", eyes:"look_up" });`
 
-h: Some people throw themselves into work.
+h: Bazıları kendini işe atar.
 
 `hong({ body:"look_down", eyes:"look_down" });`
 
-h: Some people throw themselves into sex, drugs, and refreshing their Facebook feed.
+h: Bazıları kendini sekse, uyuşturucuya ve Facebook akışını yenilemeye atar.
 
 `hong({ body:"normal", eyes:"look_right" });`
 
-h: Some people throw themselves into other people. 
+h: Bazıları kendini başka insanlara atar.
 
 `hong({ eyes:"angry" });`
 
-h: I'm going to throw myself into that swimming pool.
+h: Ben de kendimi şu yüzme havuzuna atacağım.
 
-[You're drunk and it's SIX FLOORS DOWN](#act3_bad_1_harm)
+[Sarhoşsun ve burası ALTI KAT YÜKSEKLİKTE](#act3_bad_1_harm)
 
-[Dang it, this is the thanks I get?!](#act3_bad_1_insult) `bb({eyes:"angry"});`
+[Kahretsin, teşekkürün bu mu yani?!](#act3_bad_1_insult) `bb({eyes:"angry"});`
 
-[Okay, I admit it. I messed up.](#act3_good_1) `bb({mouth:"sorry", eyes:"sorry_down"});`
+[Tamam, kabul ediyorum. Çuvalladım.](#act3_good_1) `bb({mouth:"sorry", eyes:"sorry_down"});`
 
 # act3_bad_1_harm
 
-b: Even if you land in the water, the surface tension will crack your ribs and give you a concussion *at the least!*
+b: Suya düşsen bile yüzey gerilimi kaburgalarını kırar, *en hafifinden* beyin sarsıntısı geçirirsin!
 
-h: Eh.
+h: Hıh.
 
 ```
 hong({body:"drink"});
@@ -406,7 +406,7 @@ hong({ body:"normal", mouth:"angry", eyes:"angry" });
 bb({ body:"normal_"+_.act3_bb_body, mouth:"normal", eyes:"normal" });
 ```
 
-h: I saw a Russian guy do this on YouTube once.
+h: Bir keresinde YouTube'da Rus bir adamın bunu yaptığını görmüştüm.
 
 (#act3_bad_2)
 
@@ -414,13 +414,13 @@ h: I saw a Russian guy do this on YouTube once.
 
 `hong({ eyes:"look_right" });`
 
-h: I- Excuse me, the *thanks?*
+h: B- Pardon da, *teşekkür* mü?
 
 `bb({ eyes:"angry" });`
 
-b: This is exactly why I *exist!* Because humans can't be trusted to protect themselves!
+b: Tam da bu yüzden *varım!* Çünkü insanlar kendini korumaya gelince hiç güvenilmez!
 
-b: I've been trying to protect your stupid butt all my life and now you're just going t--
+b: Ömrüm boyunca senin o aptal paçanı kurtarmaya çalıştım, şimdi ise gidip--
 
 ```
 hong({body:"drink"});
@@ -457,26 +457,26 @@ bb({ eyes:"sorry"});
 hong({ body:"yell_1", mouth:"yell", eyes:"blank" });
 ```
 
-h: Oh WOW is that the biggest *^fuck^ing* understatement of the century!
+h: Vay CANINA, "çuvalladım" demek de yüzyılın en *^cılız^* itirafı oldu herhâlde!
 
 `hong({ body:"yell_2" });`
 
-h: Yeah, you rotting pile of blood-coated ^shit^! You messed the ^fuck^ up!
+h: Evet, seni kana bulanmış ^pislik^ yığını! Hem de ^fena hâlde^ çuvalladın!
 
 `hong({ body:"normal", mouth:"angry", eyes:"angry" });`
 
-h: Any other remarks, Captain Obvious?
+h: Başka bir tespitin var mı, Kaptan Malum?
 
-[But revenge on me isn't the answer!](#act3_good_1_fail_revenge) `bb({ body:"normal_"+_.act3_bb_body, mouth:"normal", eyes:"normal" });`
+[Ama benden intikam almak çözüm değil!](#act3_good_1_fail_revenge) `bb({ body:"normal_"+_.act3_bb_body, mouth:"normal", eyes:"normal" });`
 
-[But this time I'm *actually* right!](#act3_good_1_fail_harm) `bb({ body:"normal_"+_.act3_bb_body, mouth:"normal", eyes:"normal" });`
+[Ama bu sefer *gerçekten* haklıyım!](#act3_good_1_fail_harm) `bb({ body:"normal_"+_.act3_bb_body, mouth:"normal", eyes:"normal" });`
 
-[I've hurt you.](#act3_good_2a)
+[Canını yaktım.](#act3_good_2a)
 
 
 # act3_good_1_fail_revenge
 
-b: You need to have a healthier relationship with your emotions, rather than drown them wi--
+b: Duygularınla daha sağlıklı bir ilişki kurmalısın, onları içkiyle boğmak yeri--
 
 ```
 hong({body:"drink"});
@@ -498,7 +498,7 @@ bb({ body:"normal_"+_.act3_bb_body, mouth:"normal", eyes:"normal" });
 
 # act3_good_1_fail_harm
 
-b: So please, put the bottle down and let's--
+b: Lütfen o şişeyi bırak da gel--
 
 ```
 hong({body:"drink"});
@@ -523,24 +523,24 @@ bb({ body:"normal_"+_.act3_bb_body, mouth:"normal", eyes:"normal" });
 
 `bb({ eyes:"sad" });`
 
-b: please... don't...
+b: lütfen... yapma...
 
-h: Your energy bar's looking awfully low there, wolf.
+h: Enerji çubuğun fena hâlde azalmış görünüyor, kurt.
 
-h: If I were you, I'd choose your next words very carefully.
+h: Senin yerinde olsam, bundan sonraki sözlerimi çok dikkatli seçerdim.
 
 `bb({ eyes:"normal" });`
 
-[Fine. I'm done protecting you.](#act3_bad_2_jump) `bb({ mouth:"ignore", eyes:"ignore" });`
+[Peki. Artık seni korumuyorum.](#act3_bad_2_jump) `bb({ mouth:"ignore", eyes:"ignore" });`
 
-[I was right all along.](#act3_bad_2_right)
+[Başından beri haklıydım.](#act3_bad_2_right)
 
-[I'm sorry.](#act3_good_2b) `bb({mouth:"sorry", eyes:"sorry_down"});`
+[Özür dilerim.](#act3_good_2b) `bb({mouth:"sorry", eyes:"sorry_down"});`
 
 
 # act3_bad_2_jump
 
-b: So, go ahead and jump. See what I care.
+b: Hadi atla o zaman. Umurumdaysa ne olayım.
 
 `hong({ eyes:"look_right", mouth:"normal", MOUTH_LOCK:true });`
 
@@ -551,14 +551,14 @@ hong({ eyes:"less_angry", mouth:"normal" });
 bb({ eyes:"ignore_oh_crap" });
 ```
 
-h: Okay then. Bottoms up.
+h: Peki öyleyse. Dibine kadar.
 
 ```
 bb({ mouth:"normal", eyes:"oh_crap" });
 Game.OVERRIDE_TEXT_SPEED = 2;
 ```
 
-b: WAIT NO THAT WAS REVERSE PSYCHOLOGY YOU WERE SUPPOSED TO DO THE *OPPOSITE* OF WHAT I SA--
+b: DUR HAYIR O TERS PSİKOLOJİYDİ SÖYLEDİĞİMİN *TAM TERSİNİ* YAPMAN GEREKİYOR--
 
 (#act3_bad_3)
 
@@ -568,13 +568,13 @@ b: WAIT NO THAT WAS REVERSE PSYCHOLOGY YOU WERE SUPPOSED TO DO THE *OPPOSITE* OF
 
 `bb({ eyes:"angry" });`
 
-b: You *are* putting yourself in danger. Your so-called friends *are* using you. And *you* are using your so-called friends.
+b: Kendini tehlikeye *atıyorsun*. Sözde arkadaşların seni *kullanıyor*. *Sen* de o sözde arkadaşlarını kullanıyorsun.
 
 `bb({ eyes:"sad" });`
 
-b: So please, human... why don't you believe me?!
+b: O yüzden lütfen, insan... neden bana inanmıyorsun?!
 
-h: Because you never believed in *me*.
+h: Çünkü sen hiç *bana* inanmadın.
 
 (#act3_bad_3)
 
@@ -583,13 +583,13 @@ h: Because you never believed in *me*.
 
 `bb({ eyes:"angry" });`
 
-b: Other guard-wolves have humans who actually take time to patiently train them, to *learn* to work together,
+b: Başka bekçi kurtlarının insanları onlara sabırla vakit ayırıp eğitiyor, birlikte çalışmayı *öğreniyor*,
 
-b: Rather than hate the guard-wolves for trying to protect them! So why can't you jus--
+b: Kendilerini korumaya çalışan bekçi kurtlarından nefret etmek yerine! Sen neden bir türlü--
 
 `bb({ eyes:"normal" });`
 
-h: Wrong ^fuck^ing answer.
+h: ^Lanet^ olası yanlış cevap.
 
 (#act3_bad_3)
 
@@ -614,29 +614,29 @@ bb({ body:"dead" });
 
 (...999)
 
-h: *"The only thing to fear is fear itself."*
+h: *"Korkulacak tek şey, korkunun kendisidir."*
 
 `hong({ body:"look_up", mouth:"happy", eyes:"blank" });`
 
-h: *"Don't worry, be happy!"*
+h: *"Takma kafana, mutlu ol!"*
 
 `hong({ body:"normal", mouth:"normal", eyes:"normal" });`
 
-h: All the wise folk of our time agree: negative emotions are *bad!*
+h: Çağımızın tüm bilgeleri hemfikir: olumsuz duygular *kötüdür!*
 
 `hong({ eyes:"less_angry" });`
 
-h: Duh! That's why they're called *negative!*
+h: E tabii! Adı üstünde *olumsuz!*
 
-b: human... please...
+b: insan... lütfen...
 
 `hong({ eyes:"normal" });`
 
-h: A while back, I said: “I just want to be free from all this pain.”
+h: Bir süre önce şöyle demiştim: “Tüm bu acıdan kurtulmak istiyorum.”
 
-h: I got my wish. I no longer feel pain, or fear, or anxiety...
+h: Dileğim gerçek oldu. Artık ne acı hissediyorum, ne korku, ne de kaygı...
 
-h: I don't feel anything at all.
+h: Hiçbir şey hissetmiyorum.
 
 `_.a3_ending = "jump";`
 
@@ -648,22 +648,22 @@ h: I don't feel anything at all.
 
 `bb({mouth:"sorry", eyes:"sorry_down"});`
 
-b: I was so obsessed with making sure nothing else hurt you, that I didn't realize *I* was creating the hurt.
+b: Başka hiçbir şeyin seni incitmemesine o kadar takmıştım ki, canını *benim* yaktığımı fark edemedim.
 
 ```
 bb({ eyes:"sorry"});
 hong({ body:"yell_2", mouth:"yell", eyes:"blank" });
 ```
 
-h: NO. S^HIT^.
+h: YOK. ^ARTIK^.
 
 `hong({ body:"yell_1" });`
 
-h: ^GODDAMN^. It really took you this long to finally figure it out?!
+h: ^KAHRETSİN^. Bunu anlaman gerçekten bu kadar uzun mu sürdü?!
 
 `hong({ body:"cry", mouth:"cry", eyes:"blank" });`
 
-h: You could've saved us so much trouble, you big fluffy dumb^ass^. Why didn't you realize this sooner?...
+h: Bizi bunca dertten kurtarabilirdin, seni koca tüylü ^sersem^. Bunu neden daha önce fark etmedin?...
 
 `_.apologized_for_hurt = true;`
 
@@ -675,13 +675,13 @@ h: You could've saved us so much trouble, you big fluffy dumb^ass^. Why didn't y
 
 `hong({ body:"normal", mouth:"angry", eyes:"look_right" });`
 
-h: ...you're *sorry.*
+h: ...*özür* diliyorsun.
 
 `hong({ eyes:"angry", MOUTH_LOCK:true });`
 
 h: ...
 
-h: Sorry for *what*?
+h: *Ne* için özür diliyorsun?
 
 (#act3_good_2q)
 
@@ -703,22 +703,22 @@ h: Sorry for *what*?
 
 `hong({ body:"normal", mouth:"angry", eyes:"less_angry" });`
 
-[I'm sorry I wasn't a good protector.](#act3_good_3_protector)
+[İyi bir koruyucu olamadığım için özür dilerim.](#act3_good_3_protector)
 
-[I'm sorry I didn't respect you.](#act3_good_3_respect)
+[Sana saygı duymadığım için özür dilerim.](#act3_good_3_respect)
 
-[I'm sorry.](#act3_good_4)
+[Özür dilerim.](#act3_good_4)
 
 
 # act3_good_2q_not_already_apologized
 
 `hong({ body:"normal", mouth:"angry", eyes:"angry" }, 0);`
 
-[I'm sorry I have a terrible human!](#act3_bad_2_terrible) `bb({mouth:"normal", eyes:"normal"})`
+[İnsanım berbat biri olduğu için özür dilerim!](#act3_bad_2_terrible) `bb({mouth:"normal", eyes:"normal"})`
 
-[I'm sorry I didn't respect you.](#act3_good_3_respect)
+[Sana saygı duymadığım için özür dilerim.](#act3_good_3_respect)
 
-[I'm sorry I hurt you.](#act3_good_3_hurt)
+[Canını yaktığım için özür dilerim.](#act3_good_3_hurt)
 
 
 
@@ -726,19 +726,19 @@ h: Sorry for *what*?
 
 `bb({eyes:"sorry_down"});`
 
-b: It's my duty to warn you against *real* danger, but I kept barking at cars and the mailman.
+b: Görevim seni *gerçek* tehlikelere karşı uyarmaktı ama ben hep arabalara, postacıya havladım.
 
 `bb({eyes:"sorry_up"});`
 
-b: Barking at shadows. Barking so much.
+b: Gölgelere havladım. Durmadan havladım.
 
 `bb({eyes:"sorry"});`
 
-b: It only makes sense that you'd want to muzzle me.
+b: Bana ağızlık takmak istemen çok normal.
 
 `bb({eyes:"sorry_down"});`
 
-b: I'm sorry.
+b: Özür dilerim.
 
 (#act3_good_4)
 
@@ -748,15 +748,15 @@ b: I'm sorry.
 
 `bb({eyes:"sorry_down"});`
 
-b: I was supposed to be *your* loyal guard-dog, but I acted as if you were supposed to obey *me*.
+b: *Senin* sadık bekçi köpeğin olmam gerekirken, *bana* itaat etmen gerekiyormuş gibi davrandım.
 
 `bb({eyes:"sorry_up"});`
 
-b: There's a difference between a protector and a prison warden, and I crossed the line.
+b: Koruyucu olmakla gardiyan olmak arasında fark vardır ve ben çizgiyi aştım.
 
 `bb({eyes:"sorry_down"});`
 
-b: I'm sorry.
+b: Özür dilerim.
 
 (#act3_good_4)
 
@@ -766,15 +766,15 @@ b: I'm sorry.
 
 `bb({eyes:"sorry_down"});`
 
-b: I was so obsessed with trying to protect you from being hurt, I never stopped to realize *I* was hurting you.
+b: Seni incinmekten korumaya o kadar takmıştım ki, seni *benim* incittiğimi hiç durup göremedim.
 
 `bb({eyes:"sorry_up"});`
 
-b: I was a bad dog.
+b: Kötü bir köpektim.
 
 `bb({eyes:"sorry_down"});`
 
-b: I'm sorry.
+b: Özür dilerim.
 
 (#act3_good_4)
 
@@ -792,11 +792,11 @@ h: ...
 hong({ body:"stop", mouth:"stop", eyes:"blank" });
 ```
 
-h: Yeah, well, this was a dumb idea anyway.
+h: Eh, zaten bu aptalca bir fikirdi.
 
-h: I only did this to mess you up, and, well, I messed you up.
+h: Bunu sırf seni mahvetmek için yaptım, e, mahvettim de.
 
-h: Let's just call this round a tie, okay?
+h: Bu rauntta berabere kaldık sayalım, tamam mı?
 
 ```
 bb({ mouth:"sorry", eyes:"sorry" });
@@ -805,11 +805,11 @@ bb({ MOUTH_LOCK:true });
 
 b: ...
 
-b: Okay.
+b: Tamam.
 
-h: Okay.
+h: Tamam.
 
-n: *TIE*
+n: *BERABERE*
 
 `_.a3_ending = "walkaway";`
 
@@ -885,26 +885,26 @@ publish("act3",["roofhunter",27]);
 
 `Game.FORCE_CANT_SKIP = false;`
 
-r: Oh *come on*. After all that animal's done to you, you're just *giving up?*
+r: Hadi ama *yapma*. O hayvanın sana onca yaptığından sonra, öylece *pes mi ediyorsun?*
 
-r: What's the matter, kid? Are you *scared?*
+r: Ne oldu ufaklık? *Korktun mu?*
 
 ```
 publish('hong-next');
 publish("act3",["roofhunter",26]);
 ```
 
-h2: Yes.
+h2: Evet.
 
-h2: I'm scared.
-
-`publish('hong-next')`
-
-h2: And that's okay!
+h2: Korkuyorum.
 
 `publish('hong-next')`
 
-h2: It's okay to be scared.
+h2: Ve bunda bir sorun yok!
+
+`publish('hong-next')`
+
+h2: Korkmakta hiçbir sorun yok.
 
 `publish('hong-next')`
 
@@ -973,7 +973,7 @@ publish("act3",["roofhunter",32]);
 publish("act3",["roofhunter",33]);
 ```
 
-r: Did they just lock the door?
+r: Az önce kapıyı mı kilitledi?
 
 ```
 Game.clearAll();
@@ -1063,7 +1063,7 @@ publish('hong-next');
 
 `publish('hong-next')`
 
-b: no...
+b: hayır...
 
 (...501)
 
@@ -1082,7 +1082,7 @@ publish('hong-next');
 
 `publish('hong-next')`
 
-b: no no no
+b: hayır hayır hayır
 
 (...501)
 
@@ -1150,7 +1150,7 @@ Game.FORCE_TEXT_Y = 325;
 Game.OVERRIDE_FONT_SIZE = 50;
 ```
 
-b: NO!
+b: HAYIR!
 
 (...400)
 

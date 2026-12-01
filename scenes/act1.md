@@ -6,9 +6,9 @@ SceneSetup.act1();
 
 (...300)
 
-n: AND THIS IS THE HUMAN'S ANXIETY
+n: VE BU DA İNSANIN KAYGISI
 
-n: _YOU_ ARE THE ANXIETY
+n: KAYGI _SENSİN_
 
 {{if window.localStorage.continueChapter=="replay"}}
 (#act1_replay)
@@ -24,17 +24,17 @@ n: _YOU_ ARE THE ANXIETY
 
 `hong({mouth:"0_neutral", eyes:"0_neutral"})`
 
-h: Oh hey! We're back here again?
+h: Aa, hey! Yine buraya mı döndük?
 
 `hong({eyes:"0_neutral"})`
 
-n: YOUR JOB IS TO PROTECT YOUR HUMAN FROM *DANGER*
+n: GÖREVİN İNSANINI *TEHLİKEDEN* KORUMAK
 
 `bb({eyes:"look", mouth:"small_lock"})`
 
-n: IN FACT, REPLAYING THIS GAME IS PUTTING THEM IN *DANGER* RIGHT NOW
+n: ASLINDA BU OYUNU TEKRAR OYNAMAK ONU ŞU AN *TEHLİKEYE* ATIYOR
 
-n: QUICK, WARN THEM!
+n: ÇABUK, ONU UYAR!
 
 ```
 sfx("squeak");
@@ -42,13 +42,13 @@ bb({body:"squeeze_talk"});
 hong({body:"0_squeeze"});
 ```
 
-b: Human! Listen, we're in danger! The player...
+b: İnsan! Dinle, tehlikedeyiz! Oyuncu...
 
-[...is gonna torture us again!](#act1_replay_torture)
+[...bize yine işkence edecek!](#act1_replay_torture)
 
-[...won't find an alternate ending!](#act1_replay_alternate)
+[...alternatif son bulamayacak!](#act1_replay_alternate)
 
-[...will get ludonarrative dissonance!](#act1_replay_dissonance)
+[...lüdonarratif uyumsuzluk yaşayacak!](#act1_replay_dissonance)
 
 # act1_replay_torture
 
@@ -59,32 +59,32 @@ hong({body:"0_sammich"});
 ```
 
 {{if window.HACK_REPLAY.act1_ending=="fight"}}
-b: They'll make us curl up into a ball and cry!
+b: Bizi top gibi kıvrılıp ağlatacaklar!
 {{/if}}
 
 {{if window.HACK_REPLAY.act1_ending=="flight"}}
-b: They'll make us kill your phone for giving you a panic attack!
+b: Panik atağa yol açtığı için telefonunu yok ettirecekler!
 {{/if}}
 
 {{if window.HACK_REPLAY.a2_ending=="fight"}}
-b: They'll make us *NOT* punch the party host!
+b: Parti sahibine yumruk *ATMAMAMIZI* sağlayacaklar!
 {{/if}}
 
 {{if window.HACK_REPLAY.a2_ending=="flight"}}
-b: They'll make us punch the Sympathetic Anti-Villain party host!
+b: Duygudaş Anti-Kötü parti sahibine yumruk attıracaklar!
 {{/if}}
 
 {{if window.HACK_REPLAY.a3_ending=="jump"}}
-h: Well at least we might not jump off the roof this ti--
+h: Eh, en azından bu sefer çatıdan atlamaya--
 {{/if}}
 
 {{if window.HACK_REPLAY.a3_ending=="walkaway"}}
-b: THEY'LL MAKE US JUMP OFF THE ROOF.
+b: BİZİ ÇATIDAN ATLATACAKLAR.
 {{/if}}
 
 `bb({body:"fear"});`
 
-b: ALL THESE NEW TERRIBLE THINGS WILL HAPPEN TO US, AND THEN WE'LL--
+b: BAŞIMIZA BİR SÜRÜ YENİ KORKUNÇ ŞEY GELECEK VE SONRA--
 
 (#act1_replay_end)
 
@@ -96,11 +96,11 @@ bb({body:"normal", mouth:"normal", eyes:"fear"});
 hong({body:"0_sammich"});
 ```
 
-h: Sure, the story as a *whole* is the same, but each chapter has two possible endings, plus all the branching dialogue opti--
+h: Doğru, hikâyenin *bütünü* aynı ama her bölümün iki olası sonu var, üstelik bir sürü dallanan diyalog seçene--
 
 `bb({body:"fear"});`
 
-b: The player will be disappointed, close this browser tab, delete our software, and then we'll--
+b: Oyuncu hayal kırıklığına uğrayacak, bu tarayıcı sekmesini kapatıp yazılımımızı silecek ve sonra--
 
 (#act1_replay_end)
 
@@ -112,27 +112,27 @@ bb({body:"normal", mouth:"normal", eyes:"fear"});
 hong({body:"0_sammich"});
 ```
 
-h: A lewd-what now?
+h: Lüdo-ne uyumsuzluğu?
 
 `bb({eyes:"normal"});`
 
-b: The story arc was about how you can *CHOOSE* to build a healthy collaboration with your fear,
+b: Hikâyenin özü, korkunla sağlıklı bir iş birliği kurmayı *SEÇEBİLECEĞİNDİ*,
 
 `bb({eyes:"normal_right"});`
 
-b: But replaying the game will give the same story, implying your *CHOICES* don't matter,
+b: Ama oyunu tekrar oynamak aynı hikâyeyi verecek; yani *SEÇİMLERİNİN* önemsiz olduğunu ima edecek,
 
 `bb({eyes:"narrow_eyebrow"});`
 
-b: Thus showing a contradiction between the game's message and mechanics,
+b: Böylece oyunun mesajı ile mekanikleri arasında çelişki doğacak,
 
 `bb({eyes:"fear"});`
 
-b: Thus unraveling the fabric of this narrative universe,
+b: Böylece bu anlatı evreninin dokusu çözülecek,
 
 `bb({body:"fear"});`
 
-b: And then we'll--
+b: Ve sonra--
 
 (#act1_replay_end)
 
@@ -141,7 +141,7 @@ b: And then we'll--
 
 `bb({body:"panic"})`
 
-b: DIEEEEEEEEEEEEEEEEEEE
+b: ÖLECEĞİİİİİİİİİİİİİİİİİZ
 
 ```
 bb({body:"normal", mouth:"normal", eyes:"normal"});
@@ -164,13 +164,13 @@ bb({body:"normal", mouth:"normal", eyes:"normal"});
 hong({body:"0_sammich"});
 ```
 
-h: Okay let's get back into character.
+h: Tamam, hadi role geri dönelim.
 
 ```
 Game.clearText();
 ```
 
-n4: (LET _YOUR_ ANXIETY BLAH BLAH BLAH MOST SIMILAR TO WHAT _YOUR_ FEAR BLAH BLAH YOU KNOW THE DRILL)
+n4: (BIRAK _SENİN_ KAYGIN BIK BIK BIK _SENİN_ KORKUNA EN YAKIN OLANI BIK BIK OLAYI BİLİYORSUN ARTIK)
 
 ```
 sfx("squeak");
@@ -186,17 +186,17 @@ bb({body:"squeeze"});
 
 `hong({mouth:"0_neutral", eyes:"0_annoyed"})`
 
-h: Oh good, my wolf's back. Faaaaantastic.
+h: Harika, kurdum geri dönmüş. Müüüüthiş.
 
 `hong({eyes:"0_neutral"})`
 
-n: YOUR JOB IS TO PROTECT YOUR HUMAN FROM *DANGER*
+n: GÖREVİN İNSANINI *TEHLİKEDEN* KORUMAK
 
 `bb({eyes:"look", mouth:"small_lock"})`
 
-n: IN FACT, THAT SANDWICH IS PUTTING THEM IN *DANGER* RIGHT NOW
+n: ASLINDA ŞU SANDVİÇ ONU ŞU AN *TEHLİKEYE* ATIYOR
 
-n: QUICK, WARN THEM!
+n: ÇABUK, ONU UYAR!
 
 ```
 sfx("squeak");
@@ -204,21 +204,21 @@ bb({body:"squeeze_talk"});
 hong({body:"0_squeeze"});
 ```
 
-b: Human! Listen, we're in danger! The danger is...
+b: İnsan! Dinle, tehlikedeyiz! Tehlike şu ki...
 
 `bb({body:"squeeze"})`
 
-n4: (LET _YOUR_ ANXIETY COME OUT TO PLAY! PICK WHAT'S MOST SIMILAR TO WHAT _YOUR_ FEAR TELLS YOU)
+n4: (BIRAK _SENİN_ KAYGIN ORTAYA ÇIKSIN! _SENİN_ KORKUNUN SÖYLEDİĞİNE EN YAKIN OLANI SEÇ)
 
 (#act1_normal_choice)
 
 # act1_normal_choice
 
-[We're eating alone for lunch! Again!](#act1a_alone) `bb({body:"squeeze_talk"})`
+[Öğle yemeğini tek başımıza yiyoruz! Yine!](#act1a_alone) `bb({body:"squeeze_talk"})`
 
-[We're not productive while eating!](#act1a_productive) `bb({body:"squeeze_talk"})`
+[Yemek yerken hiç üretken değiliz!](#act1a_productive) `bb({body:"squeeze_talk"})`
 
-[That white bread's bad for us!](#act1a_bread) `bb({body:"squeeze_talk"})`
+[O beyaz ekmek bize zararlı!](#act1a_bread) `bb({body:"squeeze_talk"})`
 
 # act1a_alone
 
@@ -227,7 +227,7 @@ bb({body:"normal", mouth:"small", eyes:"narrow"});
 hong({body:"0_sammich"});
 ```
 
-b: Don't you know loneliness is associated with premature death as much as smoking 15 cigarettes a day?-
+b: Yalnızlığın günde 15 sigara içmek kadar erken ölüme yol açtığını bilmiyor musun?-
 
 `Game.OVERRIDE_TEXT_SPEED = 2;`
 
@@ -237,17 +237,17 @@ b: (Holt-Lunstad 2010, PLoS Medicine)
 
 `hong({eyes:"0_annoyed"})`
 
-h: Um, thanks for citing your sources but--
+h: Şey, kaynak gösterdiğin için sağ ol ama--
 
 `Game.OVERRIDE_TEXT_SPEED = 2;`
 
 `bb({body:"fear", mouth:"normal", eyes:"fear"})`
 
-b: Which means if we don't hang out with someone *right now* we're gonna-
+b: Yani *hemen şimdi* biriyle takılmazsak kesin-
 
 `bb({body:"panic"})`
 
-b: DIEEEEEEEEEEEEEEEEEEE
+b: ÖLECEĞİİİİİİİİİİİİİİİİİZ
 
 ```
 bb({body:"normal", mouth:"normal", eyes:"normal"});
@@ -260,7 +260,7 @@ publish("hp_show");
 
 `_.fifteencigs = true`
 
-n: YOU USED *FEAR OF BEING UNLOVED*
+n: *SEVİLMEMEK* KORKUSUNU KULLANDIN
 
 (#act1b)
 
@@ -271,27 +271,27 @@ bb({body:"normal", mouth:"small", eyes:"normal"});
 hong({body:"0_sammich"});
 ```
 
-b: Whip out your laptop and do some work right now!
+b: Hemen dizüstü bilgisayarını çıkarıp biraz çalış!
 
 `hong({eyes:"0_annoyed"})`
 
-h: Um, I'd rather not get crumbs in my keyboa--
+h: Şey, klavyeme kırıntı dökülmesini isteme--
 
 ```
 bb({mouth:"normal", eyes:"fear"});
 Game.OVERRIDE_TEXT_SPEED = 1.5;
 ```
 
-b: If we're not contributing to the body of society then we're a society-parasite!
+b: Toplumun bedenine katkı sunmuyorsak bir toplum parazitiyiz demektir!
 
-b: The society-body will go to the society-doctor for medication to kill their society-parasites then we'll--
+b: Toplum bedeni, toplum parazitlerini öldürecek ilaç için toplum doktoruna gider ve sonra--
 
 ```
 bb({body:"panic", mouth:"normal", eyes:"fear"});
 Game.OVERRIDE_TEXT_SPEED = 1.5;
 ```
 
-b: DIEEEEEEEEEEEEEEEEEEE
+b: ÖLECEĞİİİİİİİİİİİİİİİİİZ
 
 ```
 bb({body:"normal", mouth:"normal", eyes:"normal"});
@@ -304,7 +304,7 @@ publish("hp_show");
 
 `_.parasite = true`
 
-n: YOU USED *FEAR OF BEING A BAD PERSON*
+n: *KÖTÜ BİRİ OLMAK* KORKUSUNU KULLANDIN
 
 (#act1b)
 
@@ -315,18 +315,18 @@ bb({body:"normal", mouth:"normal", eyes:"fear"});
 hong({body:"0_sammich", eyes:"0_annoyed"});
 ```
 
-h: Have those studies been replicat--
+h: O çalışmaların tekrarı yapılabilmiş--
 
 ```
 bb({body:"fear", mouth:"normal", eyes:"fear"});
 Game.OVERRIDE_TEXT_SPEED = 1.5;
 ```
 
-b: Processed wheat will spike our blood sugar so they'll have to amputate all our limbs and then we'll-
+b: İşlenmiş buğday kan şekerimizi fırlatacak, bütün uzuvlarımızı kesmek zorunda kalacaklar ve sonra-
 
 `bb({body:"panic"})`
 
-b: DIEEEEEEEEEEEEEEEEEEE
+b: ÖLECEĞİİİİİİİİİİİİİİİİİZ
 
 ```
 bb({body:"normal", mouth:"normal", eyes:"normal"});
@@ -339,37 +339,37 @@ publish("hp_show");
 
 `_.whitebread = true`
 
-n: YOU USED *FEAR OF BEING HARMED*
+n: *ZARAR GÖRMEK* KORKUSUNU KULLANDIN
 
 (#act1b)
 
 # act1b
 
-n: IT'S SUPER EFFECTIVE
+n: SÜPER ETKİLİ OLDU
 
 `bb({mouth:"smile", eyes:"smile"});`
 
-b: See, human? I am your loyal guard-wolf!
+b: Gördün mü insan? Ben senin sadık bekçi kurdunum!
 
 `bb({body:"pride_talk"});`
 
-b: Trust your gut! Your feelings are always valid!
+b: İçgüdülerine güven! Hislerin her zaman geçerlidir!
 
 `bb({body:"pride"});`
 
-n: GET YOUR HUMAN'S ENERGY BAR TO ZERO
+n: İNSANININ ENERJİ ÇUBUĞUNU SIFIRLA
 
-n: TO PROTECT THEIR PHYSICAL + SOCIAL + MORAL NEEDS, YOU CAN USE:
+n: FİZİKSEL + SOSYAL + AHLAKİ İHTİYAÇLARINI KORUMAK İÇİN ŞUNLARI KULLANABİLİRSİN:
 
-n: FEAR OF *BEING HARMED* #harm#
+n: *ZARAR GÖRMEK* KORKUSU #harm#
 
-n: FEAR OF *BEING UNLOVED* #alone#
+n: *SEVİLMEMEK* KORKUSU #alone#
 
-n: AND FEAR OF *BEING A BAD PERSON* #bad#
+n: VE *KÖTÜ BİRİ OLMAK* KORKUSU #bad#
 
 `Game.OVERRIDE_TEXT_SPEED = 1.25;`
 
-n4: (PRO-TIP: PLAY THE CHOICES THAT PERSONALLY HIT YOUR DEEPEST, DARKEST FEARS!~)
+n4: (İPUCU: SENİN EN DERİN, EN KARANLIK KORKULARINA DOKUNAN SEÇENEKLERİ OYNA!~)
 
 h: ...
 
@@ -383,18 +383,18 @@ bb({body:"normal", mouth:"normal", eyes:"normal"});
 
 `Game.OVERRIDE_TEXT_SPEED = 1.5;`
 
-h: you know what maybe it's time to check my phone.
+h: biliyor musun, belki de telefona bakma vaktidir.
 
 ```
 sfx("rustle2");
 hong({body:"phone1", mouth:"neutral", eyes:"neutral"})
 ```
 
-n: PROTECT YOUR HUMAN
+n: İNSANINI KORU
 
-n: FROM THE WORLD. FROM OTHER PEOPLE. FROM THEMSELF.
+n: DÜNYADAN. BAŞKALARINDAN. KENDİSİNDEN.
 
-n: GOOD LUCK
+n: İYİ ŞANSLAR
 
 (...500)
 
@@ -408,38 +408,38 @@ n: GOOD LUCK
 
 `music('battle', {volume:0.5})`
 
-n: ROUND ONE: *FIGHT!*
+n: BİRİNCİ RAUNT: *SAVAŞ!*
 
 `bb({body:"normal", mouth:"normal", eyes:"normal"});`
 
-h: Huh. Facebook feed says there's a party happening this weekend.
+h: Hım. Facebook akışında bu hafta sonu bir parti olduğu yazıyor.
 
 `bb({eyes:"uncertain"});`
 
-b: Doesn't that weirdo throw a party *every* weekend?
+b: O garip tip *her* hafta sonu parti vermiyor mu zaten?
 
 `bb({eyes:"uncertain_right"});`
 
-b: What inner void are they trying to fill? They must be deeply messed up inside!
+b: İçindeki hangi boşluğu doldurmaya çalışıyor? İçi fena hâlde sorunlu olmalı!
 
 `hong({eyes:"surprise"});`
 
-h: Also, I got an invite?
+h: Ayrıca bana da davet gelmiş?
 
 `bb({eyes:"fear", mouth:"normal"});`
 
-b: Well then!
+b: O hâlde!
 
-[Say yes, or we'll die from loneliness!](#act1c_loner)
+[Evet de, yoksa yalnızlıktan ölürüz!](#act1c_loner)
 
-[Say no, it's full of poisonous drugs!](#act1c_drugs)
+[Hayır de, orası zehirli maddelerle doludur!](#act1c_drugs)
 
-[Ignore it, we just make parties sad.](#act1c_sad)
+[Görmezden gel, partilerin tadını kaçırıyoruz.](#act1c_sad)
 
 # act1c_loner
 
 {{if _.fifteencigs}}
-b: Fifteen cigarettes a day, human! Fifteen!
+b: Günde on beş sigara, insan! On beş!
 {{/if}}
 
 {{if !_.fifteencigs}}
@@ -447,11 +447,11 @@ b: Fifteen cigarettes a day, human! Fifteen!
 {{/if}}
 
 {{if !_.fifteencigs}}
-b: Then no one will show up at our funeral, they'll dump our ashes into the ocean, we get eaten by a whale,
+b: Sonra cenazemize kimse gelmeyecek, küllerimizi okyanusa dökecekler, bizi bir balina yutacak,
 {{/if}}
 
 {{if !_.fifteencigs}}
-b: and we become WHALE POOP!
+b: ve BALİNA KAKASI olacağız!
 {{/if}}
 
 {{if !_.fifteencigs}} `_.whalepoop = true` {{/if}}
@@ -468,25 +468,25 @@ attack("18p", "alone");
 `bb({eyes:"normal"});`
 
 {{if !_.fifteencigs}}
-b: So yeah we should go to that party!
+b: Yani evet, o partiye gitmeliyiz!
 {{/if}}
 
 {{if _.parasite}}
-b: Just bring the laptop so we can do work, and not be a society-parasite.
+b: Yeter ki dizüstü bilgisayarı da götür; çalışalım da toplum paraziti olmayalım.
 {{/if}}
 
 {{if _.whitebread}}
-b: Just as long as they don't serve WHITE BREAD
+b: Yeter ki BEYAZ EKMEK ikram etmesinler
 {{/if}}
 
 `hong({mouth:"anger", eyes:"anger"});`
 
-h: GOD. If it'll make you shut up, fine.
+h: ALLAH'IM. Yeter ki sus, tamam.
 
-h: I'll say yes.
+h: Evet diyeceğim.
 
 {{if _.whalepoop}}
-b: Whale poop, human! Whale poop!
+b: Balina kakası, insan! Balina kakası!
 {{/if}}
 
 `_.partyinvite="yes"`
@@ -498,7 +498,7 @@ b: Whale poop, human! Whale poop!
 `bb({mouth:"small", eyes:"fear"});`
 
 {{if _.whitebread}}
-b: or even worse... WHITE BREAD
+b: ya da daha kötüsü... BEYAZ EKMEK
 {{/if}}
 
 {{if _.whitebread}}
@@ -506,11 +506,11 @@ b: or even worse... WHITE BREAD
 {{/if}}
 
 {{if _.whitebread}}
-b: We'll overdose on so much meth and white bread they won't be able to fit our fat corpse into the cremation furnace!
+b: O kadar çok uyuşturucu ve beyaz ekmekten aşırı doz alacağız ki şişman cesedimizi krematoryum fırınına sığdıramayacaklar!
 {{/if}}
 
 {{if !_.whitebread}}
-b: We'll overdose on so many drugs the undertaker will wonder how our body was *already* pre-embalmed!
+b: O kadar çok maddeden aşırı doz alacağız ki cenaze levazımatçısı bedenimizin *zaten* nasıl mumyalandığına şaşıracak!
 {{/if}}
 
 ```
@@ -521,14 +521,14 @@ attack("18p", "harm");
 (...2500)
 
 {{if _.parasite}}
-b: Besides, can't party, we need to do work or we're a terrible society-parasite!
+b: Hem parti yapamayız, çalışmamız gerek yoksa korkunç bir toplum paraziti oluruz!
 {{/if}}
 
 `hong({mouth:"anger", eyes:"anger"});`
 
-h: GOD. If it'll make you shut up, fine.
+h: ALLAH'IM. Yeter ki sus, tamam.
 
-h: I'll say no.
+h: Hayır diyeceğim.
 
 `_.partyinvite="no"`
 
@@ -541,15 +541,15 @@ h: I'll say no.
 `Game.OVERRIDE_TEXT_SPEED = 1.5;`
 
 {{if _.fifteencigs}}
-b: All we ever do is cry in a corner about how loneliness is as deadly as 15 cigarettes a day.
+b: Tek yaptığımız bir köşede yalnızlığın günde 15 sigara kadar ölümcül olduğuna ağlamak.
 {{/if}}
 
 {{if _.parasite}}
-b: All we ever do at parties is worry about how we should be productive instead.
+b: Partilerde tek yaptığımız aslında üretken olmamız gerektiğini düşünüp kaygılanmak.
 {{/if}}
 
 {{if _.whitebread}}
-b: All we ever do is worry about how the unhealthy food options are going to kill us.
+b: Tek yaptığımız sağlıksız yiyeceklerin bizi nasıl öldüreceğinden endişelenmek.
 {{/if}}
 
 ```
@@ -557,19 +557,19 @@ bb({mouth:"normal", eyes:"normal"});
 hong({mouth:"neutral", eyes:"lookaway"});
 ```
 
-h: gee i wonder why.
+h: acaba neden.
 
 `hong({eyes:"neutral"});`
 
 `Game.OVERRIDE_TEXT_SPEED = 1.5;`
 
-b: So if we go we'll make them feel bad, but if we reject their invite we'll also make them feel bad!
+b: Yani gidersek onları üzeceğiz, ama daveti reddedersek de onları üzeceğiz!
 
 `bb({body:"fear", eyes:"fear"});`
 
 `Game.OVERRIDE_TEXT_SPEED = 1.5;`
 
-b: ALL WE DO IS MAKE PEOPLE FEEL BAD, SO WE SHOULD FEEL BAD
+b: TEK YAPTIĞIMIZ İNSANLARI ÜZMEK, O YÜZDEN BİZ DE ÜZÜLMELİYİZ
 
 ```
 hong({mouth:"shock", eyes:"shock"});
@@ -580,9 +580,9 @@ attack("18p", "bad");
 
 `hong({mouth:"anger", eyes:"anger"});`
 
-h: Ugh. If it'll make you shut up, fine.
+h: Of. Yeter ki sus, tamam.
 
-h: I'll ignore the invite.
+h: Daveti görmezden geleceğim.
 
 `_.partyinvite="ignore"`
 
@@ -595,19 +595,19 @@ bb({body:"normal", mouth:"normal", eyes:"normal"});
 hong({mouth:"neutral", eyes:"annoyed"});
 ```
 
-h: Anyway. Facebook's too much. I need something calmer, less anxiety-producing.
+h: Neyse. Facebook çok yorucu. Daha sakin, daha az kaygı veren bir şeye ihtiyacım var.
 
 `hong({eyes:"neutral"});`
 
-h: What's new on Twitter?
+h: Twitter'da neler yeni?
 
 `bb({eyes:"look"});`
 
-[Oh no, look at that horrible news story!](#act1d_news)
+[Eyvah, şu korkunç habere bak!](#act1d_news)
 
-[Oh no, is that tweet secretly about *us?*](#act1d_subtweet)
+[Eyvah, o tweet gizlice *bizi* mi kastediyor?](#act1d_subtweet)
 
-[Hey, a GIF of a cat drinking milk](#act1d_milk)
+[Hey, süt içen kedi GIF'i](#act1d_milk)
 
 
 # act1d_news
@@ -617,14 +617,14 @@ bb({eyes:"pained1"});
 music(null, {fade:2});
 ```
 
-b: God, it feels like the world's burning, isn't it?
+b: Tanrım, sanki dünya yanıyor, değil mi?
 
 ```
 bb({eyes:"pained2"});
 hong({mouth:"sad", eyes:"sad"});
 ```
 
-b: It feels like it's all ending, like everything's dying and we're doomed and there's nothing we can do about it.
+b: Sanki her şey bitiyor, her şey ölüyor, mahvolmuşuz ve elimizden hiçbir şey gelmiyor gibi.
 
 ```
 Game.OVERRIDE_TEXT_SPEED = 0.5;
@@ -635,7 +635,7 @@ b: ...
 
 `bb({mouth:"smile", eyes:"smile"});`
 
-b: Let's retweet that story!
+b: Hadi bu haberi retweet edelim!
 
 ```
 hong({mouth:"shock", eyes:"shock"});
@@ -653,11 +653,11 @@ bb({body:"normal", mouth:"normal", eyes:"normal"});
 Game.OVERRIDE_TEXT_SPEED = 1.5;
 ```
 
-h: Okay I'll retweet it just please be quiet!
+h: Tamam retweet edeceğim yeter ki sus!
 
 `hong({mouth:"neutral", eyes:"annoyed"});`
 
-h: Screw it, let's look at Snapchat.
+h: Boş ver, Snapchat'e bakalım.
 
 (#act1e)
 
@@ -666,35 +666,35 @@ h: Screw it, let's look at Snapchat.
 
 `bb({eyes:"fear"});`
 
-b: It's a subtweet! A sneaky, sneaky subtweet!
+b: Bu bir laf sokma tweet'i! Sinsi mi sinsi bir laf sokma!
 
 `hong({eyes:"annoyed"});`
 
-h: It's probably not?
+h: Muhtemelen değildir?
 
 `bb({eyes:"narrow", mouth:"small"});`
 
-b: but what if they're all talking behind our back
+b: ama ya herkes arkamızdan konuşuyorsa
 
-h: They're n--
+h: Konuşm--
 
 `bb({body:"fear", eyes:"fear", mouth:"normal"});`
 
-b: IN FRONT OF OUR BACK
+b: YÜZÜMÜZE KARŞI ARKAMIZDAN
 
 `hong({eyes:"sad", mouth:"sad"});`
 
-h: I d--
+h: Ben--
 
 `bb({eyes:"narrow", mouth:"small"});`
 
-b: but *what if*
+b: ama *ya öyleyse*
 
 h: S--
 
 `bb({eyes:"narrow_eyebrow"});`
 
-b: *what if*
+b: *ya öyleyse*
 
 ```
 Game.OVERRIDE_TEXT_SPEED = 0.5;
@@ -719,7 +719,7 @@ hong({mouth:"anger", eyes:"annoyed"});
 bb({body:"normal", mouth:"normal", eyes:"normal"});
 ```
 
-h: o-KAY, gonna try Snapchat.
+h: pe-Kİ, Snapchat'i deneyeceğim.
 
 (#act1e)
 
@@ -727,7 +727,7 @@ h: o-KAY, gonna try Snapchat.
 
 `hong({mouth:"smile", eyes:"neutral"});`
 
-h: Heh ya that's cute, just retweeted it, I thi--
+h: Heh evet çok tatlı, hemen retweet ettim, bence--
 
 ```
 hong({mouth:"shock", eyes:"shock"});
@@ -735,7 +735,7 @@ bb({body:"scream"});
 Game.OVERRIDE_TEXT_SPEED = 1.8;
 ```
 
-b: CATS CAN'T DIGEST MILK AND WE'RE TERRIBLE PEOPLE FOR ENJOYING ANIMAL ABUSE
+b: KEDİLER SÜTÜ SİNDİREMEZ VE HAYVAN İSTİSMARINDAN KEYİF ALDIĞIMIZ İÇİN KORKUNÇ İNSANLARIZ
 
 ```
 bb({body:"normal", mouth:"normal", eyes:"fear"});
@@ -752,7 +752,7 @@ hong({mouth:"anger", eyes:"annoyed"});
 bb({body:"normal", mouth:"normal", eyes:"normal"});
 ```
 
-h: o-KAY, gonna try Snapchat.
+h: pe-Kİ, Snapchat'i deneyeceğim.
 
 (#act1e)
 
@@ -760,7 +760,7 @@ h: o-KAY, gonna try Snapchat.
 
 `hong({mouth:"neutral", eyes:"neutral"});`
 
-h: Huh, photos from yesterday night. So *that's* what those weekly parties are like.
+h: Hım, dün geceden fotoğraflar. Demek o haftalık partiler *böyle* oluyormuş.
 
 {{if _.partyinvite=="yes"}} (#act1e_said_yes) {{/if}}
 
@@ -772,29 +772,29 @@ h: Huh, photos from yesterday night. So *that's* what those weekly parties are l
 
 `hong({mouth:"sad", eyes:"annoyed"});`
 
-h: Oof, looks way too crowded for my anxiety.
+h: Of, benim kaygım için fazla kalabalık görünüyor.
 
-h: Maybe I shouldn't have said yes to the invite?
+h: Belki de davete evet dememeliydim?
 
 ```
 hong({mouth:"neutral", eyes:"neutral"});
 bb({mouth:"normal", eyes:"normal"});
 ```
 
-[Change our answer? Like a jerk?!](#act1e_yes_dontchange)
+[Cevabımızı değiştirmek mi? Gıcık gibi?!](#act1e_yes_dontchange)
 
-[Change our answer! It's too crowded!](#act1e_yes_changetono)
+[Cevabımızı değiştir! Çok kalabalık!](#act1e_yes_changetono)
 
 {{if _.subtweet}}
-[Yeah they were totally subtweeting us.](#act1e_ignore_subtweet)
+[Evet, kesinlikle bize laf sokuyorlardı.](#act1e_ignore_subtweet)
 {{/if}}
 
 {{if _.badnews}}
-[Wait we retweeted without fact-checking.](#act1e_ignore_factcheck)
+[Dur, doğrulamadan retweet ettik.](#act1e_ignore_factcheck)
 {{/if}}
 
 {{if (!_.subtweet && !_.badnews)}}
-[You know, you've got really bad posture?](#act1e_ignore_posture)
+[Biliyor musun, duruşun çok bozuk?](#act1e_ignore_posture)
 {{/if}}
 
 # act1e_yes_dontchange
@@ -804,14 +804,14 @@ bb({eyes:"anger"});
 Game.OVERRIDE_TEXT_SPEED = 1.5;
 ```
 
-b: They were counting on us to come and now we're betraying their trust? Do you wanna die alone?!
+b: Geleceğimize güveniyorlardı ve şimdi güvenlerine ihanet mi ediyoruz? Yalnız ölmek mi istiyorsun?!
 
 {{if _.fifteencigs}}
-b: FIFTEEN. CIGARETTES.
+b: ON BEŞ. SİGARA.
 {{/if}}
 
 {{if _.whalepoop}}
-b: WHALE. POOP.
+b: BALİNA. KAKASI.
 {{/if}}
 
 ```
@@ -826,7 +826,7 @@ hong({mouth:"anger", eyes:"anger"});
 Game.OVERRIDE_TEXT_SPEED = 1.5;
 ```
 
-h: Shut up shut up I'll keep it as yes!
+h: Sus sus, evet olarak bırakacağım!
 
 (#act1f)
 
@@ -837,7 +837,7 @@ bb({eyes:"fear"});
 Game.OVERRIDE_TEXT_SPEED = 1.5;
 ```
 
-b: Don't you know about human stampedes?
+b: İnsan izdihamlarından haberin yok mu?
 
 ```
 bb({body:"fear", mouth:"small", eyes:"narrow"});
@@ -845,7 +845,7 @@ hong({eyes:"sad", mouth:"sad"});
 Game.OVERRIDE_TEXT_SPEED = 1.5;
 ```
 
-b: In 2003 a Rhode Island nightclub had a fire and the panic made people jam the exits so 100 people burned to death-
+b: 2003'te Rhode Island'da bir gece kulübünde yangın çıkınca panikle çıkışlar tıkandı ve 100 kişi yanarak öldü-
 
 ```
 bb({body:"normal", mouth:"normal", eyes:"fear"});
@@ -853,14 +853,14 @@ hong({mouth:"shock"});
 Game.OVERRIDE_TEXT_SPEED = 1.5;
 ```
 
-b: DO YOU WANT THAT TO HAPPEN TO US-
+b: BAŞIMIZA BUNUN GELMESİNİ Mİ İSTİYORSUN-
 
 ```
 bb({body:"scream"});
 Game.OVERRIDE_TEXT_SPEED = 2.5;
 ```
 
-b: SAY NO SAY NO SAY NO SAY NO SAY NO SAY NO SAY NO SAY NO SAY N-
+b: HAYIR DE HAYIR DE HAYIR DE HAYIR DE HAYIR DE HAYIR DE HAYIR DE HAYIR DE HAYIR D-
 
 
 ```
@@ -876,7 +876,7 @@ hong({eyes:"anger", mouth:"anger"});
 Game.OVERRIDE_TEXT_SPEED = 1.5;
 ```
 
-h: Shut up shut up I'll change my answer to no! God!
+h: Sus sus, cevabımı hayır yapacağım! Allah'ım!
 
 (#act1f)
 
@@ -884,35 +884,35 @@ h: Shut up shut up I'll change my answer to no! God!
 
 `hong({mouth:"sad", eyes:"sad"});`
 
-h: Hm... that looks really fun.
+h: Hım... çok eğlenceli görünüyor.
 
-h: Maybe I shouldn't have said no to the invite?
+h: Belki de davete hayır dememeliydim?
 
 `bb({mouth:"normal", eyes:"normal"});`
 
-[Change our answer? Like a jerk?!](#act1e_no_dontchange)
+[Cevabımızı değiştirmek mi? Gıcık gibi?!](#act1e_no_dontchange)
 
-[Change our answer! Don't die alone!](#act1e_no_changetoyes)
+[Cevabımızı değiştir! Yalnız ölme!](#act1e_no_changetoyes)
 
 {{if _.subtweet}}
-[Yeah they were totally subtweeting us.](#act1e_ignore_subtweet)
+[Evet, kesinlikle bize laf sokuyorlardı.](#act1e_ignore_subtweet)
 {{/if}}
 
 {{if _.badnews}}
-[Wait we retweeted without fact-checking.](#act1e_ignore_factcheck)
+[Dur, doğrulamadan retweet ettik.](#act1e_ignore_factcheck)
 {{/if}}
 
 {{if (!_.subtweet && !_.badnews)}}
-[You know, you've got really bad posture?](#act1e_ignore_posture)
+[Biliyor musun, duruşun çok bozuk?](#act1e_ignore_posture)
 {{/if}}
 
 # act1e_no_dontchange
 
 `bb({eyes:"anger"})`
 
-b: Everybody was counting on us!
+b: Herkes bize güveniyordu!
 
-b: ...to leave them alone and let them have a nice party without a horrible disgusting {{if _.whitebread}}white-bread-munching{{/if}} creep like u--
+b: ...onları rahat bırakıp, senin gibi iğrenç, tiksindirici {{if _.whitebread}}beyaz ekmek kemiren{{/if}} bir tipsiz olmadan güzelce eğlenmeleri içi--
 
 
 ```
@@ -928,7 +928,7 @@ hong({mouth:"anger", eyes:"anger"});
 Game.OVERRIDE_TEXT_SPEED = 1.5;
 ```
 
-h: Shut up shut up I'll keep it as no!
+h: Sus sus, hayır olarak bırakacağım!
 
 (#act1f)
 
@@ -939,7 +939,7 @@ bb({body:"fear", eyes:"fear", mouth:"normal"});
 Game.OVERRIDE_TEXT_SPEED = 1.5;
 ```
 
-b: Chronic loneliness increases our cortisol levels as well as risk for cardiovascular disease and stroke!
+b: Kronik yalnızlık kortizol düzeyimizi artırır, kalp-damar hastalığı ve inme riskini yükseltir!
 
 ```
 hong({mouth:"shock", eyes:"shock"});
@@ -949,7 +949,7 @@ attack("18p", "harm");
 (...2500)
 
 {{if _.fifteencigs}}
-b: FIFTEEN. CIGARETTES.
+b: ON BEŞ. SİGARA.
 {{/if}}
 
 ```
@@ -958,7 +958,7 @@ hong({mouth:"anger", eyes:"anger"});
 Game.OVERRIDE_TEXT_SPEED = 1.5;
 ```
 
-h: Shut up shut up I'll change my answer to yes! God!
+h: Sus sus, cevabımı evet yapacağım! Allah'ım!
 
 (#act1f)
 
@@ -969,14 +969,14 @@ bb({eyes:"fear", mouth:"small"});
 Game.OVERRIDE_TEXT_SPEED = 1.5;
 ```
 
-b: All our problematic tweets have come back to roost!
+b: Bütün sorunlu tweet'lerimiz başımıza patladı!
 
 ```
 bb({body:"fear", eyes:"fear", mouth:"normal"});
 Game.OVERRIDE_TEXT_SPEED = 1.7;
 ```
 
-b: We're gonna get called out and cancelled and dragged with a rope on horseback down the information superhighway!
+b: İfşa edilip linçleneceğiz, bilgi otoyolunda at sırtında iple sürükleneceğiz!
 
 ```
 hong({mouth:"shock", eyes:"shock"});
@@ -991,7 +991,7 @@ hong({mouth:"anger", eyes:"anger"});
 Game.OVERRIDE_TEXT_SPEED = 1.5;
 ```
 
-h: Why are you like this?!
+h: Sen niye böylesin ya?!
 
 (#act1f)
 
@@ -1002,14 +1002,14 @@ bb({eyes:"fear"});
 Game.OVERRIDE_TEXT_SPEED = 1.5;
 ```
 
-b: We're spreading disinformation! We're destroying trust in a free press!
+b: Dezenformasyon yayıyoruz! Özgür basına olan güveni yıkıyoruz!
 
 ```
 bb({body:"scream"});
 Game.OVERRIDE_TEXT_SPEED = 1.5;
 ```
 
-b: We're the reason fascism will arise from the rubble of democracy!
+b: Demokrasinin enkazından faşizmin doğmasının sebebi biz olacağız!
 
 ```
 bb({body:"normal", eyes:"anger"});
@@ -1025,7 +1025,7 @@ Game.OVERRIDE_TEXT_SPEED = 1.5;
 _.factcheck = true;
 ```
 
-h: Why are you like this?!
+h: Sen niye böylesin ya?!
 
 (#act1f)
 
@@ -1036,13 +1036,13 @@ bb({eyes:"fear"});
 Game.OVERRIDE_TEXT_SPEED = 1.5;
 ```
 
-b: Do you want to have a pretzel for a spine?! Stop hunching over your screen!
+b: Omurgan simide dönsün mü istiyorsun?! Ekranın üstüne kamburunu çıkarmayı kes!
 
 ```
 bb({body:"meta"});
 ```
 
-b: That means you too.
+b: Bu senin için de geçerli.
 
 ```
 bb({body:"normal", mouth:"normal"});
@@ -1058,7 +1058,7 @@ hong({mouth:"anger", eyes:"anger"});
 Game.OVERRIDE_TEXT_SPEED = 1.5;
 ```
 
-h: Why are you like this?!
+h: Sen niye böylesin ya?!
 
 (#act1f)
 
@@ -1066,27 +1066,27 @@ h: Why are you like this?!
 
 `hong({mouth:"sad", eyes:"sad"});`
 
-h: Hm... that looks really fun.
+h: Hım... çok eğlenceli görünüyor.
 
-h: Maybe I shouldn't have ignored the invite?
+h: Belki de daveti görmezden gelmemeliydim?
 
 `bb({mouth:"normal", eyes:"normal"});`
 
-[Keep ignoring, we're still party poopers.](#act1e_ignore_continue)
+[Görmezden gelmeye devam, zaten oyunbozanız.](#act1e_ignore_continue)
 
-[Actually, say yes.](#act1e_ignore_changetoyes)
+[Aslında, evet de.](#act1e_ignore_changetoyes)
 
-[Actually, say no.](#act1e_ignore_changetono)
+[Aslında, hayır de.](#act1e_ignore_changetono)
 
 # act1e_ignore_continue
 
 `hong({eyes:"annoyed"});`
 
-h: It's kinda rude to keep ignoring them though, no?
+h: Yine de görmezden gelmeye devam etmek biraz kabalık değil mi?
 
 `bb({eyes:"normal_right"});`
 
-b: Well other people always ignore *us*, so
+b: E başkaları da hep *bizi* görmezden geliyor, yani
 
 ```
 hong({mouth:"shock", eyes:"shock"});
@@ -1097,7 +1097,7 @@ attack("18p", "alone");
 
 `bb({eyes:"normal"});`
 
-b: so let's just call it even.
+b: yani ödeşmiş sayalım.
 
 (#act1f)
 
@@ -1105,9 +1105,9 @@ b: so let's just call it even.
 
 `hong({eyes:"surprise", mouth:"smile"});`
 
-h: You're... letting me have fun?
+h: Eğlenmeme... izin mi veriyorsun?
 
-b: Well, I mean, loneliness *can* kill us.
+b: Şey, yani, yalnızlık bizi *gerçekten* öldürebilir.
 
 `hong({eyes:"neutral", mouth:"neutral"});`
 
@@ -1117,7 +1117,7 @@ b: Well, I mean, loneliness *can* kill us.
 
 `bb({eyes:"narrow"});`
 
-b: It's too crowded. Crowds are dangerous.
+b: Çok kalabalık. Kalabalıklar tehlikelidir.
 
 (#act1e_yes_changetono)
 
@@ -1129,60 +1129,60 @@ hong({mouth:"neutral", eyes:"neutral"});
 bb({body:"normal", mouth:"normal", eyes:"normal"});
 ```
 
-h: Whatever. New Tinder notification.
+h: Her neyse. Yeni Tinder bildirimi.
 
 `bb({eyes:"uncertain"})`
 
-b: What, that hookup app?
+b: Ne, şu takılma uygulaması mı?
 
 `hong({eyes:"annoyed"})`
 
-h: It's not a hookup app, it's just a way to meet new peopl--
+h: Takılma uygulaması değil, sadece yeni insanlarla tanışma yol--
 
 `bb({eyes:"narrow"})`
 
-b: It's a hookup app.
+b: Takılma uygulaması.
 
 ```
 hong({eyes:"surprise", mouth:"smile"});
 bb({eyes:"normal"});
 ```
 
-h: Oh, I got a match! They look cute!
+h: Aa, eşleşmem var! Tatlı görünüyor!
 
 ```
 bb({eyes:"narrow_eyebrow"});
 hong({eyes:"sad", mouth:"anger"})
 ```
 
-h: Please don't ruin this for m--
+h: Lütfen bunu da berbat etm--
 
 ```
 bb({body:"panic"});
 Game.OVERRIDE_TEXT_SPEED = 2.0;
 ```
 
-b: DANGER DANGER DANGER DANGER DANGER DANGER
+b: TEHLİKE TEHLİKE TEHLİKE TEHLİKE TEHLİKE TEHLİKE
 
 `bb({body:"fear", eyes:"fear", mouth:"normal"})`
 
-[We're being *used* by other people.](#act1f_used_by_others)
+[Başkaları tarafından *kullanılıyoruz*.](#act1f_used_by_others)
 
-[We're just *using* other people.](#act1f_using_others)
+[Biz de başkalarını *kullanıyoruz*.](#act1f_using_others)
 
-[YOUR MATCH IS A SERIAL KILLER](#act1f_killer)
+[EŞLEŞTİĞİN KİŞİ BİR SERİ KATİL](#act1f_killer)
 
 # act1f_used_by_others
 
 `bb({body:"point_crotch", eyes:"normal", mouth:"normal"})`
 
-b: Random hookups may be able to fill the hole down there,
+b: Rastgele kaçamaklar aşağıdaki boşluğu doldurabilir belki,
 
-b: but they can never fill the hole...
+b: ama asla şu boşluğu dolduramaz...
 
 `bb({body:"point_heart", eyes:"pretty", mouth:"small"})`
 
-b: in *here*.
+b: *buradaki* boşluğu.
 
 (...1000)
 
@@ -1191,7 +1191,7 @@ bb({body:"normal", mouth:"normal", eyes:"fear"});
 Game.OVERRIDE_TEXT_SPEED = 1.5;
 ```
 
-b: The point is WE'RE GOING TO DIE ALONE
+b: Uzun lafın kısası YALNIZ ÖLECEĞİZ
 
 ```
 hong({mouth:"shock", eyes:"shock"});
@@ -1208,7 +1208,7 @@ attack("18p", "alone");
 
 `bb({eyes:"narrow", mouth:"small"})`
 
-b: You think other people's genitals are Pokémon for us to collect?
+b: İnsanların mahrem yerlerini toplanacak Pokémon mu sanıyorsun?
 
 ```
 bb({body:"sing", eyes:"pretty", mouth:"shut"});
@@ -1222,7 +1222,7 @@ Game.FORCE_TEXT_DURATION = 1000;
 Game.FORCE_NO_VOICE = true;
 ```
 
-b: ♫ (pokemon theme song)-
+b: ♫ (pokémon tema müziği)-
 
 (...5600)
 
@@ -1231,7 +1231,7 @@ bb({mouth:"normal"});
 Game.FORCE_TEXT_DURATION = 2400;
 ```
 
-b: ♫ I wanna be, the ^slut^ti-est-
+b: ♫ En ^fırlama^ ben olmalıyım-
 
 (...500)
 
@@ -1240,7 +1240,7 @@ bb({eyes:"narrow", mouth:"small"});
 Game.FORCE_TEXT_DURATION = 2100;
 ```
 
-b: ♫ Like no one ever was-
+b: ♫ Kimsenin olmadığı kadar-
 
 (...1500)
 
@@ -1249,7 +1249,7 @@ bb({eyes:"pretty"});
 Game.FORCE_TEXT_DURATION = 2300;
 ```
 
-b: ♫ Thighs n' ^ass^, voluptuous breast-
+b: ♫ Bacak, ^kalça^, göz alıcı hatlar-
 
 (...500)
 
@@ -1258,7 +1258,7 @@ bb({eyes:"fear", mouth:"normal"});
 Game.FORCE_TEXT_DURATION = 2000;
 ```
 
-b: ♫ with sweaty ^dick^ and balls!-
+b: ♫ Terli ^kasık^ ve ^popo^lar!-
 
 (...1000)
 
@@ -1267,7 +1267,7 @@ bb({eyes:"smile", mouth:"smile"});
 Game.FORCE_TEXT_DURATION = 1000;
 ```
 
-b: ♫ PERVY-MON! GOTTA CA-
+b: ♫ ÇAPKIN-MON! HEPSİNİ YA-
 
 ```
 Game.FORCE_CANT_SKIP = false;
@@ -1277,7 +1277,7 @@ bb({body:"normal", mouth:"normal", eyes:"normal"});
 Game.OVERRIDE_TEXT_SPEED = 1.5;
 ```
 
-b: The point is we're a manipulative creep.
+b: Kısacası insanları kullanan çıkarcı biriyiz.
 
 ```
 hong({mouth:"shock", eyes:"shock"});
@@ -1295,19 +1295,19 @@ attack("18p", "bad");
 `Game.OVERRIDE_TEXT_SPEED = 1.5;`
 
 {{if _.whitebread}}
-b: They'll trap you in a well and force-feed you white bread to fatten you up so they can wear your skin like a suit!
+b: Seni bir kuyuya kapatıp derini kıyafet gibi giymek için şişmanlatana kadar zorla beyaz ekmek yedirecekler!
 {{/if}}
 
 {{if _.parasite}}
-b: They'll bludgeon you with a pomodoro timer and say "YOU SHOULDA BEEN MORE PRODUCTIVE YOU PARASITE"
+b: Kafana pomodoro sayacıyla vurup "DAHA ÜRETKEN OLMALIYDIN SENİ PARAZİT" diyecekler
 {{/if}}
 
 {{if !_.whitebread && !_.parasite}}
-b: They'll tear your flesh to gory confetti, turn your entrails into streamers, and mix your blood into a punch bowl!
+b: Etini kanlı konfeti gibi parçalayıp iç organlarını süs şeridi yapacaklar, kanını da parti kâsesine karıştıracaklar!
 {{/if}}
 
 {{if !_.whitebread && !_.parasite}}
-b: How's THAT for a party invite?!
+b: NASILMIŞ parti daveti?!
 {{/if}}
 
 ```
@@ -1334,44 +1334,44 @@ h: ...
 
 (...500)
 
-h: i'm so sick of this game.
+h: bu oyundan çok sıkıldım.
 
 (...700)
 
 `Game.OVERRIDE_TEXT_SPEED = 1.5;`
 
 h:
-{{if _.fifteencigs}}"loneliness will kill us"... {{/if}}
-{{if _.parasite}}"we're a society-parasite"... {{/if}}
-{{if _.whitebread}}"don't eat that, it'll kill us"... {{/if}}
-{{if _.subtweet}}"they're talking behind our back"... {{/if}}
-{{if _.badnews}}"the world is burning"... {{/if}}
-{{if _.hookuphole}}"we'll die alone"... {{/if}}
-{{if _.serialkiller}}"they're a serial killer"... {{/if}}
-{{if _.catmilk}}"cats can't digest milk"... {{/if}}
-{{if _.pokemon}}a ^crappy^ parody song... {{/if}}
+{{if _.fifteencigs}}"yalnızlık bizi öldürecek"... {{/if}}
+{{if _.parasite}}"toplum parazitiyiz"... {{/if}}
+{{if _.whitebread}}"onu yeme, bizi öldürecek"... {{/if}}
+{{if _.subtweet}}"arkamızdan konuşuyorlar"... {{/if}}
+{{if _.badnews}}"dünya yanıyor"... {{/if}}
+{{if _.hookuphole}}"yalnız öleceğiz"... {{/if}}
+{{if _.serialkiller}}"o bir seri katil"... {{/if}}
+{{if _.catmilk}}"kediler süt sindiremez"... {{/if}}
+{{if _.pokemon}}^berbat^ bir parodi şarkı... {{/if}}
 
-h: i just want to live my life.
+h: sadece hayatımı yaşamak istiyorum.
 
-h: i just want to be free from all this... pain.
+h: bütün bu... acıdan kurtulmak istiyorum.
 
 `bb({eyes:"look_sad"});`
 
-b: Hey... human...
+b: Hey... insan...
 
 `Game.OVERRIDE_TEXT_SPEED = 0.5;`
 
-b: It'll be okay.
+b: Her şey yoluna girecek.
 
 (...600)
 
 `bb({body:"point_heart", eyes:"look_sad_smile", mouth:"smile"});`
 
-b: As your loyal guard-wolf, I'll always keep an eye out for danger, and do my best to keep you safe.
+b: Sadık bekçi kurdun olarak, gözümü hep tehlikelerin üzerinde tutacağım ve seni korumak için elimden geleni yapacağım.
 
 `bb({body:"normal", eyes:"look_sad", mouth:"smile"});`
 
-b: I promise.
+b: Söz veriyorum.
 
 (...600)
 
@@ -1380,29 +1380,29 @@ bb({body:"normal", eyes:"normal", mouth:"normal"});
 hong({body:"phone1", eyes:"neutral", mouth:"neutral"});
 ```
 
-h: Last app. Instagram. What you got?
+h: Son uygulama. Instagram. Neler varmış?
 
 `hong({eyes:"sad"});`
 
-h: It's... more party pictures.
+h: Yine... parti fotoğrafları.
 
 `hong({mouth:"sad"});`
 
-h: Everyone looks so happy. Free from worry. Free from anxiety.
+h: Herkes çok mutlu görünüyor. Endişesiz. Kaygısız.
 
 `hong({mouth:"anger"});`
 
-h: God, why can't I be like them? Why can't I just be *normal?*
+h: Tanrım, ben niye onlar gibi olamıyorum? Niye sadece *normal* olamıyorum?
 
 `bb({eyes:"normal_right"});`
 
-b: Speaking of parties, about this weekend's invite. Here's my FINAL decision:
+b: Partilerden söz açılmışken, bu hafta sonunun daveti hakkında. İşte SON kararım:
 
 `bb({eyes:"normal"});`
 
-[We should go.](#act1g_go) `Game.OVERRIDE_CHOICE_LINE=true`
+[Gitmeliyiz.](#act1g_go) `Game.OVERRIDE_CHOICE_LINE=true`
 
-[We should not go.](#act1g_dont) `Game.OVERRIDE_CHOICE_LINE=true`
+[Gitmemeliyiz.](#act1g_dont) `Game.OVERRIDE_CHOICE_LINE=true`
 
 # act1g_go
 
@@ -1418,39 +1418,39 @@ b: Speaking of parties, about this weekend's invite. Here's my FINAL decision:
 
 # act1h
 
-b: We sh--
+b: Git--
 
 ```
 bb({eyes:"wat", mouth:"small"});
 hong({body:"2_fuck"});
 ```
 
-h: *^FUCK^.*
+h: *^DEFOL^.*
 
 `hong({body:"2_you"});`
 
-h: YOU.
+h: GİT.
 
 (...500)
 
-b: w
+b: n
 
 (...1500)
 
 `bb({eyes:"wat_2"});`
 
-b: wha?
+b: ne?
 
 `hong({body:"phone1", eyes:"anger", mouth:"anger"});`
 
-h: I'm going to say YES to that party,
+h: O partiye EVET diyeceğim,
 
 {{if _.act1g=="go"}}
-h: NOT because you want me to, but because *I* want to.
+h: Sen istedin diye DEĞİL, *BEN* istediğim için.
 {{/if}}
 
 {{if _.act1g=="dont"}}
-h: Precisely BECAUSE you don't want me to.
+h: Tam da sen istemediğin İÇİN.
 {{/if}}
 
 ```
@@ -1458,14 +1458,14 @@ hong({body:"putaway"});
 sfx("rustle");
 ```
 
-h: You're NOT in control of me.
+h: Kontrolün bende DEĞİL.
 
 ```
 sfx("rustle2");
 hong({body:"0_sammich", eyes:"0_annoyed", mouth:"0_neutral"});
 ```
 
-h: Now excuse me while I eat this delicious sandwich in ^goddamn^ peace.
+h: Şimdi izninle şu nefis sandviçi sonunda huzur içinde yiyeceğim.
 
 `hong({body:"2_sammich_eat"});`
 
@@ -1503,11 +1503,11 @@ b: ..................
 
 `bb({mouth:"normal"});`
 
-[AHHHH WE'RE GONNA DIE](#act1h_death) `Game.OVERRIDE_CHOICE_LINE = true;`
+[AAAHHH ÖLECEĞİZ](#act1h_death) `Game.OVERRIDE_CHOICE_LINE = true;`
 
-[AHHHH EVERYONE HATES US](#act1h_loneliness) `Game.OVERRIDE_CHOICE_LINE = true;`
+[AAAHHH HERKES BİZDEN NEFRET EDİYOR](#act1h_loneliness) `Game.OVERRIDE_CHOICE_LINE = true;`
 
-[AHHHH WE'RE HORRIBLE PEOPLE](#act1h_worthless) `Game.OVERRIDE_CHOICE_LINE = true;`
+[AAAHHH KORKUNÇ İNSANLARIZ](#act1h_worthless) `Game.OVERRIDE_CHOICE_LINE = true;`
 
 # act1h_death
 
@@ -1516,7 +1516,7 @@ bb({body:"fear"});
 Game.OVERRIDE_TEXT_SPEED = 3;
 ```
 
-b: AHHHH WE'RE GONNA DIE AAAAAAHHHHHHH
+b: AAAHHH ÖLECEĞİZ AAAAAAHHHHHHH
 
 ```
 hong({body:"3_defeated1"});
@@ -1534,7 +1534,7 @@ bb({body:"fear"});
 Game.OVERRIDE_TEXT_SPEED = 3;
 ```
 
-b: AHHHH EVERYONE HATES US AAAAAAHHHHHHH
+b: AAAHHH HERKES BİZDEN NEFRET EDİYOR AAAAAAHHHHHHH
 
 ```
 hong({body:"3_defeated1"});
@@ -1552,7 +1552,7 @@ bb({body:"fear"});
 Game.OVERRIDE_TEXT_SPEED = 3;
 ```
 
-b: AHHHH WE'RE HORRIBLE PEOPLE AAAAAAHHHHHHH
+b: AAAHHH KORKUNÇ İNSANLARIZ AAAAAAHHHHHHH
 
 ```
 hong({body:"3_defeated1"});
@@ -1570,39 +1570,39 @@ bb({mouth:"smile_lock", eyes:"smile", body:"normal"});
 music('battle', {volume:0.5});
 ```
 
-n: CONGRATULATIONS
+n: TEBRİKLER
 
 (...500)
 
-n: YOU'VE SUCCESSFULLY PROTECTED YOUR HUMAN'S PHYSICAL + SOCIAL + MORAL NEEDS
+n: İNSANININ FİZİKSEL + SOSYAL + AHLAKİ İHTİYAÇLARINI BAŞARIYLA KORUDUN
 
-n: WHY, LOOK HOW GRATEFUL THEY ARE!
+n: BAK, NE KADAR DA MİNNETTAR!
 
 (...500)
 
-n: NOW THAT THEIR ENERGY IS ZERO, YOU CAN DIRECTLY CONTROL THEIR ACTIONS
+n: ARTIK ENERJİSİ SIFIR OLDUĞUNA GÖRE, EYLEMLERİNİ DOĞRUDAN KONTROL EDEBİLİRSİN
 
 `bb({mouth:"smile", eyes:"normal"});`
 
-n: PICK YOUR ENDING MOVE
+n: BİTİRİCİ HAMLEYİ SEÇ
 
 `bb({mouth:"small_lock", eyes:"fear"});`
 
-n: *FINISH THEM*
+n: *İŞİNİ BİTİR*
 
-[{FIGHT: Punish your stressful phone!}](#act1i_phone) `Game.OVERRIDE_CHOICE_LINE=true`
+[{SAVAŞ: Stres veren telefonunu cezalandır!}](#act1i_phone) `Game.OVERRIDE_CHOICE_LINE=true`
 
-[{FLIGHT: Curl up in a ball and cry!}](#act1i_cry) `Game.OVERRIDE_CHOICE_LINE=true`
+[{KAÇ: Top gibi kıvrıl ve ağla!}](#act1i_cry) `Game.OVERRIDE_CHOICE_LINE=true`
 
 # act1i_phone
 
 `bb({mouth:"normal", eyes:"narrow"})`
 
-b: Your phone was giving you a panic attack!
+b: Telefonun sana panik atak geçirtiyordu!
 
 `bb({eyes:"anger"})`
 
-b: Zuckerberg and Co are hijacking your mental health for venture capitalist money!
+b: Zuckerberg ve tayfası risk sermayesi uğruna ruh sağlığını rehin alıyor!
 
 ```
 bb({body:"fear", eyes:"fear"});
@@ -1610,7 +1610,7 @@ hong({body:"3_defeated2"});
 Game.OVERRIDE_TEXT_SPEED = 1.5;
 ```
 
-b: Punish your phone! Destroy it! Kill it!
+b: Telefonunu cezalandır! Parçala! Yok et!
 
 ```
 Game.OVERRIDE_TEXT_SPEED = 2.5;
@@ -1619,7 +1619,7 @@ hong({body:"3_defeated3"});
 _.act1_ending = "fight";
 ```
 
-b: KILL IT KILL IT KILL IT KILL IT KILL IT KILL IT KILL IT KILL IT KILL IT KILL IT KILL IT KILL IT KILL IT KILL IT KILL IT KILL I--
+b: YOK ET YOK ET YOK ET YOK ET YOK ET YOK ET YOK ET YOK ET YOK ET YOK ET YOK ET YOK ET YOK ET YOK ET YOK ET YOK E--
 
 (#act1j)
 
@@ -1627,7 +1627,7 @@ b: KILL IT KILL IT KILL IT KILL IT KILL IT KILL IT KILL IT KILL IT KILL IT KILL 
 
 `bb({eyes:"fear", mouth:"normal"})`
 
-b: The whole world is filled with danger!
+b: Bütün dünya tehlikelerle dolu!
 
 ```
 bb({body:"fear"});
@@ -1635,7 +1635,7 @@ hong({body:"3_defeated2"});
 Game.OVERRIDE_TEXT_SPEED = 1.5;
 ```
 
-b: Do like the armadillo! Curl up into a ball for self-defense!
+b: Armadillo gibi yap! Öz savunma için top gibi kıvrıl!
 
 ```
 Game.OVERRIDE_TEXT_SPEED = 2.5;
@@ -1644,7 +1644,7 @@ hong({body:"3_defeated3"});
 _.act1_ending = "flight";
 ```
 
-b: CURL UP AND CRY CURL UP AND CRY CURL UP AND CRY CURL UP AND CRY CURL UP AND CRY CURL UP AND CR-- 
+b: KIVRIL VE AĞLA KIVRIL VE AĞLA KIVRIL VE AĞLA KIVRIL VE AĞLA KIVRIL VE AĞLA KIVRIL VE AĞ--
 
 (#act1j)
 

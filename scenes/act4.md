@@ -14,7 +14,7 @@ Game.FORCE_CANT_SKIP = false;
 Game.CLICK_TO_ADVANCE = true;
 ```
 
-n3: (game auto-saved)
+n3: (oyun otomatik kaydedildi)
 
 ```
 Game.clearText();
@@ -208,42 +208,42 @@ hong({body:"sigh_2"});
 bb({eyes:"look_down"});
 ```
 
-h: *sigh*
+h: *of*
 
 ```
 hong({body:"hold", eyes:"normal", mouth:"normal"});
 bb({eyes:"normal"});
 ```
 
-h: So what the ^hell^ was the moral of this story?
+h: Peki bu hikâyeden çıkaracağımız ^lanet^ ders neydi?
 
 `hong({body:"one_up", eyes:"annoyed"})`
 
-h: What did we even *learn*? I *was* being stupid, my "friends" *were* using me, and we almost frickin' *died*.
+h: Ne *öğrendik* ki sanki? Aptallık *ettim*, "arkadaşlarım" beni *kullandı* ve neredeyse *ölüyorduk* be.
 
 `hong({body:"normal", eyes:"normal"})`
 
 {{if _.INJURED}}
-[Yeah, not to mention the hospital bill.](#act4a_bill)
+[Evet, hastane faturası da cabası.](#act4a_bill)
 {{/if}}
 
 {{if !_.INJURED}}
-[Yeah, not to mention the liver damage.](#act4a_liver)
+[Evet, karaciğer hasarı da cabası.](#act4a_liver)
 {{/if}}
 
-[Yeah, that *was* the worst-case scenario.](#act4a_worst)
+[Evet, en kötü senaryo *buydu* zaten.](#act4a_worst)
 
-[Yeah, I was right.](#act4a_right)
+[Evet, ben haklıydım.](#act4a_right)
 
 # act4a_bill
 
 `hong({eyes:"annoyed_l", mouth:"narrow"});`
 
-h: Right. I don't think my insurance plan covers "being a dumb^ass^".
+h: Doğru. Sigortam "^aptallık^ yapma"yı kapsamıyordur herhâlde.
 
 `hong({eyes:"annoyed", mouth:"normal"});`
 
-b: And yet... we survived!
+b: Yine de... hayatta kaldık!
 
 `hong({eyes:"normal"});`
 
@@ -255,11 +255,11 @@ h: ?
 
 `bb({eyes:"normal_d"});`
 
-b: We definitely shaved a few years off our life expectancy...
+b: Ömrümüzden birkaç yıl yediğimiz kesin...
 
 `bb({eyes:"surprise"});`
 
-b: But at least we still *have* a life expectancy! We survived!
+b: Ama en azından hâlâ bir ömrümüz *var*! Hayatta kaldık!
 
 ```
 hong({eyes:"surprise"});
@@ -274,13 +274,13 @@ h: ?
 
 `bb({eyes:"normal_d"});`
 
-b: And yet...
+b: Yine de...
 
-h: Hm?
+h: Hı?
 
 `bb({eyes:"surprise"});`
 
-b: We survived!
+b: Hayatta kaldık!
 
 (#act4b)
 
@@ -288,19 +288,19 @@ b: We survived!
 
 `bb({eyes:"normal_d"});`
 
-b: But... you were right, too.
+b: Ama... sen de haklıydın.
 
 `hong({eyes:"surprise"});`
 
-h: Hm?
+h: Hı?
 
 `bb({eyes:"normal"});`
 
-b: I *was* the wolf who cried wolf. So when *actual* danger came, you – justifiably – didn't believe me.
+b: Yalancı çoban gibi hep "kurt var" diye bağıran bendim. *Gerçek* tehlike gelince bana haklı olarak inanmadın.
 
 `bb({eyes:"surprise_r"});`
 
-b: And yet, we survived!
+b: Yine de hayatta kaldık!
 
 (#act4b)
 
@@ -311,16 +311,16 @@ bb({eyes:"normal", mouth:"normal"});
 hong({eyes:"normal", mouth:"normal"});
 ```
 
-b: Despite everything, we're still here.
+b: Her şeye rağmen hâlâ buradayız.
 
 `hong({eyes:"suspect"});`
 
 {{if _.INJURED}}
-h: You seem pretty calm considering we just had a near-death experience.
+h: Az kalsın ölümden döndüğümüzü düşünürsek bayağı sakin görünüyorsun.
 {{/if}}
 
 {{if !_.INJURED}}
-h: You seem pretty calm considering we just had a *near*-near-death experience.
+h: Az kalsın ölümden dönmenin *kıyısından* döndüğümüzü düşünürsek bayağı sakinsin.
 {{/if}}
 
 ```
@@ -328,21 +328,21 @@ hong({eyes:"normal"});
 bb({eyes:"annoyed_d", mouth:"narrow"});
 ```
 
-b: Well, it makes everything else less scary in comparison. It's also got me thinking.
+b: Eh, bunun yanında diğer her şey daha az korkutucu geliyor. Bir de beni düşündürdü.
 
 `bb({eyes:"normal", mouth:"normal"});`
 
-b: If me fighting you sucks, because it doesn't protect you...
+b: Benim seninle savaşmam işe yaramıyorsa, çünkü seni korumuyorsa...
 
-h: But me fighting you *also* sucks, because it just makes you yell louder...
+h: Ama benim seninle savaşmam *da* işe yaramıyorsa, çünkü sadece daha çok bağırmana yol açıyorsa...
 
 `bb({eyes:"normal_r"})`
 
-b: Then maybe...
+b: O zaman belki...
 
 `bb({eyes:"normal"})`
 
-h: Maybe we don't have to fight.
+h: Belki de savaşmamız gerekmiyordur.
 
 ```
 Game.FORCE_CANT_SKIP = true;
@@ -381,15 +381,15 @@ music('dontfight',{fade:5, volume:0.6});
 bb({eyes:"annoyed_d"});
 ```
 
-b: I'm not a Big Bad Wolf. But I'm not a guard-wolf either.
+b: Ben Koca Kötü Kurt değilim. Ama bekçi kurdu da değilim.
 
 `bb({eyes:"sad_d"})`
 
-b: I'm a battered shelter dog.
+b: Barınaktan çıkmış, hırpalanmış bir köpeğim.
 
 `bb({eyes:"sad"})`
 
-b: We've been through rough stuff. Maybe trauma or neglect. That's why I sometimes over-react and go:
+b: Zor şeyler yaşadık. Belki travma, belki ihmal. Bu yüzden bazen aşırı tepki verip şöyle yapıyorum:
 
 ```
 sfx("yaps", {volume:0.6});
@@ -400,7 +400,7 @@ Game.FORCE_TEXT_DURATION = 90;
 Game.FORCE_NO_VOICE = true;
 ```
 
-b: YAP YAP YAP YAP YAP
+b: HAV HAV HAV HAV HAV
 
 (...1884)
 
@@ -410,35 +410,35 @@ Game.FORCE_CANT_SKIP = false;
 bb({body:"normal", mouth:"scream", eyes:"scream_sad"});
 ```
 
-b: But I don't *want* to be a cowardly dog! I want to protect you! I want to be a good dog!
+b: Ama korkak bir köpek olmak *istemiyorum*! Seni korumak istiyorum! İyi bir köpek olmak istiyorum!
 
 `bb({eyes:"sad", mouth:"normal"});`
 
-b: Human... will you help tame this wolf?
+b: İnsan... bu kurdu evcilleştirmeme yardım eder misin?
 
 `hong({eyes:"sad"})`
 
-h: I... I'll try.
+h: Ben... denerim.
 
 `hong({eyes:"normal_l", body:"chin", mouth:"narrow"})`
 
-h: Okay. Healthy relationship with emotions. Relationships need communication. So, let's communicate.
+h: Tamam. Duygularla sağlıklı ilişki. İlişkiler iletişim ister. O zaman iletişim kuralım.
 
 `hong({eyes:"normal", body:"hands_1", mouth:"normal"})`
 
-h: The next five minutes are going to sound super cheesy, but let's fake it 'til we make it.
+h: Önümüzdeki beş dakika aşırı yapay gelebilir ama alışana kadar rol yapalım.
 
 ```
 hong({body:"hands_2", mouth:"normal"});
 ```
 
-h: Dear inner wolf... how are *you* feeling?
+h: Sevgili içimdeki kurt... *sen* nasıl hissediyorsun?
 
-n2: TOTAL FEARS USED:
+n2: KULLANILAN TOPLAM KORKU:
 
-n2: *HARMED* {{_.attack_harm_total}}, *UNLOVED* {{_.attack_alone_total}}, *BAD PERSON* {{_.attack_bad_total}}
+n2: *ZARAR GÖRMEK* {{_.attack_harm_total}}, *SEVİLMEMEK* {{_.attack_alone_total}}, *KÖTÜ BİRİ OLMAK* {{_.attack_bad_total}}
 
-n2: WHAT FEAR DO YOU WANT TO TALK ABOUT FIRST? (YOU CAN DO THE OTHERS LATER)
+n2: ÖNCE HANGİ KORKUDAN KONUŞALIM? (DİĞERLERİNİ SONRA KONUŞABİLİRSİN)
 
 ```
 _.a4_fears_discussed = 0;
@@ -447,11 +447,11 @@ hong({body:"normal"});
 bb({eyes:"normal"});
 ```
 
-[I'm scared we'll be harmed.](#act4_harm)
+[Zarar göreceğiz diye korkuyorum.](#act4_harm)
 
-[I'm scared we'll be alone.](#act4_alone)
+[Yalnız kalacağız diye korkuyorum.](#act4_alone)
 
-[I'm scared we're bad people.](#act4_bad)
+[Kötü biriyiz diye korkuyorum.](#act4_bad)
 
 # act4_harm
 
@@ -462,92 +462,92 @@ _.a4_fears_discussed += 1;
 
 `bb({eyes:"normal_d"})`
 
-b: I want to protect your need for physical safety,
+b: Fiziksel güvenlik ihtiyacını korumak istiyorum,
 
 `bb({eyes:"sad_d"})`
 
-b: But the *whole world* seems so dangerous. So full of tragedy and evil.
+b: Ama *tüm dünya* çok tehlikeli görünüyor. Trajedi ve kötülükle dolu.
 
 `bb({eyes:"sad"})`
 
 {{if _.a4_fears_discussed==1}}
-b: I dunno, enough of *me* choosing what to say next. What do *you* say, human?
+b: Bilmem, hep *benim* ne diyeceğimi seçtiğim yeter. *Sen* ne diyorsun, insan?
 {{/if}}
 
 {{if _.a4_fears_discussed==2}}
-b: Again, back to you, human. What do you think?
+b: Söz yine sende, insan. Sen ne düşünüyorsun?
 {{/if}}
 
 {{if _.a4_fears_discussed==3}}
-b: More thoughts, human?
+b: Başka bir fikrin var mı, insan?
 {{/if}}
 
 `Game.OVERRIDE_CHOICE_SPEAKER = "h"`
 
-[You're right. So let's protect ourselves.](#act4_harm_skills)
+[Haklısın. O zaman kendimizi koruyalım.](#act4_harm_skills)
 
-[Let's expose ourselves to *more* danger.](#act4_harm_exposure)
+[Kendimizi *daha fazla* tehlikeye maruz bırakalım.](#act4_harm_exposure)
 
-[Thank you.](#act4_thanks) `_.thanks_for = "physical safety";`
+[Teşekkür ederim.](#act4_thanks) `_.thanks_for = "fiziksel güvenliğimi";`
 
 # act4_harm_skills
 
 `bb({eyes:"look_down", body:"paw"})`
 
-b: But... how? I have fangs and claws, but I'm just a metaphor.
+b: Ama... nasıl? Dişlerim ve pençelerim var ama ben sadece bir metaforum.
 
 ```
 bb({ body:"normal", eyes:"normal" });
 hong({ body:"one_up", eyes:"surprise" });
 ```
 
-h: We could learn self-defense? Join a community that protects each other? Improve our general health & personal boundaries?
+h: Öz savunma öğrenebiliriz? Birbirini kollayan bir topluluğa katılabiliriz? Genel sağlığımızı ve kişisel sınırlarımızı güçlendirebiliriz?
 
 ```
 bb({ eyes:"annoyed_r" });
 hong({ body:"normal", eyes:"normal" });
 ```
 
-b: Maybe, but...
+b: Olabilir ama...
 
-[Where do we even start?](#act4_harm_skills_start)
+[Nereden başlayacağız ki?](#act4_harm_skills_start)
 
-[What if they still don't work?](#act4_harm_skills_work)
+[Ya yine de işe yaramazlarsa?](#act4_harm_skills_work)
 
-[What if we go overboard on "safety"?](#act4_harm_skills_overboard)
+[Ya "güvenlik" işini abartırsak?](#act4_harm_skills_overboard)
 
 # act4_harm_skills_start
 
 `bb({ eyes:"sad_d" })`
 
-b: There's so much to do, so much we need to fix about ourselves. What do we even *begin* with?
+b: Yapacak çok şey var, kendimizde düzeltecek çok şey var. Nereden *başlayacağız* ki?
 
 `hong({ body:"shrug", eyes:"surprise" })`
 
-h: We're beginning right now.
+h: Tam şu anda başlıyoruz.
 
 `bb({ eyes:"normal", mouth:"narrow" })`
 
-b: Eh?
+b: He?
 
 ```
 bb({ body:"normal", mouth:"normal" });
 hong({ body:"normal", mouth:"normal", eyes:"normal"});
 ```
 
-h: We're practicing good communication right now. Which will help us detect danger better, with fewer false positives,
+h: Şu an sağlıklı iletişim pratiği yapıyoruz. Bu da tehlikeyi daha az yanlış alarmla, daha iyi fark etmemizi sağlayacak,
 
 `hong({ eyes:"surprise" });`
 
-h: And *that* will help protect us from harm!
+h: *Bu* da bizi zarardan korumaya yardım edecek!
 
 `hong({ eyes:"normal", mouth:"normal" });`
 
-h: Therefore: this *is* self-defense training.
+h: Dolayısıyla: işte *bu*, öz savunma eğitimidir.
 
 `bb({ eyes:"normal_r" })`
 
-b: Huh. I was expecting more of this:
+b: Hı. Ben daha çok şunu bekliyordum:
 
 ```
 Game.FORCE_CANT_SKIP = true;
@@ -567,26 +567,26 @@ sfx("hiya");
 
 `bb({ eyes:"normal" });`
 
-h: True, there's no way to 100% protect ourselves...
+h: Doğru, kendimizi %100 korumanın yolu yok...
 
 `hong({ body:"one_up" });`
 
-h: But even a 1% improvement is still worth something, right?
+h: Ama %1'lik bir iyileşme bile hiç yoktan iyidir, değil mi?
 
 ```
 bb({ eyes:"annoyed" });
 hong({ normal:"one_up" });
 ```
 
-b: You're seeing the glass as not 99% empty, but 1% full?
+b: Bardağın %99'unu boş değil, %1'ini dolu mu görüyorsun?
 
 `bb({ eyes:"normal" });`
 
-h: Which is still worth something if you're stranded in the desert.
+h: Çölde mahsur kaldıysan o %1 bile çok şey ifade eder.
 
 `bb({ eyes:"closed" });`
 
-b: Well. Bottoms up, then.
+b: Eh. Şerefe o zaman.
 
 (#act4_something_else)
 
@@ -594,26 +594,26 @@ b: Well. Bottoms up, then.
 
 `bb({ body:"chest", eyes:"annoyed" })`
 
-b: I mean, the whole reason you ignored my warnings was because *I* went overboard with safety! 
+b: Yani uyarılarımı görmezden gelmenin tek sebebi, güvenlik işini *benim* abartmamdı!
 
 `bb({ body:"normal", eyes:"normal" })`
 
-h: Naw, you're right. We would want to do safety in moderation. Everything in moderation.
+h: Yok, haklısın. Güvenliği kararında tutmalıyız. Her şeyin fazlası zarar.
 
 `bb({ eyes:"suspect" })`
 
-b: Sorry, *EVERYTHING* in moderation?
+b: Pardon, *HER ŞEYİN* mi kararı?
 
 `hong({ eyes:"annoyed" })`
 
-h: *A moderate number of things* in moderation.
+h: *Makul sayıda şeyin* kararında olması.
 
 ```
 bb({ eyes:"closed" });
 hong({ eyes:"normal" });
 ```
 
-b: Thank you for making your statements recursively self-consistent.
+b: İfadelerini kendi içinde özyinelemeli olarak tutarlı kıldığın için teşekkürler.
 
 (#act4_something_else)
 
@@ -622,45 +622,45 @@ b: Thank you for making your statements recursively self-consistent.
 
 `bb({ mouth:"scream_talk", eyes:"scream", MOUTH_LOCK:true });`
 
-b: *WHAT*
+b: *NE*
 
 ```
 bb({ mouth:"narrow", eyes:"suspect" });
 hong({ body:"one_up" });
 ```
 
-h: I mean, let's say a dog is scared of thunder.
+h: Yani diyelim ki bir köpek gök gürültüsünden korkuyor.
 
 `hong({ body:"hands_1" });`
 
-h: One trick trainers use is to play a recording of thunder at a low volume, then give the dog a treat for staying calm.
+h: Eğitmenlerin kullandığı bir yöntem, kısık seste gök gürültüsü kaydı çalıp sakin kaldığında köpeğe ödül vermektir.
 
 `hong({ body:"hands_2" });`
 
-h: Over several days, the trainer raises the volume bit by bit, until the dog has overcome their fear of thunder.
+h: Birkaç gün içinde eğitmen sesi azar azar açar, ta ki köpek gök gürültüsü korkusunu yenene kadar.
 
 ```
 hong({ body:"normal", eyes:"surprise" });
 bb({ mouth:"normal", eyes:"normal" });
 ```
 
-h: It's called exposure therapy!
+h: Buna maruz bırakma terapisi deniyor!
 
 `hong({ body:"point", eyes:"normal" });`
 
-h: Since you're a dog, it should work for you too, right? All mammals have the same fight-or-flight response.
+h: Sen de köpek olduğuna göre sende de işe yarar, değil mi? Tüm memelilerde aynı savaş-ya-da-kaç tepkisi var.
 
 `hong({ body:"normal" });`
 
-[What if we desensitize *too* much?](#act4_harm_exposure_overboard)
+[Ya *fazla* duyarsızlaşırsak?](#act4_harm_exposure_overboard)
 
-[What if we're exposed to *real* danger?](#act4_harm_exposure_hurt)
+[Ya *gerçek* tehlikeye maruz kalırsak?](#act4_harm_exposure_hurt)
 
-[I'm a wolf, not a dog.](#act4_harm_exposure_dog) `bb({ eyes:"suspect" })`
+[Ben kurdum, köpek değilim.](#act4_harm_exposure_dog) `bb({ eyes:"suspect" })`
 
 # act4_harm_exposure_dog
 
-h: And I'll show you kindness and patience 'til you're domesticated into a cute lil' puppy.
+h: Ben de şefkat ve sabırla seni tatlı mı tatlı bir yavru köpeğe dönüştüreceğim.
 
 `bb({ MOUTH_LOCK:true })`
 
@@ -668,7 +668,7 @@ b: ...
 
 `bb({ eyes:"sad", mouth:"smile" })`
 
-b: D'aw.
+b: Ya ama.
 
 (#act4_something_else)
 
@@ -676,35 +676,35 @@ b: D'aw.
 
 `bb({ eyes:"annoyed" })`
 
-b: We *just* saw what happens if you shut down your fear – you put yourself in *actually* dangerous situations.
+b: Korkunu kapatınca ne olduğunu *az önce* gördük; kendini *gerçekten* tehlikeli durumlara sokuyorsun.
 
 `bb({ eyes:"angry_r", body:"one_up" })`
 
-b: Besides, won't *too* much desensitization turn us into psychopaths?
+b: Hem *aşırı* duyarsızlaşma bizi psikopata çevirmez mi?
 
 `bb({ mouth:"scream", eyes:"scream", body:"two_up" })`
 
-b: Soon we'll give ourselves treats while watching snuff murder porn!
+b: Yakında korku filmlerindeki vahşet sahnelerini izlerken kendimize ödül veririz!
 
 `hong({ eyes:"annoyed" })`
 
-h: I... think there's a line between that and the thunder.
+h: Şey... bununla gök gürültüsü arasında bir çizgi var bence.
 
 `bb({ body:"normal", mouth:"normal", eyes:"suspect" })`
 
-b: But exactly *where*, human? *Where?!*
+b: Ama tam olarak *nerede*, insan? *Nerede?!*
 
 `hong({ eyes:"surprise", body:"one_up" })`
 
-h: I don't know. But *you* can help me!
+h: Bilmiyorum. Ama *sen* bana yardım edebilirsin!
 
 `hong({ eyes:"normal", body:"normal" })`
 
-h: Working and negotiating with you, we'll draw that line.
+h: Seninle konuşup uzlaşarak o çizgiyi birlikte çizeceğiz.
 
 `bb({ body:"paw", mouth:"narrow", eyes:"closed" })`
 
-b: Okay. But I've got no opposable thumbs, so you have to do the drawing.
+b: Tamam. Ama başparmağım yok, yani çizimi senin yapman gerekecek.
 
 (#act4_something_else)
 
@@ -713,11 +713,11 @@ b: Okay. But I've got no opposable thumbs, so you have to do the drawing.
 `bb({ body:"two_up", eyes:"angry_r" })`
 
 {{if _.INJURED}}
-b: For example: we jumped off a freaking *roof!*
+b: Mesela: bildiğin *çatıdan* atladık!
 {{/if}}
 
 {{if !_.INJURED}}
-b: For example: we almost jumped off a freaking *roof!*
+b: Mesela: az kalsın bildiğin *çatıdan* atlıyorduk!
 {{/if}}
 
 ```
@@ -725,17 +725,17 @@ hong({ eyes:"annoyed" });
 bb({ body:"normal", eyes:"annoyed" });
 ```
 
-h: Nah you're right. One *can* go too far.
+h: Yok, haklısın. Fazla ileri *gidilebilir*.
 
 `hong({ eyes:"normal" });`
 
-h: But that's why, if we do exposure therapy, we'll start small, and make small steps upward.
+h: İşte bu yüzden maruz bırakma yapacaksak küçükten başlayıp azar azar ilerleyeceğiz.
 
-h: Just before we hit *actual* danger, we stop.
+h: *Gerçek* tehlikenin hemen eşiğinde duracağız.
 
 `bb({ eyes:"annoyed_r", mouth:"narrow" });`
 
-b: Yeah I draw the line between hearing loud thunder, and standing in a storm with a tall pointy hat.
+b: Evet, yüksek sesli gök gürültüsü dinlemekle fırtınada sivri metal şapka takmak arasındaki sınırı ben de çizerim.
 
 (#act4_something_else)
 
@@ -763,11 +763,11 @@ b: ...
 
 `bb({ eyes:"annoyed" })`
 
-b: Wait, no arguments for or against what I'm feeling? Just... "thank you"?
+b: Dur, hissettiklerime karşı ya da destekleyen hiçbir argüman yok mu? Sadece... "teşekkür ederim" mi?
 
 `hong({ eyes:"surprise", body:"shrug" })`
 
-h: Yeah! Thank you for showing your concern for my {{_.thanks_for}}.
+h: Evet! Benim {{_.thanks_for}} bu kadar önemsediğin için teşekkür ederim.
 
 ```
 bb({ eyes:"closed_annoyed", MOUTH_LOCK:true });
@@ -776,67 +776,67 @@ hong({ eyes:"normal", body:"normal" });
 
 b: ...
 
-h: You okay?
+h: İyi misin?
 
 `bb({ eyes:"super_sad", mouth:"narrow" });`
 
-b: You've never said *thank you* to me before.
+b: Bana daha önce hiç *teşekkür ederim* dememiştin.
 
 `hong({ mouth:"smile" });`
 
-h: Aw you big fuzzy-wuzzy panic-wolf.
+h: Oy benim kocaman tüylü panik kurdum.
 
 (#act4_something_else)
 
 # act4_thanks_2
 
-h: Even if you over-react, I appreciate you looking out for my {{_.thanks_for}}.
+h: Aşırı tepki versen de {{_.thanks_for}} gözetmeye çalışmanı takdir ediyorum.
 
 `bb({ eyes:"annoyed" })`
 
-b: Wait... you're not just repeating "thank you" to avoid actually talking about these fears, are you?
+b: Bir dakika... bu korkular hakkında gerçekten konuşmaktan kaçmak için "teşekkür ederim" deyip geçiştirmiyorsun, değil mi?
 
 ```
 bb({ eyes:"normal" });
 hong({ eyes:"annoyed", body:"chin" });
 ```
 
-h: Well, stuff's complicated, and I don't always have answers ready.
+h: Şey, işler karmaşık ve her zaman hazır cevaplarım olmuyor.
 
 `hong({ eyes:"annoyed_l", body:"one_up" })`
 
-h: It's not like life gives you a list of 3 pre-made dialogue responses.
+h: Hayat da önüne 3 tane hazır diyalog seçeneği koymuyor ki.
 
 `hong({ eyes:"normal", mouth:"smile", body:"normal" })`
 
-h: But for now, I can at least say thanks.
+h: Ama şimdilik en azından teşekkür edebilirim.
 
-b: Well, thank you too, for listening to me patiently.
+b: Eh, beni sabırla dinlediğin için ben de sana teşekkür ederim.
 
 `bb({ eyes:"closed" });`
 
-b: You small hairless flesh-mammal.
+b: Seni küçük, tüysüz memeli canlı.
 
 (#act4_something_else)
 
 # act4_thanks_3
 
-h: Even if your yapping scares me, you're simply trying to protect my {{_.thanks_for}}.
+h: Havlaman beni korkutsa da sadece {{_.thanks_for}} korumaya çalışıyorsun.
 
 `bb({ eyes:"smile_r" });`
 
-b: Okay, if you keep flattering me like this, the internet's gonna get some weird ideas about us.
+b: Bak, bana böyle iltifat etmeye devam edersen internet hakkımızda garip şeyler düşünecek.
 
 ```
 bb({ eyes:"smile" });
 hong({ eyes:"annoyed" });
 ```
 
-h: C'mon, I'm just a vulnerable college-age kid and you're a big, scary wolf. What's the worst that cou--
+h: Amaan, ben sadece savunmasız bir üniversiteliyim, sen de kocaman korkunç bir kurtsun. En kötü ne olabili--
 
 `hong({ eyes:"normal", body:"point" });`
 
-h: Actually, do not answer that.
+h: Yok, bunu hiç cevaplama.
 
 (#act4_something_else)
 
@@ -852,33 +852,33 @@ _.a4_fears_discussed += 1;
 
 `bb({ eyes:"sad_d" });`
 
-b: I want to make sure you fulfil that deep, human need to belong...
+b: O derin insani aidiyet ihtiyacını karşıladığından emin olmak istiyorum...
 
 `bb({ eyes:"sad_u" });`
 
-b: But I worry that if anyone ever knew us – the *real* us – we'd scare them all away.
+b: Ama biri bizi — *gerçek* bizi — tanırsa herkesi korkutup kaçırırız diye endişeleniyorum.
 
 `bb({ eyes:"sad" });`
 
 {{if _.a4_fears_discussed==1}}
-b: I dunno, enough of *me* choosing what to say next. What do *you* say, human?
+b: Bilmem, hep *benim* ne diyeceğimi seçtiğim yeter. *Sen* ne diyorsun, insan?
 {{/if}}
 
 {{if _.a4_fears_discussed==2}}
-b: Again, back to you, human. What do you think?
+b: Söz yine sende, insan. Sen ne düşünüyorsun?
 {{/if}}
 
 {{if _.a4_fears_discussed==3}}
-b: More thoughts, human?
+b: Başka bir fikrin var mı, insan?
 {{/if}}
 
 `Game.OVERRIDE_CHOICE_SPEAKER = "h"`
 
-[I agree: let's work on our social life.](#act4_alone_skills)
+[Katılıyorum: sosyal hayatımız üzerine çalışalım.](#act4_alone_skills)
 
-[I think people like us. Let's find out?](#act4_alone_experiment)
+[Bence insanlar bizi seviyor. Deneyip görelim mi?](#act4_alone_experiment)
 
-[Thank you.](#act4_thanks) `_.thanks_for = "social belonging";`
+[Teşekkür ederim.](#act4_thanks) `_.thanks_for = "sosyal aidiyetimi";`
 
 # act4_alone_skills
 
@@ -887,60 +887,60 @@ bb({ eyes:"normal" });
 hong({ body:"chin" });
 ```
 
-h: We could practice skills like asking questions, listening and empathizing, being open and vulnerable, etc?
+h: Soru sorma, dinleme, empati kurma, açık ve kırılgan olabilme gibi beceriler çalışabiliriz?
 
 `hong({ eyes:"normal_l" });`
 
-h: Or make better social habits, like scheduling time with friends or regularly going to meetups?
+h: Ya da arkadaşlarla buluşma ayarlamak, düzenli etkinliklere gitmek gibi daha iyi sosyal alışkanlıklar edinebiliriz?
 
 `hong({ body:"one_up" });`
 
-h: Could also learn to get more comfortable with rejection.
+h: Reddedilmeyle başa çıkma konusunda da rahatlamayı öğrenebiliriz.
 
 `hong({ eyes:"normal" });`
 
-h: Or learn to know when people *aren't* rejecting us, they're just tired or have Resting ^Bitch^ Face.
+h: Ya da insanların bizi reddetmediğini, sadece yorgun ya da doğuştan "^uyuz^ bakışlı" olduğunu anlamayı.
 
 ```
 hong({ body:"normal" });
 bb({ eyes:"annoyed_r" });
 ```
 
-b: That's a lot of options. But, about "learning social skills"...
+b: Bayağı seçenek var. Ama şu "sosyal beceri öğrenme" konusunda...
 
-[Isn't that *manipulative?*](#act4_alone_skills_manipulative)
+[Bu *manipülatif* değil mi?](#act4_alone_skills_manipulative)
 
-[Won't that make us *easier to manipulate?*](#act4_alone_skills_manipulated)
+[Bu bizi *daha kolay manipüle edilir* yapmaz mı?](#act4_alone_skills_manipulated)
 
-[What if we still fail?](#act4_alone_skills_fail)
+[Ya yine de başarısız olursak?](#act4_alone_skills_fail)
 
 # act4_alone_skills_manipulative
 
 `bb({ eyes:"suspect" });`
 
-b: Aren't serial killers who can read their victims' emotions great at "empathy"?
+b: Kurbanlarının duygularını okuyabilen seri katiller de "empati"de süper değil midir?
 
 `bb({ eyes:"annoyed" });`
 
-b: Didn't Charles Manson win friends and influence people?
+b: Charles Manson da dost kazanıp insanları etkilemedi mi?
 
 `hong({ eyes:"annoyed", body:"chin" });`
 
-h: No, you're right.
+h: Yok, haklısın.
 
-h: "Social skills" mean nothing if we don't genuinely care *for* people.
+h: İnsanlara *gerçekten* değer vermiyorsak "sosyal beceriler" hiçbir şey ifade etmez.
 
 `hong({ body:"normal" });`
 
-h: Basically, just don't be a ^dick^.
+h: Kısacası, ^öküz^ olma yeter.
 
 `bb({ eyes:"annoyed", mouth:"smile" });`
 
-b: That's a motivational poster caption right there.
+b: Tam duvarlık motivasyon sözü oldu bu.
 
 `hong({ body:"shrug", mouth:"narrow" });`
 
-h: “Don't Be A ^Dick^™”
+h: “^Öküz^ Olma™”
 
 (#act4_something_else)
 
@@ -948,29 +948,29 @@ h: “Don't Be A ^Dick^™”
 
 `bb({ eyes:"angry" })`
 
-b: We'll become a Welcome doormat, saying Please and Thank You as people wipe their feet on us!
+b: Kapı paspasına döneriz; millet üstümüzde tepinirken biz "Lütfen" ve "Teşekkürler" der dururuz!
 
 `bb({ mouth:"scream", eyes:"scream" })`
 
-b: We'll kiss so much butt, it'll look like we're wearing brown lipstick!
+b: O kadar çok el etek öperiz ki ağzımız ayakkabı boyasına bulanır!
 
 ```
 bb({ mouth:"normal", eyes:"normal" });
 hong( body:"chin" });
 ```
 
-h: Nah, you're right. "Social skills" can't be just about pleasing others, it's also got to be about setting *boundaries.*
+h: Yok, haklısın. "Sosyal beceri" sadece başkalarını memnun etmek değil, *sınır* koymayı da bilmektir.
 
 `hong( body:"one_up" });`
 
-h: We can't invite others into our home, if we have no walls to hold up our home.
+h: Evimizi ayakta tutacak duvarlarımız yoksa başkalarını evimize davet edemeyiz.
 
 ```
 hong( eyes:"angry", mouth:"narrow" });
 bb( eyes:"annoyed", mouth:"smile" });
 ```
 
-h: Also... re: that lipstick mental image... *ew??*
+h: Ayrıca... o ayakkabı boyası hayali de... *ıy??*
 
 (#act4_something_else)
 
@@ -978,26 +978,26 @@ h: Also... re: that lipstick mental image... *ew??*
 
 `bb({ eyes:"annoyed" });`
 
-h: We might fail. Actually, we *will* fail.
+h: Başarısız olabiliriz. Hatta kesin *olacağız*.
 
 ```
 bb({ eyes:"normal" });
 hong({ eyes:"surprise", body:"shrug" });
 ```
 
-h: And that's fine! Failing is how anyone learns anything new at first!
+h: Ve sorun değil! Yeni bir şeyi öğrenen herkes başta bocalar!
 
 `hong({ body:"normal", eyes:"normal" });`
 
-h: So let's fail forward together, yeah?
+h: O zaman birlikte düşe kalka öğrenelim, olur mu?
 
 `bb({ eyes:"normal_r" });`
 
-b: Sure, I guess... worst-case scenario, we can just skip town and get a new identity.
+b: Olur herhâlde... en kötü senaryoda şehri terk edip yeni kimlik çıkarırız.
 
 `bb({ eyes:"normal" });`
 
-h: Yeah I think that only costs two bitcoins these days.
+h: Evet, bu aralar iki bitcoin'e halloluyormuş galiba.
 
 (#act4_something_else)
 
@@ -1008,33 +1008,33 @@ hong({ body:"one_up" });
 bb({ eyes:"normal" });
 ```
 
-h: We could try some experiments!
+h: Küçük deneyler yapabiliriz!
 
 `hong({ body:"chin" });`
 
-h: We could ping a friend to hang out, reconnect with an old pal, or even just chat with a barista.
+h: Bir arkadaşa takılalım diye mesaj atabilir, eski bir dostla görüşebilir, hatta sadece kahvecideki baristayla sohbet edebiliriz.
 
 `hong({ body:"normal" });`
 
-h: I think we may find we're more likeable than we suspect.
+h: Sanırım tahmin ettiğimizden daha sevilesi olduğumuzu görebiliriz.
 
 `bb({ eyes:"annoyed" });`
 
-[What if these are small, cheap "wins"?](#act4_alone_experiment_cheap)
+[Ya bunlar küçük, ucuz "zaferler"se?](#act4_alone_experiment_cheap)
 
-[What if this is a burden to others?](#act4_alone_experiment_burden)
+[Ya başkalarına yük olursak?](#act4_alone_experiment_burden)
 
-[But small talk isn't the *real* us!](#act4_alone_experiment_real_us)
+[Ama havadan sudan konuşmak *gerçek* biz değiliz ki!](#act4_alone_experiment_real_us)
 
 # act4_alone_experiment_real_us
 
 `bb({ eyes:"sad" });`
 
-b: If we put on a shallow smile, we'll never really connect with anyone,
+b: Yüzeysel bir gülümseme takınırsak kimseyle gerçekten bağ kuramayız,
 
 `bb({ eyes:"super_sad" });`
 
-b: *But* if we open up, other people will see all our messed-up insides!
+b: *Ama* içimizi açarsak, insanlar tüm o karmakarışık hâlimizi görecek!
 
 `hong({body:"chin", mouth:"narrow", MOUTH_LOCK:true})`
 
@@ -1045,64 +1045,64 @@ hong({body:"normal", mouth:"normal"});
 bb({eyes:"normal"});
 ```
 
-h: Roll over.
+h: Sırtüstü yat.
 
-b: What.
+b: Ne.
 
 `hong({body:"hands_1"})`
 
-h: When dogs want to show love and trust, they make themselves vulnerable by exposing their belly.
+h: Köpekler sevgi ve güven göstermek istediklerinde karınlarını açarak kendilerini savunmasız bırakırlar.
 
 `hong({body:"one_up"})`
 
-h: Maybe we're not *yet* secure enough to be too vulnerable, but with enough training,
+h: Belki *henüz* bu kadar açılacak kadar güvende hissetmiyoruz ama yeterince pratikle,
 
 `hong({body:"normal", eyes:"surprise"})`
 
-h: One day we can show people the real us – all messed-up, all human.
+h: Bir gün insanlara gerçek bizi gösterebiliriz; tüm karmaşamızla, tüm insanlığımızla.
 
 ```
 hong({eyes:"normal"});
 bb({ eyes:"super_sad", mouth:"smile", body:"chest" });
 ```
 
-b: I'll roll over if you give me a treat.
+b: Ödül maması verirsen sırtüstü yatarım.
 
 `bb({ eyes:"normal", mouth:"normal" });`
 
-h: No.
+h: Hayır.
 
 (#act4_something_else)
 
 
 # act4_alone_experiment_cheap
 
-b: Saying "hi" to the barista isn't exactly gold-medal performance in the Social Butterfly Olympics.
+b: Baristaya "selam" demek Sosyal Kelebek Olimpiyatları'nda altın madalya sayılmaz pek.
 
 ```
 hong({ body:"point", eyes:"surprise" });
 bb({ eyes:"normal" });
 ```
 
-h: It is for *us!*
+h: *Bizim* için sayılır!
 
 `hong({ body:"one_up", eyes:"annoyed" });`
 
-h: In the social arena, we're not even featherweight class, we're like... quark-weight.
+h: Sosyal arenada tüy sıklet bile değiliz; bildiğin... kuark sıkletiz.
 
 `hong({ body:"normal", eyes:"normal" });`
 
-h: If we have to start with small, cheap wins, so be it. Gotta climb the 1st step before the 1000th step.
+h: Küçük, ucuz zaferlerle başlamamız gerekiyorsa öyle olsun. 1000. basamaktan önce 1. basamağa çıkmak gerek.
 
-b: Yeah! Maybe after saying "Hi", we can advance to saying...
+b: Evet! Belki "Selam" dedikten sonra bir üst seviyeye geçip şöyle deriz...
 
 `bb({ body:"two_up", mouth:"smile", eyes:"smile_u" });`
 
-b: *"How are you?"*
+b: *"Nasılsınız?"*
 
 `hong({ body:"shrug", mouth:"smile", eyes:"surprise_l" });`
 
-h: *"Not much!"*
+h: *"Teşekkürler, size de!"*
 
 (#act4_something_else)
 
@@ -1110,29 +1110,29 @@ h: *"Not much!"*
 
 `bb({ eyes:"suspect_r" })`
 
-b: Maybe the barista just wants to make some dang coffee, not be an *experiment* to see if our social skills suck.
+b: Belki barista sadece kahvesini yapmak istiyordur; sosyal becerilerimiz berbat mı diye *denek* olmak istemiyordur.
 
 `bb({ eyes:"annoyed" })`
 
-h: Well, if it turns out we *are* being a burden...
+h: Eh, eğer gerçekten yük olduğumuzu fark edersek...
 
 ```
 hong({ eyes:"surprise" });
 bb({ eyes:"normal" });
 ```
 
-h: That's good to know, too!
+h: Bunu bilmek de iyi olur!
 
 `hong({ eyes:"normal" });`
 
-h: We can then learn how to pro-actively ask people what they're comfortable with, to know and respect others' boundaries.
+h: O zaman insanlara neyin rahatsız edip etmediğini önceden sormayı, başkalarının sınırlarını bilip saygı duymayı öğreniriz.
 
 ```
 hong({ eyes:"annoyed_l", mouth:"narrow" });
 bb({ eyes:"annoyed", mouth:"smile" });
 ```
 
-h: Y'know, all that "inter-personal skills" ^crap^ we see in counselor brochures.
+h: Bilirsin işte, rehberlik broşürlerinde gördüğümüz o "kişilerarası beceriler" ^zırva^larını.
 
 (#act4_something_else)
 
@@ -1147,43 +1147,43 @@ _.a4_fears_discussed += 1;
 
 `bb({ eyes:"annoyed_r" })`
 
-b: I want to defend your moral needs, that drive to become a better person,
+b: Ahlaki ihtiyaçlarını, daha iyi bir insan olma dürtünü savunmak istiyorum,
 
 `bb({ eyes:"sad_d" })`
 
-b: But it just feels like deep down, we're so fundamentally... broken.
+b: Ama sanki en derinde, özümüzde... bozuk gibiyiz.
 
 `bb({ body:"two_up", eyes:"angry" })`
 
 {{if _.INJURED}}
-b: And don't tell me we're *not* messed up. We jumped off a *roof*.
+b: Ve bana sorunlu *olmadığımızı* söyleme. *Çatıdan* atladık.
 {{/if}}
 
 {{if !_.INJURED}}
-b: And don't tell me we're *not* messed up. We almost jumped off a *roof*.
+b: Ve bana sorunlu *olmadığımızı* söyleme. Az kalsın *çatıdan* atlıyorduk.
 {{/if}}
 
 `bb({ body:"normal", eyes:"sad" })`
 
 {{if _.a4_fears_discussed==1}}
-b: I dunno, enough of *me* choosing what to say next. What do *you* say, human?
+b: Bilmem, hep *benim* ne diyeceğimi seçtiğim yeter. *Sen* ne diyorsun, insan?
 {{/if}}
 
 {{if _.a4_fears_discussed==2}}
-b: Again, back to you, human. What do you think?
+b: Söz yine sende, insan. Sen ne düşünüyorsun?
 {{/if}}
 
 {{if _.a4_fears_discussed==3}}
-b: More thoughts, human?
+b: Başka bir fikrin var mı, insan?
 {{/if}}
 
 `Game.OVERRIDE_CHOICE_SPEAKER = "h"`
 
-[So we're broken. Let's fix us.](#act4_bad_fix)
+[Demek bozuğuz. Kendimizi onaralım.](#act4_bad_fix)
 
-[So we're broken. Let's accept it.](#act4_bad_accept)
+[Demek bozuğuz. Bunu kabullenelim.](#act4_bad_accept)
 
-[Thank you.](#act4_thanks) `_.thanks_for = "moral well-being";`
+[Teşekkür ederim.](#act4_thanks) `_.thanks_for = "ahlaki bütünlüğümü";`
 
 # act4_bad_fix
 
@@ -1192,48 +1192,48 @@ bb({eyes:"normal"});
 hong({body:"chin"});
 ```
 
-h: We could slowly build better habits, get our life more in line with what we value,
+h: Yavaş yavaş daha iyi alışkanlıklar edinebilir, hayatımızı değerlerimizle uyumlu hâle getirebiliriz,
 
 `hong({body:"one_up"});`
 
-h: And if needed, we could get professional help – a therapist or counsellor.
+h: Gerekirse profesyonel yardım da alabiliriz; bir terapist veya danışmandan.
 
 `hong({body:"normal"});`
 
-h: There's ways to fix us.
+h: Kendimizi onarmanın yolları var.
 
-[What if we can't fix it all?](#act4_bad_fix_cant)
+[Ya hepsini düzeltemezsek?](#act4_bad_fix_cant)
 
-[What if we fix *too* much?](#act4_bad_fix_too_much)
+[Ya *fazla* düzeltirsek?](#act4_bad_fix_too_much)
 
-[We can't afford professional help.](#act4_bad_fix_afford)
+[Profesyonel yardıma paramız yetmez.](#act4_bad_fix_afford)
 
 # act4_bad_fix_cant
 
 `hong({eyes:"annoyed"});`
 
-h: Nah, I guess you're right.
+h: Yok, haklısın galiba.
 
-h: We can't fix it all.
+h: Her şeyi düzeltemeyiz.
 
 `bb({mouth:"scream", eyes:"scream_sad"});`
 
-b: Ahhh I knew it we'll always be broken!
+b: Ahhh biliyordum, sonsuza dek bozuk kalacağız!
 
 `hong({eyes:"surprise"});`
 
-h: But we can at least be *less* broken.
+h: Ama en azından *daha az* bozuk olabiliriz.
 
 ```
 bb({mouth:"normal", eyes:"annoyed"});
 hong({eyes:"sad", mouth:"smile"});
 ```
 
-h: Scars heal with time, but they never go away. And that's okay.
+h: Yara izleri zamanla iyileşir ama tamamen geçmez. Ve bu sorun değil.
 
 `bb({eyes:"annoyed_r"});`
 
-b: I guess. Besides,
+b: Öyle galiba. Hem zaten,
 
 ```
 Game.FORCE_TEXT_Y = 460;
@@ -1241,7 +1241,7 @@ Game.clearText();
 publish("act4-sexy", [true]);
 ```
 
-b: Scars are *sexy.*
+b: Yara izleri *çekicidir.*
 
 ```
 Game.FORCE_TEXT_Y = -1;
@@ -1251,7 +1251,7 @@ bb({body:"chest", mouth:"smile_talk", MOUTH_LOCK:true, eyes:"sexy"}, 0);
 hong({eyes:"normal", mouth:"normal"}, 0);
 ```
 
-h: Please do not do that.
+h: Lütfen bunu yapma.
 
 (#act4_something_else)
 
@@ -1259,35 +1259,35 @@ h: Please do not do that.
 
 `bb({ eyes:"angry_d" })`
 
-b: This feels sick to admit, but... some part of me *wants* to have this disorder.
+b: Bunu itiraf etmek garip geliyor ama... bir yanım bu bozukluğa sahip olmayı *istiyor*.
 
 `bb({ eyes:"angry" })`
 
-b: I mean, without it, won't we be *boring?*
+b: Yani o olmazsa *sıkıcı* biri olmaz mıyız?
 
 `bb({ eyes:"sad_r", body:"one_up" })`
 
-b: Without the disorder, won't our art become stale and bland?
+b: Bu bozukluk olmadan sanatımız yavan ve sıradan olmaz mı?
 
 `bb({ eyes:"sad_u", body:"two_up" })`
 
-b: Without the disorder, won't we be unable to connect with our friends who have the disorder?
+b: Bu bozukluk olmadan, aynı sorunu yaşayan arkadaşlarımızla bağ kuramaz hâle gelmez miyiz?
 
 `bb({ eyes:"sad", body:"chest" })`
 
-b: If we're ever content with life, won't we stop driving ourselves to do great things?
+b: Hayattan bir gün memnun olursak, büyük işler başarmak için kendimizi zorlamayı bırakmaz mıyız?
 
 `hong({ MOUTH_LOCK:true })`
 
 h: ...
 
-h: If we even fear... "running out of fears"...
+h: Eğer "korkularımızın tükenmesinden" bile korkuyorsak...
 
-h: I don't think we're gonna run out of fears.
+h: Korkularımızın tükeneceğini pek sanmıyorum.
 
 `bb({ eyes:"smile_u", body:"normal", mouth:"smile" })`
 
-b: Oh, yeah! Whew! What a relief!
+b: A, doğru ya! Oh be! Ne büyük rahatlama!
 
 (#act4_something_else)
 
@@ -1295,53 +1295,53 @@ b: Oh, yeah! Whew! What a relief!
 
 `bb({ body:"one_up", eyes:"sexy", mouth:"normal" })`
 
-b: "Doc, I'm anxious that I'm paying $100/hr just to hear you ask *how does that make you feel?*"
+b: "Doktor, sırf bana *bu size ne hissettirdi?* diye sormanız için saatlik dünya para ödemekten kaygı duyuyorum."
 
 `bb({ body:"paw", eyes:"closed", mouth:"narrow" })`
 
-b: "Mm-hmm. And how does that make you feel?"
+b: "Hımm. Peki bu size ne hissettiriyor?"
 
 ```
 bb({ body:"normal", eyes:"normal", mouth:"normal" });
 hong({ eyes:"sad" });
 ```
 
-h: Nah, that's a totally reasonable worry.
+h: Yok, bu son derece makul bir endişe.
 
 `hong({ eyes:"annoyed", mouth:"sad" });`
 
-h: And it genuinely sucks that mental healthcare isn't affordable for lots of folks.
+h: Ve ruh sağlığı hizmetlerinin pek çok kişi için ulaşılabilir olmaması gerçekten üzücü.
 
 `hong({ eyes:"normal", mouth:"normal" });`
 
-h: Still, there are some cheap or free options:
+h: Yine de uygun fiyatlı ya da ücretsiz seçenekler var:
 
 `hong({ body:"chin" })`
 
-h: Support groups, online therapy, student/non-profit health centers...
+h: Destek grupları, çevrim içi terapi, öğrenci ve sivil toplum sağlık merkezleri...
 
 `hong({ body:"hands_1" })`
 
-h: Building habits like meditation, sleeping well, chatting regularly with friends, learning new things...
+h: Meditasyon, düzenli uyku, arkadaşlarla sık sohbet etmek, yeni şeyler öğrenmek gibi alışkanlıklar edinmek...
 
 `hong({ body:"hands_2" })`
 
-h: Going to a library to borrow workbooks for evidence-based psychotherapies...
+h: Kütüphaneden kanıta dayalı psikoterapiler için çalışma kitapları ödünç almak...
 
 `hong({ body:"one_up" })`
 
-h: There's a full list of resources at the end of this game!
+h: Bu oyunun sonunda tam bir kaynak listesi bile var!
 
 ```
 hong({ body:"normal" });
 bb({ eyes:"annoyed", mouth:"narrow" });
 ```
 
-b: Well *that* fourth wall didn't last long.
+b: Eh, dördüncü duvar da *bayağı* çabuk yıkıldı.
 
 `hong({ body:"point" });`
 
-h: Some things are more important than narrative convention. Such as mental health.
+h: Bazı şeyler anlatı kurallarından daha önemlidir. Ruh sağlığı gibi.
 
 (#act4_something_else)
 
@@ -1353,48 +1353,48 @@ bb({ eyes:"normal" });
 hong({ eyes:"normal_l", body:"one_up", mouth:"narrow" });
 ```
 
-h: I mean, that's what therapists say right? Accept all your emotions, even the negative ones?
+h: Yani terapistler öyle demiyor mu? Olumsuz olanlar dâhil tüm duygularını kabullen?
 
 ```
 bb({ eyes:"annoyed" });
 hong({ eyes:"normal", body:"normal", mouth:"normal" });
 ```
 
-b: Wait.
+b: Bir dakika.
 
-["Accept" as in *give up*?](#act4_bad_accept_give_up)
+[*Pes etmek* anlamında mı "kabullenmek"?](#act4_bad_accept_give_up)
 
-["Accept" as in *approve*?](#act4_bad_accept_approve)
+[*Onaylamak* anlamında mı "kabullenmek"?](#act4_bad_accept_approve)
 
-["Accept" as in *take literally*?](#act4_bad_accept_literally)
+[*Kelimesi kelimesine inanmak* anlamında mı?](#act4_bad_accept_literally)
 
 # act4_bad_accept_give_up
 
 `bb({ eyes:"angry", body:"one_up" });`
 
-b: Do you think Martin Luther King would've said, "Shucks we can't sit in the front of the bus, let's just *accept* it?"
+b: Sence Martin Luther King "Tüh, otobüsün önüne oturamıyoruz, hadi bunu *kabullenelim*" mi demişti?
 
 `bb({ eyes:"angry_r", body:"two_up" });`
 
-b: Why does the Self-Help Industrial Complex think waving the white flag is some *profound wisdom?*
+b: Kişisel Gelişim Endüstrisi neden beyaz bayrak çekmeyi *derin bir bilgelik* sanıyor?
 
 `bb({ eyes:"annoyed", body:"normal" });`
 
-h: I think therapists mean "accept" bad things as in: acknowledging they exist and are hard to change,
+h: Bence terapistler "kabullen" derken şunu kastediyor: kötü şeylerin var olduğunu ve değişmesinin zor olduğunu fark etmek,
 
-h: But not necessarily giving up a commitment to change.
+h: Ama değişim kararlılığından vazgeçmek değil.
 
 `bb({ eyes:"suspect" });`
 
-b: Then therapists should say *acknowledge*, not *accept*.
+b: O zaman terapistler *kabullenmek* değil, *farkında olmak* demeli.
 
 `hong({ body:"chin", eyes:"annoyed" });`
 
-h: Yeah come to think of it, "accept" is kinda confusing.
+h: Evet, düşününce "kabullenmek" biraz kafa karıştırıcı.
 
 `bb({ eyes:"closed", mouth:"narrow" });`
 
-b: Well, I *acknowledge* that.
+b: Bak, bunun *farkındayım* işte.
 
 (#act4_something_else)
 
@@ -1402,52 +1402,52 @@ b: Well, I *acknowledge* that.
 
 `bb({ eyes:"angry" });`
 
-b: Like it's *good* that we're broken or something? No!
+b: Sanki bozuk olmamız *iyi* bir şeymiş gibi mi? Hayır!
 
 `bb({ eyes:"angry_r", body:"one_up" });`
 
-b: All those dang Hollywood screenwriters who romanticize mental illness are full of crud!
+b: Ruhsal hastalıkları romantikleştiren şu Hollywood senaristleri de tam saçmalıyor!
 
 `bb({ eyes:"angry", body:"two_up" });`
 
-b: Having a mental disorder *sucks!* It robs people of *lives!* Why should we "accept" that?!
+b: Ruhsal bir bozukluğa sahip olmak *berbat!* İnsanların *hayatını* çalıyor! Bunu niye "kabullenelim"?!
 
 `bb({ body:"normal" });`
 
-h: I think therapists mean "accept" our emotions as in: be patient with them.
+h: Bence terapistler duygularımızı "kabullen" derken onlara karşı sabırlı olmayı kastediyor.
 
 ```
 hong({ body:"one_up" });
 bb({ eyes:"normal" });
 ```
 
-h: Like how struggling in quicksand makes you sink faster, and the solution is to patiently lie flat,
+h: Bataklıkta çırpınmanın seni daha hızlı batırması ve çözümün sabırla düz yatmak olması gibi,
 
 `hong({ eyes:"surprise" });`
 
 {{if _.INJURED}}
-h: Fighting against you, my fear, led me to jump off a roof.
+h: Seninle, yani korkumla savaşmak beni çatıdan atlamaya sürükledi.
 {{/if}}
 
 {{if !_.INJURED}}
-h: Fighting against you, my fear, almost led me to jump off a roof.
+h: Seninle, yani korkumla savaşmak az kalsın beni çatıdan atlamaya sürüklüyordu.
 {{/if}}
 
 `hong({ body:"normal", eyes:"normal" });`
 
-h: Instead, the solution is to do what we're doing now – not to fight, but to patiently be with each other.
+h: Oysa çözüm şu an yaptığımız şey; savaşmak değil, sabırla yan yana durmak.
 
 `bb({ eyes:"annoyed" });`
 
-b: Then they should say *that* instead of some problematic word like "accept".
+b: O zaman "kabullenmek" gibi sorunlu bir kelime yerine *bunu* söylesinler.
 
 `hong({ body:"chin", eyes:"annoyed" });`
 
-h: Yeah come to think of it, "accept" kind of sucks.
+h: Evet, düşününce "kabullenmek" kelimesi pek iyi değil.
 
 `bb({ eyes:"closed_annoyed", mouth:"narrow" });`
 
-b: I do not accept "accept".
+b: "Kabullenmek"i kabullenmiyorum.
 
 (#act4_something_else)
 
@@ -1455,30 +1455,30 @@ b: I do not accept "accept".
 
 `bb({ eyes:"sad", body:"one_up" });`
 
-b: But we already *know* you shouldn't take me literally!
+b: Ama beni kelimesi kelimesine ciddiye almaman gerektiğini zaten *biliyoruz*!
 
 `bb({ eyes:"sad_u", body:"two_up" });`
 
-b: The whole *problem* is that I want to help you, but I suck at using words to do so!
+b: Bütün *mesele*, sana yardım etmek isteyip bunu kelimelere dökmekte berbat olmam!
 
 `bb({ eyes:"sad", body:"normal" });`
 
-h: I think therapists mean "accept" your emotions as in: "don't fight or ignore them."
+h: Bence terapistler duygularını "kabullen" derken "onlarla savaşma ya da onları görmezden gelme" demek istiyor.
 
 `hong({ eyes:"surprise", body:"one_up" });`
 
-h: To listen to you, work *with* you, but not take what you say as 100% literal truth.
+h: Seni dinlemek, seninle *birlikte* çalışmak ama söylediklerini %100 mutlak gerçek sanmamak.
 
 ```
 hong({ eyes:"normal", body:"normal" });
 bb({ eyes:"annoyed", mouth:"normal" });`
 ```
 
-b: Then therapists should say *that* instead of some vague confusing word like "accept".
+b: O zaman terapistler "kabullenmek" gibi muğlak ve kafa karıştırıcı bir kelime yerine *bunu* söylesinler.
 
 `hong({ body:"chin", eyes:"annoyed" });`
 
-h: I guess they suck at using words, too.
+h: Sanırım onlar da kelimeleri kullanmakta pek iyi değil.
 
 (#act4_something_else)
 
@@ -1493,11 +1493,11 @@ hong({ body:"normal", mouth:"normal", eyes:"normal" });
 ```
 
 {{if _.a4_fears_discussed==1}}
-h: Anyway, anything else you wanna chat about?
+h: Neyse, konuşmak istediğin başka bir şey var mı?
 {{/if}}
 
 {{if _.a4_fears_discussed==2}}
-h: So, anything else on your heavy heart?
+h: Peki, o dertli yüreğinde başka ne var?
 {{/if}}
 
 {{if _.a4_fears_discussed==3}}
@@ -1505,34 +1505,34 @@ h: So, anything else on your heavy heart?
 {{/if}}
 
 {{if _.a4_talked_about_harm!=true}}
-[I'm scared we'll be harmed.](#act4_harm)
+[Zarar göreceğiz diye korkuyorum.](#act4_harm)
 {{/if}}
 
 {{if _.a4_talked_about_alone!=true}}
-[I'm scared we'll be alone.](#act4_alone)
+[Yalnız kalacağız diye korkuyorum.](#act4_alone)
 {{/if}}
 
 {{if _.a4_talked_about_bad!=true}}
-[I'm scared we're bad people.](#act4_bad)
+[Kötü biriyiz diye korkuyorum.](#act4_bad)
 {{/if}}
 
-[Nah, I'm good for now.](#act4c_prelude)
+[Yok, şimdilik iyiyim.](#act4c_prelude)
 
 # act4_something_else_2
 
-h: Okay, I think we've talked about all our fears now.
+h: Tamam, sanırım artık tüm korkularımızı konuştuk.
 
-b: Yes, there are only three fears.
+b: Evet, zaten sadece üç korku var.
 
-h: Yup, exactly three.
+h: Aynen, tam üç tane.
 
-b: Convenient.
+b: Ne tesadüf.
 
 (#act4c)
 
 # act4c_prelude
 
-h: Good chat, team.
+h: Güzel sohbetti, ekip.
 
 (#act4c)
 
@@ -1553,28 +1553,28 @@ h: ...
 
 `bb({eyes:"annoyed_d"})`
 
-b: This isn't some *game*, you know.
+b: Bu bir *oyun* değil, biliyorsun değil mi?
 
 `bb({eyes:"angry_d", body:"one_up"})`
 
-b: Building a healthy relationship with your emotions isn't as simple as clicking buttons on a screen.
+b: Duygularınla sağlıklı bir ilişki kurmak ekrandaki düğmelere tıklamak kadar basit değil.
 
 `bb({eyes:"sad", body:"normal"})`
 
-b: *Can* we really get along?
+b: Gerçekten anlaşabilir *miyiz?*
 
-b: *Can* we work together, as a team?
+b: Bir ekip gibi birlikte çalışabilir *miyiz?*
 
 `hong({eyes:"sad", body:"one_up"})`
 
-h: Well,
+h: Şey,
 
 ```
 hong({eyes:"surprise_l"});
 bb({eyes:"normal"});
 ```
 
-a: E-excuse me...
+a: Ş-şey, affedersin...
 
 ```
 Game.clearText();
@@ -1592,50 +1592,50 @@ music('campus', {volume:0.5, fade:1});
 
 `publish("act4", ["alshire", 0]);`
 
-a: W-wo-would you mind if I sat with you for lunch?
+a: Ö-öğ-öğle yemeğinde yanına oturmamın bir sakıncası var mı?
 
 `publish("act4", ["alshire", 1]);`
 
 {{if _.TOP_FEAR=="harm"}}
-s: *This* is your crush? Why are they sitting alone like a psycho serial killer?
+s: Hoşlandığın kişi *bu* mu? Niye psikopat seri katil gibi tek başına oturuyor?
 {{/if}}
 
 {{if _.TOP_FEAR=="alone"}}
-s: Asking your crush if you can sit with them? Do you know how *needy* we sound?!
+s: Hoşlandığın kişiye yanına oturabilir miyim diye mi soruyorsun? Ne kadar *muhtaç* duyulduğumuzun farkında mısın?!
 {{/if}}
 
 {{if _.TOP_FEAR=="bad"}}
-s: *This* is your crush? We interrupted their peace and quiet! We're such a burden!
+s: Hoşlandığın kişi *bu* mu? Huzurunu ve sessizliğini böldük! Tam bir yüküz!
 {{/if}}
 
 `publish("act4", ["alshire", 2]);`
 
-a: I- I mean- it's, it's okay if not, I just...
+a: Y-yani... istemezsen sorun değil, ben sadece...
 
 `publish("act4", ["alshire", 3]);`
 
 `Game.OVERRIDE_CHOICE_SPEAKER = "h2"`
 
-[Wait, didn't I see you at the party?](#act4d_recognition) `publish("act4", ["hong_to_alshire",1])`
+[Bir dakika, seni partide görmemiş miydim?](#act4d_recognition) `publish("act4", ["hong_to_alshire",1])`
 
-[Yeah, of course! Come here.](#act4d_yes) `publish("act4", ["hong_to_alshire",2])`
+[Olur, tabii! Gel otur.](#act4d_yes) `publish("act4", ["hong_to_alshire",2])`
 
-[Sorry, I need alone time right now.](#act4d_no) `publish("act4", ["hong_to_alshire",8])`
+[Kusura bakma, şu an biraz yalnız kalmam gerek.](#act4d_no) `publish("act4", ["hong_to_alshire",8])`
 
 # act4d_recognition
 
 `publish("act4", ["hong_to_alshire",2]);`
 
-h2: Yeah you were on the couch! At the first party I went to...
+h2: Evet, koltuktaydın! Gittiğim ilk partide...
 
 `publish("act4", ["hong_to_alshire",10]);`
 
 {{if _.a2_ending=="fight"}}
-h2: Where I had that panic attack and punched the host.
+h2: Hani panik atak geçirip ev sahibine yumruk attığım yerde.
 {{/if}}
 
 {{if _.a2_ending=="flight"}}
-h2: Where I had that panic attack and ran out crying.
+h2: Hani panik atak geçirip ağlayarak kaçtığım yerde.
 {{/if}}
 
 ```
@@ -1643,18 +1643,18 @@ publish("act4", ["hong_to_alshire", 0]);
 publish("act4", ["bb_to_alshire", _.INJURED ? 3 : 1]);
 ```
 
-b: Hang on human, we may be making them uncomfortable.
+b: Dur insan, onu rahatsız ediyor olabiliriz.
 
 ```
 publish("act4", ["hong_to_alshire", 3]);
 publish("act4", ["bb_to_alshire", _.INJURED ? 2 : 0]);
 ```
 
-h2: Ah, I don't mean to put you on the spot!
+h2: A, seni zor durumda bırakmak istemem!
 
 `publish("act4", ["hong_to_alshire",4]);`
 
-h2: Just remembering a friendly face, is all.
+h2: Sadece tanıdık, samimi bir yüzü hatırladım o kadar.
 
 ```
 publish("act4", ["hong_to_alshire",5]);
@@ -1662,15 +1662,15 @@ publish("act4", ["alshire", 4]);
 ```
 
 {{if _.TOP_FEAR=="harm"}}
-s: AHHHHH I KNEW IT! THEY'RE A DANGEROUS PANIC-DRIVEN PSYCHO!
+s: AHHHHH BİLİYORDUM! TEHLİKELİ, PANİK ATAKLI BİR PSİKOPAT BU!
 {{/if}}
 
 {{if _.TOP_FEAR=="alone"}}
-s: AAHHH THE FIRST IMPRESSION WE MADE WAS "WITNESSED MY TRAUMA"! THAT MEANS THEY HATE US!
+s: AAHHH İLK İZLENİMİMİZ "TRAVMAMA TANIK OLDU" OLDU! YANİ BİZDEN NEFRET EDİYOR!
 {{/if}}
 
 {{if _.TOP_FEAR=="bad"}}
-s: AAAHHH WE MADE SOMEONE REMEMBER A TRAUMATIC EVENT. OUR MERE PRESENCE HURTS OTHERS.
+s: AAAHHH BİRİNE TRAVMATİK BİR OLAYI HATIRLATTIK. VARLIĞIMIZ BİLE BAŞKALARINI İNCİTİYOR.
 {{/if}}
 
 (#act4e)
@@ -1682,18 +1682,18 @@ publish("act4", ["hong_to_alshire", 5]);
 publish("act4", ["bb_to_alshire", _.INJURED ? 3 : 1]);
 ```
 
-b: Hang on human, they seem uncomfortable.
+b: Dur insan, rahatsız olmuş gibi görünüyor.
 
 ```
 publish("act4", ["hong_to_alshire", 6]);
 publish("act4", ["bb_to_alshire", _.INJURED ? 2 : 0]);
 ```
 
-h2: Ah, no pressure of course!
+h2: Şey, hiç baskı yok tabii!
 
 `publish("act4", ["hong_to_alshire", 4]);`
 
-h2: Just saying, you can sit here if you want to.
+h2: Yani istersen buraya oturabilirsin demek istedim.
 
 ```
 publish("act4", ["hong_to_alshire", 5]);
@@ -1701,15 +1701,15 @@ publish("act4", ["alshire", 4]);
 ```
 
 {{if _.TOP_FEAR=="harm"}}
-s: THEY'RE BEING *TOO* FRIENDLY! LIKE TED BUNDY, THE SERIAL KILLER!
+s: *FAZLA* DOST CANLISI DAVRANIYOR! SERİ KATİL TED BUNDY GİBİ!
 {{/if}}
 
 {{if _.TOP_FEAR=="alone"}}
-s: THEY'RE JUST ACTING NICE! NO ONE *REALLY* WANTS TO BE CLOSE TO US!
+s: SADECE KİBARLIK YAPIYOR! KİMSE BİZİMLE *GERÇEKTEN* YAKIN OLMAK İSTEMEZ!
 {{/if}}
 
 {{if _.TOP_FEAR=="bad"}}
-s: AHHH WE ALWAYS MAKE OTHERS FEEL AWKWARD! WE'RE A STAIN UPON THE EARTH!
+s: AHHH İNSANLARI HEP TUHAF HİSSETTİRİYORUZ! YERYÜZÜNDE BİR LEKEYİZ!
 {{/if}}
 
 (#act4e)
@@ -1721,18 +1721,18 @@ publish("act4", ["hong_to_alshire", 9]);
 publish("act4", ["bb_to_alshire", _.INJURED ? 3 : 1]);
 ```
 
-b: Hang on human, we may be making them uncomfortable.
+b: Dur insan, onu rahatsız ediyor olabiliriz.
 
 ```
 publish("act4", ["hong_to_alshire", 3]);
 publish("act4", ["bb_to_alshire", _.INJURED ? 2 : 0]);
 ```
 
-h2: Ah, I don't mean to be rude!
+h2: Şey, kabalık etmek istemem!
 
 `publish("act4", ["hong_to_alshire", 6]);`
 
-h2: I just need some time to process my emotions. Please don't take it as a personal rejection.
+h2: Sadece duygularımı sindirmek için biraz zamana ihtiyacım var. Lütfen kişisel algılama.
 
 ```
 publish("act4", ["hong_to_alshire", 7]);
@@ -1740,15 +1740,15 @@ publish("act4", ["alshire", 4]);
 ```
 
 {{if _.TOP_FEAR=="harm"}}
-s: WHAT SICK, TWISTED THOUGHTS ARE THEY PROCESSING?! WHAT DARK DESIRES FILL THIS PSYCHO'S HEART?!
+s: NE SAPKIN, KARANLIK DÜŞÜNCELERİ SİNDİRİYOR ACABA?! BU PSİKOPATIN KALBİNDE NE KARANLIK ARZULAR VAR?!
 {{/if}}
 
 {{if _.TOP_FEAR=="alone"}}
-s: WE'VE BEEN PERSONALLY REJECTED! WE'LL NEVER BE LOVED!
+s: KİŞİSEL OLARAK REDDEDİLDİK! ASLA SEVİLMEYECEĞİZ!
 {{/if}}
 
 {{if _.TOP_FEAR=="bad"}}
-s: WE INTERRUPTED THEIR EMOTIONAL PROCESSING! NOW THEY'LL BE TRAUMATIZED FOREVER AND IT'S ALL OUR FAULT!
+s: DUYGUSAL SÜRECİNİ BÖLDÜK! ARTIK SONSUZA DEK TRAVMATİZE OLACAK VE HEPSİ BİZİM SUÇUMUZ!
 {{/if}}
 
 (#act4e)
@@ -1760,7 +1760,7 @@ Game.WORDS_HEIGHT_BOTTOM = 195;
 publish("act4", ["alshire", 6]);
 ```
 
-s: RUN RUN RUN RUN RUN RUN RUN RUN RUN RUN RUN RUN RUN RUN RUN
+s: KAÇ KAÇ KAÇ KAÇ KAÇ KAÇ KAÇ KAÇ KAÇ KAÇ KAÇ KAÇ KAÇ KAÇ KAÇ
 
 ```
 Game.clearText();
@@ -1787,18 +1787,18 @@ Game.WORDS_HEIGHT_BOTTOM = -1; /* reset */
 
 `publish("act4-jumpcut-hong");`
 
-h: Huh. That was weird. I wonder what was going on in their head.
+h: Hı. Tuhaftı. Kafasında neler dönüyordu acaba.
 
 `publish("act4", ["hong_closer", 2]);`
 
-h: Anyway, you were saying?
+h: Neyse, sen ne diyordun?
 
 ```
 publish("act4", ["hong_closer", 1]);
 publish("act4", ["bb_closer", 6]);
 ```
 
-b: Uh, I forget? Something about teams and work?
+b: Eee, unuttum? Ekip ve çalışmakla ilgili bir şeydi galiba?
 
 ```
 publish("act4", ["bb_closer", 0]);
@@ -1812,55 +1812,55 @@ publish("act4", ["hong_closer", 1]);
 publish("act4", ["bb_closer", 4]);
 ```
 
-b: They say you should "make peace" with your emotions, as if your emotions are *war criminals*.
+b: Duygularınla "barış" yapmalısın derler, sanki duyguların birer *savaş suçlusuymuş* gibi.
 
 `publish("act4", ["bb_closer", 7]);`
 
-b: But I want us to make *more* than mere peace! I want us to be *allies!*
+b: Ama ben sadece barışmaktan *fazlasını* istiyorum! *Müttefik* olalım istiyorum!
 
 `publish("act4", ["bb_closer", 3]);`
 
-b: I want to be a good guard-dog. Just like how hunger & thirst are alarms for your physical needs,
+b: İyi bir bekçi köpeği olmak istiyorum. Nasıl ki açlık ve susuzluk fiziksel ihtiyaçlarının alarmıysa,
 
 `publish("act4", ["bb_closer", 8]);`
 
-b: I want to be the alarm for your *psychological* needs – your needs for safety, belonging, goodness.
+b: Ben de *psikolojik* ihtiyaçlarının alarmı olmak istiyorum; güvenlik, aidiyet ve iyilik ihtiyaçlarının.
 
 `publish("act4", ["bb_closer", 1]);`
 
-b: But... I suck at my job, so I need you to train me.
+b: Ama... işimde berbatım, bu yüzden beni eğitmene ihtiyacım var.
 
 `publish("act4", ["bb_closer", 4]);`
 
-b: I'm not "always valid," nor "always irrational." I'm just... trying my best. So, please,
+b: Ne "her zaman haklıyım" ne de "her zaman mantıksız". Sadece... elimden geleni yapıyorum. O yüzden lütfen,
 
 `publish("act4", ["bb_closer", 30]);`
 
-b: Help me help you!
+b: Sana yardım etmeme yardım et!
 
 `publish("act4", ["bb_closer", 6]);`
 
-b: Though, teaching an old dog new tricks *will* take a while. Maybe *years.*
+b: Gerçi yaşlı bir köpeğe yeni numaralar öğretmek biraz zaman *alacak*. Belki *yıllar.*
 
 `publish("act4", ["bb_closer", 3]);`
 
-b: And sometimes I'll relapse, I'll slip into my old habits.
+b: Bazen de tökezleyeceğim, eski alışkanlıklarıma döneceğim.
 
 `publish("act4", ["bb_closer", 2]);`
 
-b: I'll bark at shadows. I'll scare you with words. I might even show you some intrusive images of... things.
+b: Gölgelere havlayacağım. Seni kelimelerle korkutacağım. Hatta zihnine bazı rahatsız edici görüntüler bile getireceğim.
 
 `publish("act4", ["bb_closer", 9]);`
 
-b: I'm sorry! I'm a battered shelter dog! Battered dogs poop on your bed sometimes!
+b: Özür dilerim! Barınaktan çıkmış hırpalanmış bir köpeğim ben! Hırpalanmış köpekler bazen yatağına pisler!
 
 `publish("act4", ["bb_closer", 4]);`
 
-b: But if you're patient with me... and just stay and sit with me...
+b: Ama bana karşı sabırlı olursan... ve sadece yanımda oturup kalırsan...
 
 `publish("act4", ["bb_closer", 8]);`
 
-b: Maybe you can tame this wolf.
+b: Belki bu kurdu evcilleştirebilirsin.
 
 `publish("act4", ["bb_closer", 0]);`
 
@@ -1870,11 +1870,11 @@ b: Maybe you can tame this wolf.
 
 `Game.OVERRIDE_CHOICE_SPEAKER = "h"`
 
-[Good dog.](#act4f-pat-bb) `Game.OVERRIDE_CHOICE_SPEAKER = "h"; publish("act4", ["hong_closer", 2]);`
+[Aferin sana, iyi köpek.](#act4f-pat-bb) `Game.OVERRIDE_CHOICE_SPEAKER = "h"; publish("act4", ["hong_closer", 2]);`
 
 `Game.OVERRIDE_CHOICE_SPEAKER = "b"`
 
-[Good human.](#act4f-pat-hong) `Game.OVERRIDE_CHOICE_SPEAKER = "b"; publish("act4", ["bb_closer", 8]);`
+[Aferin sana, iyi insan.](#act4f-pat-hong) `Game.OVERRIDE_CHOICE_SPEAKER = "b"; publish("act4", ["bb_closer", 8]);`
 
 # act4f-pat-hong
 
@@ -1971,15 +1971,15 @@ publish("act4", ["hong_closer", 5]);
 ```
 
 {{if _.fifteencigs}}
-b: AAAAA YOU'RE STILL EATING ALONE FIFTEEN CIGARETTES AAAAA
+b: AAAAA HÂLÂ YALNIZ YEMEK YİYORSUN ON BEŞ SİGARA AAAAA
 {{/if}}
 
 {{if _.parasite}}
-b: AAAAA YOU'RE STILL NOT PRODUCTIVE WHILE EATING WE'RE SOCIETY-PARASITES AAAAA
+b: AAAAA YEMEK YERKEN HÂLÂ ÜRETKEN DEĞİLSİN TOPLUM PARAZİTİYİZ AAAAA
 {{/if}}
 
 {{if _.whitebread}}
-b: AAAAA YOU'RE EATING MORE WHITE BREAD AAAAA
+b: AAAAA YİNE BEYAZ EKMEK YİYORSUN AAAAA
 {{/if}}
 
 ```
@@ -1992,6 +1992,6 @@ Game.FORCE_TEXT_DURATION = 90;
 Game.FORCE_NO_VOICE = true;
 ```
 
-b: YAP YAP YAP YAP YAP
+b: HAV HAV HAV HAV HAV
 
 (#credits)

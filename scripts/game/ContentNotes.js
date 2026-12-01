@@ -11,7 +11,7 @@ var ContentNotes = {};
 		Game.pause();
 		Howler.mute(false); // hack
 
-		if(window.NO_CUSS_MODE) $("#cn_cussing").style.display = "none";
+		if(window.NO_CUSS_MODE && $("#cn_cussing")) $("#cn_cussing").style.display = "none";
 
 	});
 

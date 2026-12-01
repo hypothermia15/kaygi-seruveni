@@ -23,14 +23,14 @@
 publish("act2",["dee",3]);
 ```
 
-s: But did you *see* that "news story" about that horrible thing happening somewhere?
+s: Peki bir yerlerde yaşanan o korkunç olayla ilgili "haberi" *gördün* mü?
 
 ```
 publish("act2",["dee",2]);
 publish("act2",["party_hong","next"]);
 ```
 
-h2: h-hi...
+h2: m-merhaba...
 
 ```
 publish("act2",["party_hunter",1]);
@@ -38,14 +38,14 @@ publish("act2",["party_hong","next"]);
 publish("act2",["dum",3]);
 ```
 
-a: God I hate the news. It's all sensationalism and clickbait.
+a: Haberlerden nefret ediyorum ya. Hepsi sansasyon ve tık tuzağı.
 
 ```
 publish("act2",["dum",2]);
 publish("act2",["party_hong","next"]);
 ```
 
-h2: n... nice party...
+h2: g... güzel parti...
 
 ```
 publish("act2",["party_hong","next"]);
@@ -53,13 +53,13 @@ publish("act2",["party_hunter",0]);
 publish("act2",["dee",1]);
 ```
 
-s: True, but they're just following incentives. The *real* problem is people who click the clickbait.
+s: Doğru ama adamlar sadece etkileşim kovalıyor. *Asıl* sorun o tık tuzaklarına tıklayanlarda.
 
 ```
 publish("act2",["dee",3]);
 ```
 
-s: Who would retweet a terrible news story, and make all their friends feel bad?
+s: Kim berbat bir haberi retweetleyip bütün arkadaşlarının moralini bozar ki?
 
 ```
 publish("act2",["party_hunter",1]);
@@ -67,7 +67,7 @@ publish("act2",["dee",2]);
 publish("act2",["dum",3]);
 ```
 
-a: Ugh, I know right?
+a: Of, sorma ya!
 
 (#act2-preamble-end)
 
@@ -78,14 +78,14 @@ a: Ugh, I know right?
 publish("act2",["dee",3]);
 ```
 
-s: But did you *see* that "news story" going viral?
+s: Peki o viral olan "haberi" *gördün* mü?
 
 ```
 publish("act2",["dee",2]);
 publish("act2",["party_hong","next"]);
 ```
 
-h2: h-hi...
+h2: m-merhaba...
 
 ```
 publish("act2",["party_hunter",1]);
@@ -93,14 +93,14 @@ publish("act2",["party_hong","next"]);
 publish("act2",["dum",3]);
 ```
 
-a: Yeah, totally fake. Who would fall for that and retweet it?
+a: Evet, tamamen uydurma. Kim buna kanıp retweetler ki?
 
 ```
 publish("act2",["dum",2]);
 publish("act2",["party_hong","next"]);
 ```
 
-h2: n... nice party...
+h2: g... güzel parti...
 
 ```
 publish("act2",["party_hong","next"]);
@@ -108,7 +108,7 @@ publish("act2",["party_hunter",0]);
 publish("act2",["dee",3]);
 ```
 
-s: Seriously dude. Like, hello, open up Google and factcheck first?
+s: Cidden ya. Yani, alo, önce Google'ı açıp bir doğrulasanıza?
 
 ```
 publish("act2",["party_hunter",1]);
@@ -116,7 +116,7 @@ publish("act2",["dee",2]);
 publish("act2",["dum",3]);
 ```
 
-a: Ugh, I know right?
+a: Of, sorma ya!
 
 (#act2-preamble-end)
 
@@ -127,14 +127,14 @@ a: Ugh, I know right?
 publish("act2",["dee",3]);
 ```
 
-s: Like I was saying, the Meme Industrial Complex exploits cats.
+s: Dediğim gibi, Mizah Endüstriyel Kompleksi kedileri sömürüyor.
 
 ```
 publish("act2",["dee",2]);
 publish("act2",["party_hong","next"]);
 ```
 
-h2: h-hi...
+h2: m-merhaba...
 
 ```
 publish("act2",["party_hunter",1]);
@@ -142,14 +142,14 @@ publish("act2",["party_hong","next"]);
 publish("act2",["dum",1]);
 ```
 
-a: Elaborate on this thesis.
+a: Bu tezini biraz açsana.
 
 ```
 publish("act2",["dum",0]);
 publish("act2",["party_hong","next"]);
 ```
 
-h2: n... nice party...
+h2: g... güzel parti...
 
 ```
 publish("act2",["party_hong","next"]);
@@ -157,13 +157,13 @@ publish("act2",["party_hunter",0]);
 publish("act2",["dee",1]);
 ```
 
-s: Well, I saw someone retweet a GIF of a cat drinking milk yesterday.
+s: Dün birinin süt içen kedi GIF'i retweetlediğini gördüm.
 
 ```
 publish("act2",["dee",3]);
 ```
 
-s: They can't digest that ^crap^! Who would retweet *animal abuse* like that?
+s: O ^zıkkımı^ sindiremiyorlar bile! Kim böyle *hayvan istismarını* retweetler ki?
 
 ```
 publish("act2",["party_hunter",1]);
@@ -171,7 +171,7 @@ publish("act2",["dee",2]);
 publish("act2",["dum",3]);
 ```
 
-a: Ugh, I know right?
+a: Of, sorma ya!
 
 (#act2-preamble-end)
 
@@ -182,14 +182,14 @@ a: Ugh, I know right?
 publish("act2",["dee",1]);
 ```
 
-s: So yeah they never replied back!
+s: Yani evet, bir daha hiç cevap vermedi!
 
 ```
 publish("act2",["dee",0]);
 publish("act2",["party_hong","next"]);
 ```
 
-h2: h-hi...
+h2: m-merhaba...
 
 ```
 publish("act2",["party_hunter",1]);
@@ -197,14 +197,14 @@ publish("act2",["party_hong","next"]);
 publish("act2",["dum",1]);
 ```
 
-a: Even though you both matched each other on Tinder?
+a: İkiniz de Tinder'da eşleştiğiniz hâlde mi?
 
 ```
 publish("act2",["dum",0]);
 publish("act2",["party_hong","next"]);
 ```
 
-h2: n... nice party...
+h2: g... güzel parti...
 
 ```
 publish("act2",["party_hong","next"]);
@@ -229,7 +229,7 @@ publish("act2",["party_hunter",0]);
 publish("act2",["dee",3]);
 ```
 
-s: Yeah I dunno! What, did they think I was a *serial killer* or something? So paranoid.
+s: Ne bileyim! Beni *seri katil* falan mı sandı acaba? Tam paranoyak.
 
 ```
 publish("act2",["party_hunter",1]);
@@ -237,7 +237,7 @@ publish("act2",["dee",2]);
 publish("act2",["dum",3]);
 ```
 
-a: Ugh, I know right?
+a: Of, sorma ya!
 
 (#act2-preamble-end)
 
@@ -249,9 +249,9 @@ publish("act2",["party_hunter",0]);
 publish("act2",["dee",3]);
 ```
 
-s: Yeah I dunno! Maybe they think hookups can't fill the hole in their heart?
+s: Ne bileyim! Belki de günübirlik ilişkilerin kalplerindeki boşluğu dolduramayacağını sanıyorlardır?
 
-s: Stop being such a prude! Open your mind, then open your legs!
+s: Bu kadar tutucu olma! Önce zihnini aç, sonra gönlünü!
 
 ```
 publish("act2",["party_hunter",1]);
@@ -259,7 +259,7 @@ publish("act2",["dee",2]);
 publish("act2",["dum",3]);
 ```
 
-a: Ugh, I know right?
+a: Of, sorma ya!
 
 (#act2-preamble-end)
 
@@ -271,7 +271,7 @@ publish("act2",["party_hunter",0]);
 publish("act2",["dee",3]);
 ```
 
-s: Yeah I dunno! They weren't that hot, but they would have been a nice catch!
+s: Ne bileyim! Çok da havalı değildi ama iyi bir av olurdu!
 
 ```
 publish("act2",["party_hunter",1]);
@@ -279,7 +279,7 @@ publish("act2",["dee",2]);
 publish("act2",["dum",3]);
 ```
 
-a: Gotta Catch 'Em All!™
+a: Hepsini Yakalamalı!™
 
 (#act2-preamble-end)
 
@@ -300,27 +300,27 @@ publish("hp_show");
 bb({body:"normal", mouth:"normal", eyes:"normal"});
 ```
 
-n: ROUND TWO: *FIGHT!*
+n: İKİNCİ RAUNT: *DÖVÜŞ!*
 
-[Oh no they all hate us!](#act2a_social)
+[Eyvah, hepsi bizden nefret ediyor!](#act2a_social)
 
-[Were you *ogling* the redhead?](#act2a_perv)
+[Kızıla *dik dik* mi bakıyordun sen?](#act2a_perv)
 
-[Hey, let's talk about the meaning of life.](#act2a_meaning)
+[Hey, biraz hayatın anlamından konuşalım.](#act2a_meaning)
 
 # act2a_social
 
 `bb({eyes:"sad"})`
 
-b: We're bringing down the mood of this party by being such a sad lump!
+b: Böyle üzgün bir kütle gibi durup partinin havasını söndürüyoruz!
 
 `bb({eyes:"shock", body:"two_up"})`
 
-b: We're killing the good vibes! We're committing first-degree vibe-murder!
+b: Güzelim ortamı öldürüyoruz! Birinci dereceden ortam cinayeti işliyoruz!
 
 `bb({eyes:"normal", body:"normal"})`
 
-b: Human, we have to leave *now* before--
+b: İnsan, *hemen* buradan gitmeliyiz yoksa--
 
 ```
 _.a2_first_danger = 'social';
@@ -333,15 +333,15 @@ _.a2_attack_1 = "alone";
 
 `bb({eyes:"suspect"})`
 
-b: They're more attractive than us, which means if we even *look* at them, then--
+b: Bizden daha çekiciler, yani onlara *baksak* bile--
 
 `bb({eyes:"shock", body:"two_up"})`
 
-b: WE'RE CREEPS
+b: SAPKINIZ DEMEKTİR
 
 `bb({body:"normal"})`
 
-b: We're creepy, evil, bad bad bad terrible terrible perv--
+b: Ürkütücü, kötü, çok kötü, berbat birer sap--
 
 ```
 _.a2_first_danger = 'perv';
@@ -354,31 +354,31 @@ _.a2_attack_1 = "bad";
 
 `bb({body:"one_up", eyes:"normal_r"})`
 
-b: At the end of it all, what can we possibly do that really matters? 
+b: Her şeyin sonunda, gerçekten önemli olan ne yapabiliriz ki? 
 
 `bb({body:"normal", eyes:"sad"})`
 
-b: Contribute to humanity? All great works decay the way of Ozymandias. Love? Death will always do it part.
+b: İnsanlığa katkı mı? Tüm büyük eserler Ozymandias gibi çürür. Aşk mı? Ölüm er geç ayırır.
 
 `bb({eyes:"sad_r"})`
 
-b: And how much death there is! *We* will die. *Our loved ones* will die.
+b: Ve etrafta ne çok ölüm var! *Biz* öleceğiz. *Sevdiklerimiz* ölecek.
 
 `bb({eyes:"shock", body:"two_up"})`
 
-b: Heck, the Second Law of Thermodynamics means even our *universe* will die!
+b: Hatta Termodinamiğin İkinci Yasası'na göre *evrenimiz* bile ölecek!
 
 `bb({eyes:"suspect", body:"normal"})`
 
-b: Oh, "death makes us appreciate life"? That's like saying slavery is good because it makes us appreciate freedom!
+b: Neymiş, "ölüm hayatın değerini bilmemizi sağlar"mış! Kölelik de özgürlüğü sevdiriyor diye iyi mi yani?!
 
 `bb({body:"one_up"})`
 
-b: Oh, "you need to make your own meaning"? That's what cultists and conspiracy theorists do!
+b: Neymiş, "kendi anlamını kendin yarat"mış! Tarikatçılarla komplo teorisyenleri de aynısını yapıyor!
 
 `bb({eyes:"shock", body:"two_up"})`
 
-b: Life has no meaning, death has no meaning, even *meaning* has no meaning! What is a mortal soul supposed to--
+b: Hayat anlamsız, ölüm anlamsız, *anlamın* kendisi bile anlamsız! Ölümlü bir ruh ne yapsın ki--
 
 ```
 _.a2_first_danger = 'meaning';
@@ -395,7 +395,7 @@ b: ...
 
 `bb({eyes:"suspect"})`
 
-b: Um... can you hear me, human?
+b: Şey... beni duyabiliyor musun, insan?
 
 `bb({eyes:"normal", MOUTH_LOCK:true})`
 
@@ -403,23 +403,23 @@ b: ...
 
 `bb({eyes:"shock", mouth:"small_talk", body:"chest", MOUTH_LOCK:true})`
 
-b: *GASP*
+b: *HIIH!*
 
 `bb({mouth:"small_talk"})`
 
-b: I MUST WARN YOU ABOUT...
+b: SENİ ŞU KONUDA UYARMALIYIM...
 
-[*More* of the same danger!](#act2b_louder)
+[Aynı tehlikenin *daha fazlası*!](#act2b_louder)
 
 {{if _.a2_first_danger=="social"}}
-[A *different* social danger!](#act2b_different_social)
+[*Farklı* bir sosyal tehlike!](#act2b_different_social)
 {{/if}}
 
 {{if _.a2_first_danger=="perv" || _.a2_first_danger=="meaning"}}
-[A *different* moral danger!](#act2b_different_moral)
+[*Farklı* bir ahlaki tehlike!](#act2b_different_moral)
 {{/if}}
 
-[You're ignoring danger! That's dangerous!](#act2b_ignore)
+[Tehlikeyi görmezden geliyorsun! Bu çok tehlikeli!](#act2b_ignore)
 
 # act2b_louder
 
@@ -441,18 +441,18 @@ b: I MUST WARN YOU ABOUT...
 
 `bb({eyes:"shock", body:"two_up", mouth:"normal"})`
 
-b: EMOTIONS ARE CONTAGIOUS! SO IF YOU DON'T LEAVE YOU'LL INFECT EVERYONE WITH YOUR MENTAL ILLNESS! 
+b: DUYGULAR BULAŞICIDIR! HEMEN GİTMEZSEN HERKESE RUHSAL SORUNLARINI BULAŞTIRACAKSIN!
 
-b: You'll create a deadly outbreak of SAD LUMP SYNDROME
+b: Ölümcül bir ÜZGÜN KÜTLE SENDROMU salgını başlatacaksın!
 
 `bb({eyes:"suspect", body:"normal", mouth:"normal"})`
 
-b: We need to get out of here and quarantine ourselves forever in a small room with Netflix and food delivery!
+b: Buradan çıkıp sonsuza dek küçük bir odada Netflix ve yemek siparişiyle karantinaya girmeliyiz!
 
 ```
 _.a2_second_danger = 'netflix';
 _.a2_attack_2 = "alone";
-_.a2_hoodie_callback = "a quarantine";
+_.a2_hoodie_callback = "karantina";
 ```
 
 (#act2c)
@@ -461,7 +461,7 @@ _.a2_hoodie_callback = "a quarantine";
 
 `bb({eyes:"suspect", body:"two_up", mouth:"normal"})`
 
-b: DON'T BE A CREEP. IT'S AGAINST THE LAW!
+b: SAPKINLIK YAPMA. YASALARA AYKIRI!
 
 `bb({eyes:"judge", body:"judge_1", mouth:"normal"})`
 
@@ -486,16 +486,16 @@ sfx("gravel");
 
 (...501)
 
-b: Creep Law, Section 74.5: (1) Any Person who checks out (a) those muscular shoulders (b) that bubble booty (2) shall be hereby known as
+b: Sapkınlık Yasası, Madde 74.5: (1) Şu (a) kaslı omuzlara (b) biçimli hatlara bakan her şahıs, bundan böyle
 
 `bb({eyes:"shock", body:"two_up", mouth:"normal"})`
 
-b: "A BIG DISGUSTING TRASH PERVERT"
+b: "İĞRENÇ, BERBAT BİR SAPIK" olarak anılacaktır
 
 ```
 _.a2_second_danger = 'law';
 _.a2_attack_2 = "bad";
-_.a2_hoodie_callback = "the law";
+_.a2_hoodie_callback = "yasalar";
 ```
 
 (#act2c)
@@ -504,28 +504,28 @@ _.a2_hoodie_callback = "the law";
 
 `bb({body:"two_up", mouth:"normal", eyes:"shock"})`
 
-b: Actually, even if you find a noble purpose in life, you can *still* mess everything up!
+b: Aslında hayatta asil bir amaç bulsan bile her şeyi *yine* mahvedebilirsin!
 
 `bb({body:"normal", mouth:"normal", eyes:"normal"})`
 
-b: Alfred Nobel wanted world peace and for cultures to understand each other. So he decided to make travel easier.
+b: Alfred Nobel dünya barışını ve kültürlerin anlaşmasını istiyordu. Bu yüzden seyahati kolaylaştırmaya karar verdi.
 
 `bb({eyes:"normal_r"})`
 
-b: So he needed a way to cheaply create train tunnels. So he invented a new material called "dynamite"...
+b: Tren tünellerini ucuza açmanın bir yolunu aradı. Böylece "dinamit" denen yeni bir madde icat etti...
 
 `bb({body:"one_up", eyes:"normal"})`
 
-b: which was used in World War I to KILL MILLIONS OF PEOPLE
+b: ve o dinamit Birinci Dünya Savaşı'nda MİLYONLARCA İNSANI ÖLDÜRMEK için kullanıldı
 
 `bb({body:"two_up", eyes:"shock"})`
 
-b: IT'S THE BUTTERFLY EFFECT, HUMAN! HOW MANY PEOPLE ARE YOU ACCIDENTALLY KILLING RIGHT NOW
+b: BU KELEBEK ETKİSİ, İNSAN! ŞU AN KAZA ESERİ KAÇ KİŞİYİ ÖLDÜRÜYORSUN KİM BİLİR
 
 ```
 _.a2_second_danger = 'butterfly';
 _.a2_attack_2 = "bad";
-_.a2_hoodie_callback = "World War I";
+_.a2_hoodie_callback = "Birinci Dünya Savaşı";
 ```
 
 (#act2c)
@@ -536,24 +536,24 @@ _.a2_hoodie_callback = "World War I";
 
 `bb({eyes:"normal_r", body:"point", mouth:"normal"})`
 
-b: Actually, you know what's worse than no-one liking you? *Everyone* liking you.
+b: Aslında kimsenin seni sevmemesinden daha kötü ne var biliyor musun? *Herkesin* seni sevmesi.
 
 `bb({body:"one_up", eyes:"suspect", mouth:"normal"})`
 
-b: That is, becoming one of *these* pleasure-chasing party animals.
+b: Yani şu haz peşindeki parti müptelalarından birine dönüşmek.
 
 `bb({body:"normal", mouth:"small"})`
 
-b: A shallow life with shallow friends who only know the shallow you!
+b: Sadece yüzeysel hâlini tanıyan yüzeysel arkadaşlarla sığ bir hayat!
 
 `bb({body:"two_up", eyes:"shock", mouth:"normal"})`
 
-b: Human, we need to run away from these pleasure-zombies before they turn us into one of them!
+b: İnsan, bizi de kendilerine çevirmeden şu haz zombilerinden kaçmalıyız!
 
 ```
 _.a2_second_danger = 'zombies';
 _.a2_attack_2 = "alone";
-_.a2_hoodie_callback = "zombies";
+_.a2_hoodie_callback = "zombiler";
 ```
 
 (#act2c)
@@ -564,19 +564,19 @@ _.a2_hoodie_callback = "zombies";
 
 `bb({body:"two_up", eyes:"shock", mouth:"normal"})`
 
-b: People are dying in famines and genocides *right now* and we're just partying!
+b: *Şu anda* insanlar kıtlıkta ve soykırımlarda ölüyor, bizse burada parti yapıyoruz!
 
 `bb({body:"point", eyes:"closed", mouth:"small"})`
 
-b: A wise person once said, "the only thing necessary for the triumph of evil is for good folks to do nothing."
+b: Bilge bir kişi şöyle demiş: "Kötülüğün zaferi için tek gereken, iyi insanların hiçbir şey yapmamasıdır."
 
 `bb({body:"two_up", eyes:"shock", mouth:"normal"})`
 
-b: WE'RE DOING NOTHING.
+b: HİÇBİR ŞEY YAPMIYORUZ.
 
 `bb({mouth:"small"})`
 
-b: BY PARTYING, WE'RE HELPING *HITLER*.
+b: PARTİ YAPARAK *HİTLER*'E YARDIM EDİYORUZ.
 
 ```
 _.a2_second_danger = 'hitler';
@@ -592,20 +592,20 @@ _.a2_hoodie_callback = "Hitler";
 
 `bb({body:"normal", mouth:"normal", eyes:"suspect"})`
 
-b: You think you're safe just because you took the batteries out of the carbon monoxide detector?
+b: Karbonmonoksit dedektörünün pillerini çıkardın diye güvende olduğunu mu sanıyorsun?
 
 `bb({eyes:"suspect_r"})`
 
-b: You won't even smell the poison! You'll just get sleepy and then you'll--
+b: Zehri koklamayacaksın bile! Önce bir uyku çökecek, sonra da--
 
 `bb({body:"scream_c_1"})`
 
-b: DIEEEEEEEEEEEEEEEEEE
+b: ÖLECEKSİİİİİİİİİİİİİİN
 
 ```
 _.a2_second_danger = 'ignore';
 _.a2_attack_2 = "harm";
-_.a2_hoodie_callback = "carbon monoxide";
+_.a2_hoodie_callback = "karbonmonoksit";
 ```
 
 (#act2c)
@@ -621,29 +621,29 @@ b: ...
 
 `bb({eyes:"happy", mouth:"smile", body:"chest"})`
 
-b: Oh thank goodness human, I think you can hear me again!
+b: Oh çok şükür insan, galiba beni yine duyabiliyorsun!
 
 `bb({eyes:"closed", body:"point"})`
 
-b: I SHALL WARN YOU ABOUT...
+b: SENİ ŞU KONUDA UYARACAĞIM...
 
 {{if _.a2_first_choice=="louder"}}
-[*Even more* of the same danger!](#act2c_louder)
+[Aynı tehlikenin *daha da fazlası*!](#act2c_louder)
 {{/if}}
 
 {{if _.a2_first_choice!="louder"}}
-[*More* of the same danger!](#act2c_louder)
+[Aynı tehlikenin *daha fazlası*!](#act2c_louder)
 {{/if}}
 
 {{if _.a2_first_danger=="social"}}
-[A *different* social danger!](#act2c_different_social)
+[*Farklı* bir sosyal tehlike!](#act2c_different_social)
 {{/if}}
 
 {{if _.a2_first_danger=="perv" || _.a2_first_danger=="meaning"}}
-[A *different* moral danger!](#act2c_different_moral)
+[*Farklı* bir ahlaki tehlike!](#act2c_different_moral)
 {{/if}}
 
-[Did you check that punch before drinking?](#act2c_punch)
+[O kokteyli içmeden önce kontrol ettin mi?](#act2c_punch)
 
 #act2c_louder
 
@@ -675,19 +675,19 @@ b: I SHALL WARN YOU ABOUT...
 
 `bb({body:"normal", mouth:"normal", eyes:"shock"})`
 
-b: Actually, Netflix & food delivery isn't quarantined enough! We'd still infect the delivery person!
+b: Aslında Netflix ve yemek siparişi bile yeterince karantina sayılmaz! Kuryeye hâlâ bulaştırırız!
 
 `bb({body:"one_up", mouth:"small"})`
 
-b: We need to move to the Canadian Yukon territories, and have our food delivered by drone!
+b: Kanada'nın Yukon topraklarına taşınıp yemeklerimizi dronla getirtmeliyiz!
 
 `bb({body:"two_up", mouth:"normal"})`
 
-b: And then they'd have to sterilize the drone to rid it of our SAD LUMP GERMS
+b: Sonra da o dronu ÜZGÜN KÜTLE MİKROPLARIMIZDAN arındırmak için sterilize etmeleri gerekir
 
 `_.a2_attack_3 = "alone";`
 
-`_.a2_hoodie_callback = "a quarantine";`
+`_.a2_hoodie_callback = "karantina";`
 
 (#act2d)
 
@@ -716,17 +716,17 @@ sfx("gravel");
 
 (...501)
 
-b: The BIG DISGUSTING TRASH PERVERT shall be sentenced to 72 hours in one of those medieval public-humiliation devices
+b: Bu İĞRENÇ, BERBAT SAPIK, Orta Çağ'daki o meydanlarda teşhir edilme düzeneklerinde 72 saat cezaya çarptırılır
 
-b: unless they're secretly *into* that sort of thing
+b: tabii gizliden gizliye bundan *hoşlanmıyorsa*
 
 `bb({body:"scream_a_1"})`
 
-b: because they're a BIG DISGUSTING TRASH PERVERT
+b: çünkü o İĞRENÇ, BERBAT BİR SAPIK
 
 `_.a2_attack_3 = "bad";`
 
-`_.a2_hoodie_callback = "the law";`
+`_.a2_hoodie_callback = "yasalar";`
 
 (#act2d)
 
@@ -734,23 +734,23 @@ b: because they're a BIG DISGUSTING TRASH PERVERT
 
 `bb({body:"normal", mouth:"small", eyes:"suspect"})`
 
-b: BUTTERFLY EFFECT! You're using a non-biodegradable plastic cup?
+b: KELEBEK ETKİSİ! Doğada çözünmeyen plastik bardak mı kullanıyorsun?
 
 `bb({body:"two_up", mouth:"normal", eyes:"shock"})`
 
-b: BAM, A LANDFILL LEAKS POISON AND KILLS A KID
+b: PAT, ÇÖPLÜK ZEHİR SIZDIRIR VE BİR ÇOCUK ÖLÜR
 
 `bb({body:"normal", mouth:"small", eyes:"suspect"})`
 
-b: You're sweating and your heart's pounding?
+b: Terliyorsun ve kalbin küt küt mü atıyor?
 
 `bb({body:"scream_a_1"})`
 
-b: BAM, YOU BANKRUPT OUR HEALTHCARE SYSTEM AND MILLIONS DIE
+b: PAT, SAĞLIK SİSTEMİNİ İFLAS ETTİRİRSİN VE MİLYONLAR ÖLÜR
 
 `_.a2_attack_3 = "bad";`
 
-`_.a2_hoodie_callback = "the butterfly effect";`
+`_.a2_hoodie_callback = "kelebek etkisi";`
 
 (#act2d)
 
@@ -758,19 +758,19 @@ b: BAM, YOU BANKRUPT OUR HEALTHCARE SYSTEM AND MILLIONS DIE
 
 `bb({body:"normal", mouth:"small", eyes:"angry"})`
 
-b: These pleasure-zombies will stumble towards you mumbling,
+b: Bu haz zombileri sendeleyerek sana doğru gelip mırıldanacak:
 
 `bb({body:"normal", mouth:"normal", eyes:"shock"})`
 
-b: LIIIIIKES. LIIIIIIIIIIKES.
+b: BEĞENİİİ. BEĞENİİİİİİ.
 
 `bb({body:"scream_a_1"})`
 
-b: Then they'll BITE YOU and turn you into a BRAINLESS BRO and/or THOUGHTLESS THOT!
+b: Sonra seni ISIRIP BEYİNSİZ BİR KANKAYA ya da DÜŞÜNCESİZ BİR GÖSTERİŞ BUDALASINA çevirecekler!
 
 `_.a2_attack_3 = "bad";`
 
-`_.a2_hoodie_callback = "zombies";`
+`_.a2_hoodie_callback = "zombiler";`
 
 (#act2d)
 
@@ -778,15 +778,15 @@ b: Then they'll BITE YOU and turn you into a BRAINLESS BRO and/or THOUGHTLESS TH
 
 `bb({body:"scream_a_1"})`
 
-b: THE NAZIS ARE GOOSE-STEPPING BACK ON THE STREETS RIGHT NOW
+b: NAZİLER ŞU AN SOKAKLARDA KAZ ADIMI YÜRÜYÜŞE GEÇTİ
 
 `bb({body:"one_up", mouth:"smile", eyes:"happy"})`
 
-b: Saying, *good thing those 'good folks' slacked off with stuff like 'relaxing' and 'self-care'!*
+b: Diyorlar ki, *iyi ki o 'iyi insanlar' 'dinlenme' ve 'öz bakım' diye gevşedi!*
 
 `bb({body:"point", mouth:"smile", eyes:"happy_r"})`
 
-b: *Now our plans can go fourth, reich on schedule!*
+b: *Artık karanlık planlarımız tam vaktinde, kusursuzca işleyebilir!*
 
 `_.a2_attack_3 = "bad";`
 
@@ -798,19 +798,19 @@ b: *Now our plans can go fourth, reich on schedule!*
 
 `bb({body:"normal", mouth:"normal", eyes:"normal_r"})`
 
-b: Come to think about it, do we know if this building *has* a monoxide detector?!
+b: Düşününce, bu binada karbonmonoksit dedektörü *var mı* biliyor muyuz ki?!
 
 `bb({body:"two_up", mouth:"small", eyes:"normal"})`
 
-b: What if we're all being poisoned *RIGHT NOW?*
+b: Ya hepimiz *ŞU AN* zehirleniyorsak?!
 
 `bb({body:"scream_a_1"})`
 
-b: WE WOULDN'T EVEN SEE DEATH APPROACH. WE'D JUST STOP EXISTING FOREVER AND EVER AND EV--
+b: ÖLÜMÜN GELDİĞİNİ GÖRMEZDİK BİLE. SONSUZA DEK VAR OLMAKTAN ÇIKAR GİDER--
 
 `_.a2_attack_3 = "harm";`
 
-`_.a2_hoodie_callback = "carbon monoxide";`
+`_.a2_hoodie_callback = "karbonmonoksit";`
 
 (#act2d)
 
@@ -818,15 +818,15 @@ b: WE WOULDN'T EVEN SEE DEATH APPROACH. WE'D JUST STOP EXISTING FOREVER AND EVER
 
 `bb({body:"normal", mouth:"normal", eyes:"sad"})`
 
-b: What if we're just *fundamentally incapable* of ever being loved, or loving another?
+b: Ya *temelden* sevilmeye ya da birini sevmeye *elverişsizsek*?
 
 `bb({body:"normal", mouth:"small", eyes:"sad_r"})`
 
-b: What if something irreversibly broke inside of us a long time ago? Or never existed in us in the first place?
+b: Ya çok uzun zaman önce içimizde bir şey geri dönülmez biçimde kırıldıysa? Ya da en başından beri hiç var olmadıysa?
 
 `bb({body:"scream_a_1"})`
 
-b: AHH WE'RE BROKEN! SO BROKEN SO BROKEN SO BROKE--
+b: AHH BOZUĞUZ BİZ! ÇOK BOZUĞUZ ÇOK BOZUĞUZ ÇOK BOZU--
 
 `_.a2_attack_3 = "alone";`
 
@@ -836,19 +836,19 @@ b: AHH WE'RE BROKEN! SO BROKEN SO BROKEN SO BROKE--
 
 `bb({body:"normal", mouth:"normal", eyes:"normal"})`
 
-b: What if we're just *fundamentally rotten?*
+b: Ya *özümüzde çürümüşsek?*
 
 `bb({body:"one_up", eyes:"sad"})`
 
-b: Others have an inner drive to do goodness, but we only do "good" out of guilt or shame, if at all.
+b: Başkalarının içinde iyilik yapma isteği var, bizse sırf suçluluk ya da utançtan "iyilik" yapıyoruz, o da yaparsak.
 
 `bb({body:"normal", mouth:"small", eyes:"sad_r"})`
 
-b: What if it's in our nature to hurt others? What if we can't be anything *other* than a burden to those close to us?
+b: Ya doğamızda başkalarını incitmek varsa? Ya yakınlarımıza yük olmaktan *başka* bir şey olamıyorsak?
 
 `bb({body:"scream_a_1"})`
 
-b: AHH WE'RE BROKEN! SO BROKEN SO BROKEN SO BROKE--
+b: AHH BOZUĞUZ BİZ! ÇOK BOZUĞUZ ÇOK BOZUĞUZ ÇOK BOZU--
 
 `_.a2_attack_3 = "bad";`
 
@@ -858,19 +858,19 @@ b: AHH WE'RE BROKEN! SO BROKEN SO BROKEN SO BROKE--
 
 `bb({body:"normal", mouth:"normal", eyes:"normal"})`
 
-b: I'm not being irrational. People *do* drug punch bowls. That is an actual thing that actually happens.
+b: Mantıksız davranmıyorum. İnsanlar kokteyl kâselerine *gerçekten* ilaç atıyor. Bu dünyada gerçekten olan bir şey.
 
 `bb({eyes:"suspect"})`
 
-b: Human, does your head hurt? Are your limbs limp? I think we're dying.
+b: İnsan, başın ağrıyor mu? Kolların bacakların pelte gibi mi? Galiba ölüyoruz.
 
 `bb({body:"scream_a_1"})`
 
-b: AHHH WE'RE DYING! WE'RE DYING WE'RE DYING WE'RE DYI--
+b: AHHH ÖLÜYORUZ! ÖLÜYORUZ ÖLÜYORUZ ÖLÜY--
 
 `_.a2_attack_3 = "harm";`
 
-`_.a2_hoodie_callback = "punch bowls";`
+`_.a2_hoodie_callback = "kokteyl kâseleri";`
 
 (#act2d)
 
@@ -898,70 +898,70 @@ attack("20p", _.a2_attack_3);
 
 (...1001)
 
-h: F^AAACK^!
+h: ^LAAAN^ET!
 
-h: F^ACK^ING F^ACK^-F^AKK^ITY *F^AAAAACK^*
+h: ^KAHR^OLASI ^LANET^ *^OLSUNNN^*
 
 `bb({body:"two_up", mouth:"smile", eyes:"happy"});`
 
-b: Yay, human! I'm so happy you can hear me again!
+b: Yaşasın insan! Beni tekrar duyabildiğine çok sevindim!
 
 `bb({body:"normal", mouth:"small", eyes:"sad"})`
 
-b: Why were you ignoring me?
+b: Beni neden görmezden geliyordun?
 
 `hong({body:"facepalm"})`
 
-h: Holy ^hell^, you absolute moron.
+h: ^Lanet olsun^, tam bir mankafasın.
 
 `hong({body:"facepalm_2"})`
 
-h: You know that Native American story?
+h: Şu Kızılderili hikâyesini bilir misin?
 
-h: "There are two wolves inside you, one is hope, one is despair, which wolf wins? The one you feed."
+h: "İçinde iki kurt vardır; biri umut, biri umutsuzluk. Hangisi kazanır? Beslediğin kurt."
 
 ```
 hong({body:"facepalm_3"});
 bb({eyes:"normal"});
 ```
 
-h: I was trying to *starve* you, you sadistic ^asshole^!
+h: Seni *aç bırakmaya* çalışıyordum, sadist ^baş belası^!
 
 `hong({body:"smile", mouth:"smile"})`
 
-h: Screw it, I'll do positive affirmations instead.
+h: Boş ver, onun yerine olumlu telkin yapacağım.
 
-h: *I am loved. I am good. I am smart. I am beautiful. I am special.*
+h: *Seviliyorum. İyiyim. Zekiyim. Güzelim. Özelim.*
 
 `bb({eyes:"suspect"});`
 
-[Golly, that's so narcissistic!](#act2d_narcissist)
+[Vay canına, bu ne narsistlik böyle!](#act2d_narcissist)
 
-[Y'know affirmations were *disproven?*](#act2d_disproven)
+[Olumlu telkinlerin *çürütüldüğünü* biliyorsun değil mi?](#act2d_disproven)
 
-[omg don't credit random stories to indigenous folk](#act2d_racist)
+[ya rastgele hikâyeleri yerli halklara mal etme](#act2d_racist)
 
 # act2d_disproven
 
 `bb({body:"point", mouth:"normal", eyes:"closed"})`
 
-b: In fact, they actually *backfire* for people with low self-esteem! 
+b: Hatta öz saygısı düşük kişilerde bunlar resmen *ters tepiyor*! 
 
 `bb({body:"one_up", mouth:"small", eyes:"normal"})`
 
-b: It was a well-designed study – randomized controlled trial, experimenter was blinded as to who was in which group.
+b: İyi tasarlanmış bir çalışmaydı – randomize kontrollü deney, araştırmacı kimin hangi grupta olduğunu bilmiyordu.
 
 `bb({body:"two_up", mouth:"small", eyes:"normal_r"})`
 
-b: Results: if you already had low self-esteem, being asked to repeat affirmations makes you feel *worse* than if you'd said nothing at all!
+b: Sonuçlar: Öz saygın zaten düşükse, olumlu telkin tekrarlamak hiçbir şey söylememekten bile *daha kötü* hissettiriyor!
 
 `bb({body:"point", mouth:"normal", eyes:"closed"})`
 
-b: Wood 2009, Psychological Science. Look it up on Google Scholar, human,
+b: Wood 2009, Psychological Science. Google Akademik'ten arat bak, insan,
 
 `bb({body:"scream_b_1"})`
 
-b: THEN STOP SPREADING UNSCIENTIFIC FAKE NEWS
+b: SONRA DA BİLİM DIŞI YALAN HABER YAYMAYI BIRAK
 
 ```
 hong({body:"attacked"});
@@ -977,19 +977,19 @@ attack("10p", "bad");
 
 `bb({body:"normal", mouth:"normal", eyes:"normal"})`
 
-b: You *need* to humbly see your own flaws in order to grow as a person!
+b: İnsanın gelişmesi için kendi kusurlarını alçakgönüllülükle görmesi *gerekir*!
 
 `bb({body:"two_up", eyes:"suspect"})`
 
-b: You can't spray air freshener over a moldy room! Covering up your flaws makes you worse in the long run.
+b: Küflü bir odaya oda spreyi sıkamazsın! Kusurlarını örtbas etmek uzun vadede seni daha da kötü yapar.
 
 `bb({body:"chest", mouth:"smile", eyes:"closed"})`
 
-b: Thankfully, I, as your loyal guard-wolf, can alert you to your flaws. And right now, it's-
+b: Neyse ki sadık bekçi kurdun olarak seni kusurların konusunda uyarabilirim. Ve şu an sorun--
 
 `bb({body:"scream_b_1"})`
 
-b: EVERYTHING. EVERYTHING IS WRONG
+b: HER ŞEY. HER ŞEY YANLIŞ
 
 ```
 hong({body:"attacked"});
@@ -1005,15 +1005,15 @@ attack("10p", "bad");
 
 `bb({body:"normal", mouth:"normal", eyes:"suspect"})`
 
-b: Native Americans are *actual people*, not some "noble savages" you can namedrop to make your fortune-cookie advice more *exotic*.
+b: Amerikan yerlileri *gerçek insanlar*; fal kurabiyesi tavsiyelerini *egzotik* kılmak için adını anacağın "soylu vahşiler" değiller.
 
 `bb({eyes:"suspect_r"})`
 
-b: You're reducing individual persons & complex cultures to a Hallmark card! That's "benevolent racism"! 
+b: Bireyleri ve karmaşık kültürleri bir tebrik kartına indirgiyorsun! Bu "iyicil ırkçılık"! 
 
 `bb({body:"scream_b_1"})`
 
-b: STOP BEING RACIST YOU SQUINTY-EYED JERK
+b: IRKÇILIĞI KES SENİ KISIK GÖZLÜ KABA HERİF
 
 ```
 hong({body:"attacked"});
@@ -1027,45 +1027,45 @@ attack("10p", "bad");
 
 # act2e
 
-h: ^ASSDAMMIT^.
+h: ^HAY KAHRETSİN^.
 
 `hong({body:"yell", mouth:"yell"})`
 
-h: You know what? You're *irrational*.
+h: Biliyor musun? Sen *mantıksızsın*.
 
-h: Everyone knows emotions are irrational! Especially fear!
+h: Duyguların mantıksız olduğunu herkes bilir! Özellikle de korkunun!
 
 `hong({body:"facepalm_2"})`
 
-h: You're a useless evolutionary leftover, like my appendix or wisdom teeth!
+h: Apandisim ya da yirmilik dişlerim gibi işe yaramaz bir evrimsel artıksın!
 
 `hong({body:"yell", mouth:"yell"})`
 
-h: ^Hell^, this whole wolf metaphor is stupid! You're just a bunch of neuro-chemicals in my head.
+h: ^Lanet olsun^, şu kurt metaforu tamamen saçmalık! Kafamdaki bir avuç nörokimyasaldan ibaretsin.
 
 `hong({body:"cross", mouth:"cross"})`
 
-h: So why should I listen to a worthless, irrational, non-existent piece of ^shit^ like you?!
+h: Öyleyse senin gibi değersiz, mantıksız, var bile olmayan bir ^zırvayı^ neden dinleyeyim ki?!
 
 `bb({eyes:"sad", MOUTH_LOCK:true})`
 
 b: ...
 
-[Jeez, human. That's really hurtful.](#act2e_hurtful)
+[Pes yani insan. Bu gerçekten çok kırıcı.](#act2e_hurtful)
 
-[I'm a feeling. Feelings are valid.](#act2e_valid)
+[Ben bir duyguyum. Duygular geçerlidir.](#act2e_valid)
 
-[Human, we're *both* "just chemicals."](#act2e_rational)
+[İnsan, *ikimiz* de "sadece kimyasalız".](#act2e_rational)
 
 # act2e_hurtful
 
 `bb({body:"chest"})`
 
-b: I'm *part* of you, you know. When you say that, you're hurting *yourself*.
+b: Senin bir *parçanım*, biliyorsun. Bunu söylediğinde *kendini* incitiyorsun.
 
 `bb({body:"scream_a_1"})`
 
-b: Why are you hitting yourself, human? STOP HITTING YOURSELF.
+b: Neden kendine vuruyorsun, insan? KENDİNE VURMAYI KES.
 
 ```
 music(null);
@@ -1082,23 +1082,23 @@ attack("10p", "harm");
 
 `bb({body:"normal", mouth:"normal", eyes:"normal_r"});`
 
-b: Your deepest motivations are dopamine, your richest joys are serotonin.
+b: En derin motivasyonların dopamin, en yoğun sevinçlerin serotonin.
 
 `bb({body:"one_up"});`
 
-b: Your memories are synaptic weights, your reason is fault-prone electrical signals.
+b: Anıların sinaptik ağırlıklar, aklın ise hataya açık elektrik sinyalleri.
 
 `bb({eyes:"normal", body:"normal"});`
 
-b: So if me being "just chemicals" means *I'm* irrational... then that means *you're* irrational!
+b: Yani benim "sadece kimyasal" olmam *mantıksız* olduğum anlamına geliyorsa... *sen* de mantıksızsın!
 
 `bb({body:"two_up", eyes:"shock"});`
 
-b: And if we're *both* irrational, then we'll *never* figure out how to be fulfilled and happy!
+b: Ve *ikimiz* de mantıksızsak, nasıl tatmin olup mutlu olacağımızı *asla* çözemeyiz!
 
 `bb({body:"scream_a_1"})`
 
-b: AHHH WE'RE BROKEN! SO BROKEN SO BROKEN SO BROKEN--
+b: AHHH BOZUĞUZ BİZ! ÇOK BOZUĞUZ ÇOK BOZUĞUZ ÇOK BOZUĞUZ--
 
 ```
 music(null);
@@ -1115,19 +1115,19 @@ attack("10p", "bad");
 
 `bb({body:"normal", mouth:"normal", eyes:"suspect"});`
 
-b: Hang on... "they" say that feelings are valid, that you should always accept your emotions.
+b: Bir dakika... "duygular geçerlidir, hislerini her zaman kabul etmelisin" diyorlar.
 
 `bb({eyes:"suspect_r"});`
 
-b: But "they" also say emotions are irrational, that emotions are not to be trusted.
+b: Ama "duygular mantıksızdır, duygulara güvenilmez" de diyorlar.
 
 `bb({eyes:"angry"});`
 
-b: Oh my gosh, "they" have been lying to us this whole time!
+b: Vay canına, bunca zaman bize yalan söylemişler!
 
 `bb({body:"scream_a_1"})`
 
-b: "THEY" FEED US CONTRADICTIONS TO MAKE US DEPENDENT ON THE SELF-HELP INDUSTRIAL COMPLEX
+b: KİŞİSEL GELİŞİM ENDÜSTRİSİNE BAĞIMLI OLALIM DİYE BİZE ÇELİŞKİLER YUTTURUYORLAR
 
 ```
 music(null);
@@ -1146,55 +1146,55 @@ attack("10p", "harm");
 
 h: ...
 
-h: I hate this. God it hurts so much I *hate* this.
+h: Bundan nefret ediyorum. Allah'ım öyle çok acıtıyor ki *nefret* ediyorum.
 
-h: I can't appease you. I can't ignore you. I can't fight you. 
+h: Seni yatıştıramıyorum. Görmezden gelemiyorum. Seninle savaşamıyorum. 
 
 `bb({eyes:"suspect"});`
 
-h: No matter what I do, I can't seem to get rid of yo--
+h: Ne yaparsam yapayım, senden kurtulamıyorum bi--
 
 `bb({body:"cry_1"});`
 
-b: Well maybe you're NOT *SUPPOSED* TO GET RID OF ME.
+b: Belki de BENDEN KURTULMAN *GEREKMİYORDUR*.
 
 `bb({body:"cry_2"});`
 
-b: How do you think *I* feel, human?!
+b: Sence *ben* ne hissediyorum, insan?!
 
 `bb({body:"cry_4", mouth:"cry", eyes:"cry"})`
 
-b: I'm trying my best to be your guard-dog, but you keep seeing me as some Big Bad Wolf!
+b: Senin bekçi köpeğin olmak için elimden geleni yapıyorum ama sen beni hâlâ Koca Kötü Kurt sanıyorsun!
 
-b: So I try even *harder* to alert you to danger! *More* danger! *Different* danger!
+b: Bu yüzden seni tehlikeye karşı uyarmak için *daha da* çok çabalıyorum! *Daha fazla* tehlike! *Farklı* tehlike!
 
 `bb({eyes:"cry_2"})`
 
-b: But no matter how hard I try to protect you, you *still* think I'm your enemy!
+b: Ama seni korumak için ne kadar çabalarsam çabalayayım, beni *hâlâ* düşmanın sanıyorsun!
 
 `bb({body:"cry_5"});`
 
-b: What am I doing wrong?!
+b: Neyi yanlış yapıyorum?!
 
 `bb({body:"cry_2"});`
 
-b: I *know* I suck at my job. But I'm *trying*, human!
+b: İşimde berbat olduğumu *biliyorum*. Ama *uğraşıyorum*, insan!
 
 `bb({body:"cry_3"});`
 
-b: ...I'm trying.
+b: ...uğraşıyorum.
 
 `bb({body:"cry_6", mouth:"right", eyes:"cry_r_1"});`
 
-b: You don't have to heed my warnings, or agree with me, or even *like* me.
+b: Uyarılarıma kulak asmak, bana hak vermek, hatta beni *sevmek* bile zorunda değilsin.
 
 `bb({eyes:"cry_r_2"});`
 
-b: I just... all I want is for you to be patient with me.
+b: Ben sadece... tek istediğim bana karşı biraz sabırlı olman.
 
 `bb({eyes:"cry_r_3"});`
 
-b: I just want for you to sit with me for a while, instead of turning away and--
+b: Tek istediğim, arkanı dönüp gitmek yerine bir süre benimle oturman ve--
 
 ```
 bb({eyes:"cry_r_4"});
@@ -1218,21 +1218,21 @@ publish("act2",["party_hunter",2]);
 Game.WORDS_HEIGHT_BOTTOM = 230;
 ```
 
-r: Looks like you're caught in a fight with yourself, kid.
+r: Görünüşe bakılırsa kendinle kavgaya tutuşmuşsun, evlat.
 
 ```
 publish("act2",["party_hunter",3]);
 publish("act2",["party_hong",13]);
 ```
 
-h2: Was it that obvious?
+h2: O kadar belli oluyor muydu?
 
 ```
 publish("act2",["party_hunter",4]);
 publish("act2",["party_hong",14]);
 ```
 
-r: You were, uh, mumbling at your hoodie about {{_.a2_hoodie_callback}} or something.
+r: Şey, kapüşonluna doğru {{_.a2_hoodie_callback}} falan diye mırıldanıyordun.
 
 ```
 publish("act2",["party_hunter",13]);
@@ -1248,7 +1248,7 @@ setTimeout(function(){
 },801);
 ```
 
-h2: oh god i'm such a mess.
+h2: of ya tam bir enkazım.
 
 ```
 publish("act2",["party_hunter",7]);
@@ -1256,7 +1256,7 @@ publish("act2",["party_hong",18]);
 sfx("squeak");
 ```
 
-r: Hey. You're not alone, friend. Anxiety's super common.
+r: Hey. Yalnız değilsin, dostum. Kaygı çok yaygın.
 
 ```
 publish("act2",["party_hunter",5]);
@@ -1264,38 +1264,38 @@ publish("act2",["party_hong",19]);
 ```
 
 {{if _.act1_ending=="fight"}}
-r: Heck, just yesterday, I heard someone on campus had a nervous breakdown and smashed their phone!
+r: Hatta daha dün, kampüste birinin sinir krizi geçirip telefonunu parçaladığını duydum!
 {{/if}}
 
 {{if _.act1_ending=="flight"}}
-r: Heck, just yesterday, I heard someone curled up into an armadillo ball and cried in public!
+r: Hatta daha dün, birinin toplum içinde armadillo gibi top olup ağladığını duydum!
 {{/if}}
 
 ```
 publish("act2",["party_hunter",2]);
 ```
 
-r: Listen: I know what it's like to have that animal in your head.
+r: Dinle: Kafanda o hayvanı taşımanın nasıl bir şey olduğunu bilirim.
 
 ```
 publish("act2",["party_hunter",8]);
 ```
 
-r: We *all* do. That's why I throw these parties every weekend, to forget our worries, forget that animal.
+r: *Hepimiz* taşırız. Bu partileri her hafta sonu o yüzden veriyorum zaten; dertleri, o hayvanı unutalım diye.
 
 ```
 publish("act2",["party_hunter",9]);
 publish("act2",["party_hong",20]);
 ```
 
-h2: but my anxiety...
+h2: ama kaygım...
 
 ```
 publish("act2",["party_hunter",2]);
 publish("act2",["party_hong",21]);
 ```
 
-r: Don't worry, kid. I used to be like you. But then I found a little trick to get that negative voice to shut up forever...
+r: Merak etme, evlat. Ben de eskiden senin gibiydim. Ama sonra o olumsuz sesi sonsuza dek susturmanın küçük bir yolunu buldum...
 
 ```
 publish("act2",["party_hunter",3]);
@@ -1325,14 +1325,14 @@ sfx("rustle2");
 publish("act2",["party_hunter",11]);
 ```
 
-r: My own specialty blend. It's a bit stronger than... well, anything legal really.
+r: Kendi özel karışımım. Yasal olan her şeyden biraz daha... güçlüdür.
 
 ```
 publish("act2",["party_hunter",12]);
 publish("act2",["party_hong",24]);
 ```
 
-r: Bottoms up, ^bee-yatch^!
+r: Fondip yap bakalım, ^çömez^!
 
 ```
 hong({body:"hold"});
@@ -1345,27 +1345,27 @@ publish("hp_show");
 
 (...3500)
 
-[Oh my God.](#act2g_1) `Game.OVERRIDE_CHOICE_LINE=true`
+[Aman Tanrım.](#act2g_1) `Game.OVERRIDE_CHOICE_LINE=true`
 
-[This is a bad coping mechanism.](#act2g_2) `Game.OVERRIDE_CHOICE_LINE=true`
+[Bu çok kötü bir başa çıkma yöntemi.](#act2g_2) `Game.OVERRIDE_CHOICE_LINE=true`
 
-[Don't take drinks from strangers.](#act2g_3) `Game.OVERRIDE_CHOICE_LINE=true`
+[Tanımadığın kişilerden içecek alma.](#act2g_3) `Game.OVERRIDE_CHOICE_LINE=true`
 
 # act2g_1
 
-b: O--
+b: A--
 
 (#act2g)
 
 # act2g_2
 
-b: T--
+b: B--
 
 (#act2g)
 
 # act2g_3
 
-b: D--
+b: T--
 
 (#act2g)
 
@@ -1384,34 +1384,34 @@ hong({body:"forward", mouth:"forward"});
 bb({body:"frazzled", mouth:"frazzled", eyes:"frazzled"});
 ```
 
-h: Mmm, what an exquisite palette!
+h: Mmm, ne enfes bir aroma!
 
-h: A full-bodied flavor of "shut your mind up," with a subtle aftertaste of "never feel anything ever again"!
+h: "Kafanı sustur"un dolgun gövdeli tadı, ardında da hafiften "bir daha hiçbir şey hissetme" esintisi!
 
-b: This is bad, human. This is really, really bad.
+b: Bu hiç iyi değil, insan. Gerçekten, çok kötü.
 
-[This is *actually* how addiction starts.](#act2h_opt1) `Game.OVERRIDE_CHOICE_LINE=true`
+[Bağımlılık *tam olarak* böyle başlıyor.](#act2h_opt1) `Game.OVERRIDE_CHOICE_LINE=true`
 
-[I *knew* the host was deeply messed up!](#act2h_opt3) `Game.OVERRIDE_CHOICE_LINE=true`
+[Ev sahibinin ciddi sorunları olduğunu *biliyordum*!](#act2h_opt3) `Game.OVERRIDE_CHOICE_LINE=true`
 
-[Also, they could have drugged that!](#act2h_opt2) `Game.OVERRIDE_CHOICE_LINE=true`
+[Ayrıca içine bir şey katmış olabilir!](#act2h_opt2) `Game.OVERRIDE_CHOICE_LINE=true`
 
 
 # act2h_opt1
 
-b: This is *actu*--
+b: Bağımlılık *tam*--
 
 (#act2h)
 
 # act2h_opt2
 
-b: Also, they co--
+b: Ayrıca içine bir--
 
 (#act2h)
 
 # act2h_opt3
 
-b: I *knew* th--
+b: Ev sahibinin cid--
 
 (#act2h)
 
@@ -1430,17 +1430,17 @@ hong({body:"back", mouth:"back"});
 bb({body:"panicked", mouth:"panicked", eyes:"panicked"});
 ```
 
-h: Delicious, *and* cheaper than therapy!
+h: Hem lezzetli, *hem* terapiden ucuz!
 
-b: HUMAN PLEASE STOP
+b: İNSAN LÜTFEN DUR
 
 h: Hehehe!
 
-h: And what are *you* gonna do about it, ^asshole^?
+h: Peki sen bu konuda *ne* yapacaksın bakalım, ^ukala^?
 
-b: I'm so sorry, human.
+b: Çok üzgünüm, insan.
 
-b: I'm going to have to use my SPECIAL ATTACK
+b: ÖZEL SALDIRIMI kullanmak zorundayım
 
 ```
 bb({body:"special_a"});
@@ -1467,9 +1467,9 @@ hong({body:"forward", mouth:"forward"});
 sfx("charging");
 ```
 
-h: What's this ^crap^?
+h: Bu ^zırva^ da ne?
 
-h: You're gonna yap more stupid *words* at me to--
+h: Bana daha fazla saçma *laf* geveleyip--
 
 ```
 bb({body:"special_c"});
@@ -1505,45 +1505,45 @@ setTimeout(function(){
 
 (...2500)
 
-h: WHAT THE ^HELL^ WAS THAT
+h: BU ^LANET ŞEY^ DE NEYDİ
 
-b: I'm sorry. I needed to show you the consequences.
+b: Üzgünüm. Sana sonuçlarını göstermem gerekiyordu.
 
 {{if _.SPECIAL_ATTACK=="harm"}}
-h: I COULD *SEE* MY OWN CORPSE. I COULD *FEEL* THE SENSATION OF BEING ACTUALLY DEAD.
+h: KENDİ CESEDİMİ *GÖRDÜM*. GERÇEKTEN ÖLÜ OLMA HİSSİNİ *TATTIM*.
 {{/if}}
 
 {{if _.SPECIAL_ATTACK=="alone"}}
-h: I COULD *SEE* EVERYONE'S LOOK OF DISGUST. I COULD *HEAR* ALL THE THINGS THEY SAID.
+h: HERKESİN YÜZÜNDEKİ İĞRENMEYİ *GÖRDÜM*. SÖYLEDİKLERİ HER ŞEYİ *DUYDUM*.
 {{/if}}
 
 {{if _.SPECIAL_ATTACK=="bad"}}
-h: I COULD *HEAR* THE CRUNCHING OF RIBS. I COULD *TASTE* THE BLOOD IN THE AIR.
+h: KABURGALARIN ÇATIRTISINI *DUYDUM*. HAVADAKİ KANIN TADINI *ALDIM*.
 {{/if}}
 
-b: I'm sorry, human.
+b: Özür dilerim, insan.
 
-n: *FINISH THEM*
+n: *İŞİNİ BİTİR*
 
-[{FIGHT: Punch the host.}](#act2j_fight) `Game.OVERRIDE_CHOICE_LINE=true`
+[{SAVAŞ: Ev sahibine yumruk at.}](#act2j_fight) `Game.OVERRIDE_CHOICE_LINE=true`
 
-[{FLIGHT: Let's get out of here.}](#act2j_flight) `Game.OVERRIDE_CHOICE_LINE=true`
+[{KAÇ: Hemen buradan gidelim.}](#act2j_flight) `Game.OVERRIDE_CHOICE_LINE=true`
 
 # act2j_fight
 
 `bb({ eyes:"angry" });`
 
-b: That psychopath was taking advantage of you.
+b: O psikopat senden faydalanıyordu.
 
-b: They were trying to corrupt you, make you as messed up as they are!
+b: Seni yozlaştırmaya, kendi gibi perişan etmeye çalışıyordu!
 
 `bb({ body:"yell_angry_1" });`
 
-b: Punch that jerk! Knock their friggin' lights out!
+b: Yumruğu çak şu herife! Bayılt şunu gitsin!
 
 `bb({ body:"final_1" });`
 
-b: PUNCH THEM PUNCH THEM PUNCH THEM PUNCH THEM PUNCH THEM PUNCH THEM PUNCH THEM PUNCH THE--
+b: YUMRUK AT YUMRUK AT YUMRUK AT YUMRUK AT YUMRUK AT YUMRUK AT YUMRUK AT YUMRUK A--
 
 `_.a2_ending = "fight";`
 
@@ -1551,15 +1551,15 @@ b: PUNCH THEM PUNCH THEM PUNCH THEM PUNCH THEM PUNCH THEM PUNCH THEM PUNCH THEM 
 
 # act2j_flight
 
-b: I *knew* all these partygoers were deeply messed up. They all dull their pain with horrible things!
+b: Bütün bu partidekilerin ciddi sorunları olduğunu *biliyordum*. Hepsi acılarını korkunç şeylerle uyuşturuyor!
 
 `bb({ body:"yell_1" });`
 
-b: And they're tricking you into doing the same thing! They're corrupting you! We need to get out!
+b: Seni de aynısını yapman için kandırıyorlar! Seni bozuyorlar! Çıkmalıyız buradan!
 
 `bb({ body:"final_1" });`
 
-b: GET OUT GET OUT GET OUT GET OUT GET OUT GET OUT GET OUT GET OUT GET OUT GET OU--
+b: ÇIK BURADAN ÇIK BURADAN ÇIK BURADAN ÇIK BURADAN ÇIK BURADAN ÇIK BURADAN ÇIK BURAD--
 
 `_.a2_ending = "flight";`
 
@@ -1588,7 +1588,7 @@ publish("act2",["party_hunter",14]);
 Game.WORDS_HEIGHT_BOTTOM = 230;
 ```
 
-r: You alright, kid?
+r: İyi misin, evlat?
 
 `publish("act2",["party_hunter",13]);`
 
@@ -1620,7 +1620,7 @@ publish("act2",["dee",6]);
 publish("act2",["dum",6]);
 ```
 
-r: Y-you...
+r: S-sen...
 
 ```
 publish("act2",["party_hunter",23]);
@@ -1630,22 +1630,22 @@ publish("act2",["dum",5]);
 music('party1', {volume:0.6, fade:6});
 ```
 
-r: are *kinky*.
+r: *hırçınsın*.
 
-r: I like that. Come to my party next weekend, cutie.
+r: Hoşuma gitti. Haftaya partime yine gel, tatlım.
 
 ```
 publish("act2",["party_hunter",19]);
 publish("act2",["party_hong",36]);
 ```
 
-h2: ok bye, ciao, adios, au revoir
+h2: tamam görüşürüz, ciao, adios, au revoir
 
-r: The animal might have won today, but come back, and I'll mix something even stronger for you!
+r: Bugün içindeki hayvan kazanmış olabilir ama geri gel, sana daha da sert bir şeyler hazırlarım!
 
 h2: sayōnara, auf wiedersehen, zài jiàn, shalom
 
-r: You and me, kid, we'll show that beast who's boss!
+r: Sen ve ben, evlat, o canavara gününü göstereceğiz!
 
 (#act2k_end)
 
@@ -1653,23 +1653,23 @@ r: You and me, kid, we'll show that beast who's boss!
 
 `publish("act2",["party_hong",36]);`
 
-h2: ok sorry i have to run
+h2: tamam kusura bakma koşmam lazım
 
 `publish("act2",["party_hunter",16]);`
 
-r: ^Damn^ it. The animal won today, huh?
+r: ^Hay^ aksi. Bugün hayvan kazandı demek, ha?
 
 `publish("act2",["party_hunter",15]);`
 
-h2: no no, just, uh, gotta run a marathon. gotta go fast.
+h2: yok yok, sadece, şey, maraton koşmam lazım. çok hızlı gitmeliyim.
 
 `publish("act2",["party_hunter",19]);`
 
-r: Come to my party next weekend, cutie. I'll mix something even stronger for you.
+r: Haftaya partime yine gel, tatlım. Sana daha da sert bir şeyler hazırlarım.
 
-h2: ok thanks gonna run run run run run
+h2: tamam sağ ol koşmam lazım koş koş koş
 
-r: You and me, kid, we'll show that beast who's boss!
+r: Sen ve ben, evlat, o canavara gününü göstereceğiz!
 
 (#act2k_end)
 
@@ -1692,13 +1692,13 @@ sfx("whoosh");
 
 (...1000)
 
-b: Human! Are you okay?!
+b: İnsan! İyi misin?!
 
 ```
 publish("act2", ["act2_end","next"]);
 ```
 
-b: Gosh, that was *close.* We really could've--
+b: Vay canına, *ucuz atlattık.* Gerçekten de--
 
 ```
 Game.clearText();
@@ -1716,11 +1716,11 @@ sfx("hit");
 
 (...1000)
 
-h: I'm coming back to the party next weekend.
+h: Haftaya o partiye geri dönüyorum.
 
-h: The next time we fight, I'm not just going to *defeat* you...
+h: Bir dahaki sefere dövüştüğümüzde, seni sadece *yenmekle* kalmayacağım...
 
-h: I'm going to ^fuck^ing *kill* you.
+h: Seni *öldüreceğim*, ^kahrolası^.
 
 ```
 Game.clearText();
