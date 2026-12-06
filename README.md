@@ -19,6 +19,6 @@ Bir insan ve onun kaygısı hakkındaki etkileşimli hikâye oyunu — burada **
 
 > **Bilgilendirme notu:** Bu çalışma psikoeğitim ve bilgilendirme amaçlıdır; klinik değerlendirme ya da tedavinin yerini tutmaz. Özgün yazarlar bu uyarlamayı incelemiş ya da onaylamış değildir.
 
-## Kamu Malı (CC0 1.0)
+## Lisans ve Telif
 
-Özgün eser [Creative Commons Zero (CC0 1.0)](https://creativecommons.org/publicdomain/zero/1.0/) ile kamu malıdır ([LICENSE.txt](LICENSE.txt)). Bu Türkçe uyarlama da aynı şekilde CC0 1.0 ile paylaşılmaktadır. Özgün [ncase/anxiety](https://github.com/ncase/anxiety) deposundaki Freesound.org ve Kenney.nl ses katılımcılarına ve açık kaynak kütüphanelere (Howler.js, MinPubSub, RSVP.js) atıflar [`README`](https://github.com/ncase/anxiety#full-credits) ve kapanış ekranında yer alır.
+Özgün İngilizce eser [Creative Commons Zero (CC0 1.0)](https://creativecommons.org/publicdomain/zero/1.0/) ile kamu malıdır; Türkçe çeviri ve uyarlama metinleri © 2026 Doç. Dr. Miraç Barış Usta telif korumasındadır ([LICENSE.txt](LICENSE.txt)). Özgün [ncase/anxiety](https://github.com/ncase/anxiety) deposundaki Freesound.org ve Kenney.nl ses katılımcılarına ve açık kaynak kütüphanelere (Howler.js, MinPubSub, RSVP.js) atıflar [`README`](https://github.com/ncase/anxiety#full-credits) ve kapanış ekranında yer alır.
