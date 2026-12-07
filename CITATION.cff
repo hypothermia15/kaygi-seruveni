@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "Kaygıyla Serüvenler! Etkileşimli Kaygı Psikoeğitim Öyküsü (Türkçe Uyarlama)"
+message: "Bu eğitim kaynağını ders, seminer veya akademik çalışmalarda kullanırsanız lütfen özgün eseri ve Türkçe uyarlamayı aşağıdaki bilgilerle kaynak gösteriniz."
+type: software
+authors:
+  - given-names: "Miraç Barış"
+    family-names: "Usta"
+    orcid: "https://orcid.org/0000-0002-1573-3165"
+    affiliation: "Ondokuz Mayıs Üniversitesi Tıp Fakültesi, Çocuk ve Ergen Ruh Sağlığı ve Hastalıkları Anabilim Dalı"
+  - given-names: "Nicky"
+    family-names: "Case"
+  - name: "Monplaisir"
+repository-code: "https://github.com/hypothermia15/kaygi-seruveni"
+url: "https://hypothermia15.github.io/kaygi-seruveni/"
+license: CC0-1.0
+version: "2.0.0"
+date-released: "2026-12-07"
+keywords:
+  - anxiety
+  - psychoeducation
+  - cognitive-distortions
+  - interactive-fiction

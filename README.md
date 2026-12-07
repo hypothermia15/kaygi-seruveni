@@ -1,24 +1,28 @@
 > [!TIP]
-> **Canlı Uygulama (GitHub Pages):** [**Rehberi Doğrudan Aç →**](https://hypothermia15.github.io/kaygi-seruveni/) · **Tüm 27 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler) *(7 Aralık 2026 itibarıyla [miracbarisusta.com](https://miracbarisusta.com/rehberler/)'da da yayında)*
+> **Canlı Uygulama (GitHub Pages):** [**Rehberi Doğrudan Aç →**](https://hypothermia15.github.io/kaygi-seruveni/) · **Tüm 27 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler)
 
 ![Kaygıyla Serüvenler!](sharing/thumb.png)
 
-# Kaygıyla Serüvenler!
+# Kaygıyla Serüvenler! (Türkçe Psikoeğitim Uyarlaması)
 
-Bir insan ve onun kaygısı hakkındaki etkileşimli hikâye oyunu — burada **kaygının kendisini siz oynuyorsunuz**. Nicky Case ve Monplaisir'in [*Adventures With Anxiety!*](https://ncase.me/anxiety/) (2019) oyununun Türkçe uyarlamasıdır.
+Bir insan ve onun koruyucu ama aşırı tetikte "kaygı kurdu" hakkındaki etkileşimli hikâye oyunu — burada **kaygının kendisini siz oynuyorsunuz**. Nicky Case ve Monplaisir'in [*Adventures With Anxiety!*](https://ncase.me/anxiety/) (2019, CC0 1.0 kamu malı) çalışmasının Türkçe uyarlamasıdır; [*Kaygı Kurdu ile Ruh Sağlığı İpuçları*](https://hypothermia15.github.io/kaygi-kurdu/) rehberinin eşlikçisidir.
 
-- **Canlı oyun:** https://hypothermia15.github.io/kaygi-seruveni/
-- **Eğitimci modu (küfürsüz / argo olmayan):** https://hypothermia15.github.io/kaygi-seruveni/?c=1
-- **Eşlikçi rehber:** [Kaygı Kurdu ile Ruh Sağlığı İpuçları](https://hypothermia15.github.io/kaygi-kurdu/)
-- **Değişiklik kaydı:** [UYARLAMA.md](UYARLAMA.md)
+- **Canlı sayfa:** https://hypothermia15.github.io/kaygi-seruveni/ · **Sınıf/okul modu (argo ifadeler kapalı):** https://hypothermia15.github.io/kaygi-seruveni/?c=1
+- **Özgün yazarlar ve depo:** Nicky Case & Monplaisir — [ncase/anxiety](https://github.com/ncase/anxiety) (CC0 1.0)
+- **Türkçe uyarlama:** Doç. Dr. Miraç Barış Usta · Değişiklik kaydı: [UYARLAMA.md](UYARLAMA.md) · Atıf: [CITATION.cff](CITATION.cff)
 
-- **Özgün yapım / çizim / kod / metin:** [Nicky Case](https://ncase.me/)
-- **Müzik:** [Monplaisir](https://loyaltyfreakmusic.com)
-- **Ek kod:** [Spacie](https://spacie.me)
-- **Türkçe çeviri ve uyarlama:** Doç. Dr. Miraç Barış Usta (Aralık 2026)
+## Uyarlayanın Klinik ve Eğitsel Notu
 
-> **Bilgilendirme notu:** Bu çalışma psikoeğitim ve bilgilendirme amaçlıdır; klinik değerlendirme ya da tedavinin yerini tutmaz. Özgün yazarlar bu uyarlamayı incelemiş ya da onaylamış değildir.
+- **Psikoeğitim çerçevesi:** Oyun, belirsizliğe tahammülsüzlük, felaketleştirme ve güvenlik davranışlarının kaygı döngüsünü nasıl beslediğini mizahi bir dille görünür kılar; klinik tanı veya psikoterapi yerine geçmez. Acil risk durumunda **112**, ihmal/istismar şüphesinde **ALO 183**, süregelen işlevsellik kaybında çocuk-ergen veya erişkin psikiyatrisi başvurusu esastır.
+- **Çevrimdışı PWA & Erişilebilirlik:** `manifest.webmanifest`, `sw.js`, `role="main"` ve `?c=1` sınıf/eğitimci modu içerir; hiçbir kişisel veri sunucuya iletilmez.
 
-## Lisans ve Telif
+## Doğrulanmış Bilimsel Kaynaklar (DOI)
 
-Özgün İngilizce eser [Creative Commons Zero (CC0 1.0)](https://creativecommons.org/publicdomain/zero/1.0/) ile kamu malıdır; Türkçe çeviri ve uyarlama metinleri © 2026 Doç. Dr. Miraç Barış Usta telif korumasındadır ([LICENSE.txt](LICENSE.txt)). Özgün [ncase/anxiety](https://github.com/ncase/anxiety) deposundaki Freesound.org ve Kenney.nl ses katılımcılarına ve açık kaynak kütüphanelere (Howler.js, MinPubSub, RSVP.js) atıflar [`README`](https://github.com/ncase/anxiety#full-credits) ve kapanış ekranında yer alır.
+1. Walkup JT, Albano AM, Piacentini J, ve ark. Cognitive behavioral therapy, sertraline, or a combination in childhood anxiety (CAMS). *N Engl J Med*. 2008;359(26):2753-2766. [doi:10.1056/NEJMoa0804633](https://doi.org/10.1056/NEJMoa0804633)
+2. Grupe DW, Nitschke JB. Uncertainty and anticipation in anxiety: an integrated neurobiological and psychological perspective. *Nat Rev Neurosci*. 2013;14(7):488-501. [doi:10.1038/nrn3524](https://doi.org/10.1038/nrn3524)
+3. Craske MG, Treanor M, Conway CC, Zbozinek T, Vervliet B. Maximizing exposure therapy: An inhibitory learning approach. *Behav Res Ther*. 2014;58:10-23. [doi:10.1016/j.brat.2014.04.006](https://doi.org/10.1016/j.brat.2014.04.006)
+4. James AC, Reardon T, Soler A, James G, Creswell C. Cognitive behavioural therapy for anxiety disorders in children and adolescents. *Cochrane Database Syst Rev*. 2020;11(11):CD013162. [doi:10.1002/14651858.CD013162.pub2](https://doi.org/10.1002/14651858.CD013162.pub2)
+
+## Lisans
+
+Özgün eser CC0 1.0 kamu malıdır; Türkçe çeviri ve uyarlama ekleri için bkz. [LICENSE.txt](LICENSE.txt) ve [UYARLAMA.md](UYARLAMA.md).

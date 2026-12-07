@@ -31,14 +31,20 @@
 
   <meta name="robots" content="index, follow, noai, noimageai">
   <meta name="tdm-reservation" content="1">
+  <link rel="manifest" href="manifest.webmanifest">
+  <style>
+    .rehber-hap{position:fixed;top:10px;left:12px;z-index:9990;font:600 12.5px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding:6px 11px;border-radius:999px;background:rgba(20,20,20,.82);color:#f2f2f2;border:1px solid rgba(255,255,255,.2);text-decoration:none}
+    .rehber-hap:hover{background:#000;color:#fff}
+  </style>
 </head>
 <body>
+<a class="rehber-hap" href="https://github.com/hypothermia15#rehberler">← Rehberler</a>
 
 <!-- - - - - - - - - - - - - - - - - - -->
 <!-- THE GAME ITSELF, FRONT AND CENTER -->
 <!-- - - - - - - - - - - - - - - - - - -->
 
-<div id="game_container">
+<div id="game_container" role="main">
 
 	<!-- The main game -->
 	<canvas id="game_canvas"></canvas>
@@ -110,7 +116,7 @@
 			içerik notu: alkol kullanımı, yakınlaşma<span class="hide-if-cuss-free">, argo/sert ifadeler</span>. Bilgilendirme amaçlıdır; klinik değerlendirmenin yerini tutmaz.
 		</p>
 		<p>
-			<a target="_blank" href="https://hypothermia15.github.io/kaygi-kurdu/">Kaygı Kurdu ile ruh sağlığı ipuçları ve kaynaklar</a>
+			<a target="_blank" href="https://hypothermia15.github.io/kaygi-kurdu/">Kaygı Kurdu ile ruh sağlığı ipuçları</a> · <small style="color:#aaa">Kanıt kaynakları: Craske 2014 (<a target="_blank" rel="noopener" href="https://doi.org/10.1016/j.brat.2014.04.006">doi</a>), James 2020 (<a target="_blank" rel="noopener" href="https://doi.org/10.1002/14651858.CD013162.pub2">doi</a>)</small>
 			&#x1f517;
 		</p>
 		<div id="cn_ok" onclick="publish('hide_cn');" style="float:none">
@@ -137,7 +143,7 @@
 
 				<div>
 					diğer
-					<a href="https://miracbarisusta.com/rehberler/" target="_blank">etkileşimli rehberler</a>
+					<a href="https://github.com/hypothermia15#rehberler" target="_blank">etkileşimli rehberler</a>
 				</div>
 				<div style="margin-top: 26px;">
 					Nicky Case'in
@@ -204,7 +210,7 @@ Ek kod:
 <br>
 Türkçe uyarlama (2026):
 <br>
-<a href="https://miracbarisusta.com/" target="_blank">Doç. Dr. Miraç Barış Usta</a>
+<a href="https://github.com/hypothermia15#rehberler" target="_blank">Doç. Dr. Miraç Barış Usta</a>
 <br>
 <a href="https://github.com/hypothermia15/kaygi-seruveni/blob/gh-pages/UYARLAMA.md" target="_blank">Uyarlama notları</a>
 <br>
@@ -216,7 +222,7 @@ Türkçe uyarlama (2026):
 </div>
 
 <div class="corner-text" id="bottomleft">
-<img src="sprites/about/cc0.png" height="30" style="opacity:0.7"/>
+<img src="sprites/about/cc0.png" alt="CC0 Kamu Malı lisansı" height="30" style="opacity:0.7"/>
 <br>
 Bu eseri her amaçla özgürce yeniden kullanabilir ve uyarlayabilirsiniz!
 <a href="https://github.com/ncase/anxiety#public-domain" target="_blank">(nedir?)</a>
@@ -263,6 +269,7 @@ Paylaşım görselleri:<br>
 
 
   <script src="telif-koruma.js" data-telif-mod="tam" data-telif-sahip="Doç. Dr. Miraç Barış Usta" defer></script>
+  <script>if("serviceWorker"in navigator&&location.protocol.startsWith("http")){window.addEventListener("load",function(){navigator.serviceWorker.register("./sw.js").catch(function(){});});}</script>
 </body>
 </html>
 
