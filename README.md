@@ -21,7 +21,8 @@ Bir insan ve onun koruyucu ama aşırı tetikte "kaygı kurdu" hakkındaki etkil
 1. Walkup JT, Albano AM, Piacentini J, ve ark. Cognitive behavioral therapy, sertraline, or a combination in childhood anxiety (CAMS). *N Engl J Med*. 2008;359(26):2753-2766. [doi:10.1056/NEJMoa0804633](https://doi.org/10.1056/NEJMoa0804633)
 2. Grupe DW, Nitschke JB. Uncertainty and anticipation in anxiety: an integrated neurobiological and psychological perspective. *Nat Rev Neurosci*. 2013;14(7):488-501. [doi:10.1038/nrn3524](https://doi.org/10.1038/nrn3524)
 3. Craske MG, Treanor M, Conway CC, Zbozinek T, Vervliet B. Maximizing exposure therapy: An inhibitory learning approach. *Behav Res Ther*. 2014;58:10-23. [doi:10.1016/j.brat.2014.04.006](https://doi.org/10.1016/j.brat.2014.04.006)
-4. James AC, Reardon T, Soler A, James G, Creswell C. Cognitive behavioural therapy for anxiety disorders in children and adolescents. *Cochrane Database Syst Rev*. 2020;11(11):CD013162. [doi:10.1002/14651858.CD013162.pub2](https://doi.org/10.1002/14651858.CD013162.pub2)
+4. Walter HJ, Bukstein OG, Abright AR, ve ark. Clinical Practice Guideline for the Assessment and Treatment of Children and Adolescents With Anxiety Disorders. *J Am Acad Child Adolesc Psychiatry*. 2020;59(10):1107-1124. [doi:10.1016/j.jaac.2020.05.005](https://doi.org/10.1016/j.jaac.2020.05.005)
+5. James AC, Reardon T, Soler A, James G, Creswell C. Cognitive behavioural therapy for anxiety disorders in children and adolescents. *Cochrane Database Syst Rev*. 2020;11(11):CD013162. [doi:10.1002/14651858.CD013162.pub2](https://doi.org/10.1002/14651858.CD013162.pub2)
 
 ## Lisans
 

@@ -1,5 +1,5 @@
 'use strict';
-const CACHE = 'kaygi-seruveni-v2';
+const CACHE = 'kaygi-seruveni-v3';
 const CORE = [
   "./",
   "./index.html",
