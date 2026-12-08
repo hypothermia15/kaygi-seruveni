@@ -1,10 +1,11 @@
 'use strict';
-const CACHE = 'kaygi-seruveni-v3';
+const CACHE = 'kaygi-seruveni-v4';
 const CORE = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
   "./favicon.png",
+  "./assets/img/kapak-levha.jpg",
   "./styles/game.css"
 ];
 

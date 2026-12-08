@@ -40,3 +40,7 @@
 
 - **Çevrimdışı PWA & Erişilebilirlik:** `manifest.webmanifest`, `sw.js`, `role="main"`, eksik görsel `alt` metni, `← Rehberler` bağlantısı ve `CITATION.cff` eklendi.
 - **Kanıt Kaynakları:** Özgün oyun diyaloglarına dokunulmadan içerik notuna ve `README.md` dosyasına kaygı psikoeğitimi ve BDT literatüründen 5 doğrulanmış DOI (`10.1056/NEJMoa0804633`, `10.1038/nrn3524`, `10.1016/j.brat.2014.04.006`, `10.1016/j.jaac.2020.05.005`, `10.1002/14651858.CD013162.pub2`) ile sol üste sahneyi kapatmayan açılır *"Bu ne · Kimin için · Nasıl kullanılır · Sınır"* pusulası eklendi.
+
+## 8 Aralık 2026 Görsel Güncellemesi
+
+- Özgün oyun tuvaline dokunulmadan uyarlayanın sol üst açılır pusulasına (`assets/img/kapak-levha.jpg`) ve Open Graph kartına (`og-image.png`) koruyucu kurt, pusula ve aydınlık kemer yolunu betimleyen editoryal kapak levhası eklendi.
