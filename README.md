@@ -1,9 +1,9 @@
 > [!TIP]
 > **Canlı Uygulama (GitHub Pages):** [**Rehberi Doğrudan Aç →**](https://hypothermia15.github.io/kaygi-seruveni/) · **Tüm 27 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler)
 
-![Kaygıyla Serüvenler!](sharing/thumb.png)
-
 # Kaygıyla Serüvenler! (Türkçe Psikoeğitim Uyarlaması)
+
+[![Kaygıyla Serüvenler!](og-image.png)](https://hypothermia15.github.io/kaygi-seruveni/)
 
 Bir insan ve onun koruyucu ama aşırı tetikte "kaygı kurdu" hakkındaki etkileşimli hikâye oyunu — burada **kaygının kendisini siz oynuyorsunuz**. Nicky Case ve Monplaisir'in [*Adventures With Anxiety!*](https://ncase.me/anxiety/) (2019, CC0 1.0 kamu malı) çalışmasının Türkçe uyarlamasıdır; [*Kaygı Kurdu ile Ruh Sağlığı İpuçları*](https://hypothermia15.github.io/kaygi-kurdu/) rehberinin eşlikçisidir.
 
