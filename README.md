@@ -26,4 +26,4 @@ Bir insan ve onun koruyucu ama aşırı tetikte "kaygı kurdu" hakkındaki etkil
 
 ## Lisans
 
-Özgün eser CC0 1.0 kamu malıdır; Türkçe çeviri ve uyarlama ekleri için bkz. [LICENSE.txt](LICENSE.txt) ve [UYARLAMA.md](UYARLAMA.md).
+Üst lisans (özgün eser, CC0 1.0 kamu malı): [LICENSE.txt](LICENSE.txt); Türkçe çeviri ve uyarlama eklerinin telif bildirimi: [NOTICE.md](NOTICE.md); değişiklik kaydı: [UYARLAMA.md](UYARLAMA.md).
