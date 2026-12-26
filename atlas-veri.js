@@ -69,11 +69,10 @@ window.ATLAS_EK = {
       "etiket": "Güncel 2023–2026 Kanıtları",
       "yas": "Çocuk & Ergen",
       "baslik": "Dijital BDT, Okul Müdahaleleri ve Etkileşimli Psikoeğitim",
-      "ozet": "2024 ve 2026 meta-analizleri, özellikle ebeveyn veya klinisyen rehberliğiyle sunulan dijital BDT araçlarının ve evrensel okul e-sağlık programlarının çocuk-ergen kaygı belirtilerinde anlamlı azalma sağladığını ortaya koymaktadır.",
+      "ozet": "Dijital BDT, çocuk ve ergenlerde kaygıyı bekleme listesine göre azaltır; etki öz bildirimde küçük (g = 0,28), klinisyen değerlendirmesinde orta düzeydedir (g = 0,66; Csirmaz ve ark., 2024). Kaygı bozukluğu olan 6–18 yaş grubunda da orta düzeyde etki bulunmuş, ancak kanıt kalitesi düşük değerlendirilmiştir; yaş, ebeveyn katılımı ve terapist desteği sonucu anlamlı biçimde değiştirmemiştir (Sørensen ve ark., 2026). Okul programlarının kaygı ve depresyona ortalama etkisi küçüktür (0,24) ve yayın yanlılığı belirgindir; BDT temelli ve klinisyenlerin yürüttüğü programlarda sonuç daha iyidir (Zhang ve ark., 2023).",
       "klinik": "‘Kaygıyla Serüvenler’ gibi öykü tabanlı araçlar, ergenin kendi kaygısını dışsallaştırmasına (‘ben bozuk değilim, koruyucu alarmım fazla hassas’) yardımcı olur; sınıf kullanımında küfürsüz mod (?c=1) seçilebilir.",
       "refs": [
         "csirmaz2024",
-        "miller2024",
         "sorensen2026",
         "zhang2023"
       ]
@@ -197,18 +196,6 @@ window.ATLAS_EK = {
       "tur": "Meta-analiz",
       "tema": "Dijital & Okul",
       "not": "Çocuk ve ergenlerde bilişsel davranışçı dijital müdahalelerin kaygıyı azaltmadaki etkinliğini gösterir."
-    },
-    {
-      "id": "miller2024",
-      "yazar": "Miller E ve ark.",
-      "yil": 2024,
-      "dergi": "Digit Health",
-      "baslik": "Universal school-based e-health interventions for wellbeing, anxiety and depression: A systematic review and meta-analysis",
-      "doi": "10.1177/20552076241302204",
-      "pmid": "39640963",
-      "tur": "Meta-analiz",
-      "tema": "Dijital & Okul",
-      "not": "Evrensel okul temelli e-sağlık müdahalelerinin iyilik hali ve kaygı üzerindeki etkilerini sentezler."
     },
     {
       "id": "rapee2023",

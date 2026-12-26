@@ -49,3 +49,7 @@
 - Özgün etkileşimli deneyime dokunmadan izole `atlas-bilim.css`, `atlas-veri.js` ve `atlas-bilim.js` modülü eklendi.
 - Açık / Sepya / Koyu okuma temaları, `A− / Aa / A+` yazı ölçeği, `/` ve `Ctrl+K` anlık arama, 5 gelişimsel/nörobiyolojik derinlik kartı, 3 kurgusal ÇRS eğitim vakası ve **17 PubMed/Crossref doğrulamalı DOI** kütüphanesi bütünleştirildi.
 - `.github/CODEOWNERS`, `.github/copilot-instructions.md` ve otomatik bütünlük doğrulama CI akışı (`.github/workflows/dogrulama.yml`) eklendi.
+
+### 26 Aralık 2026 — Geri çekilmiş kaynak ve dijital BDT özeti
+- Miller ve Thabrew'in evrensel okul temelli e-sağlık meta-analizi (`10.1177/20552076241302204`, *Digit Health*, 2024) dergi tarafından 16 Haziran 2026'da geri çekildi (bildirim: `10.1177/20552076261453139`). Kaynak Atlas Eki'nden çıkarıldı; kütüphanede 16 DOI kaldı.
+- "Dijital BDT, Okul Müdahaleleri ve Etkileşimli Psikoeğitim" kartının özeti kalan üç meta-analizin bulgularına göre yeniden yazıldı. Rehberliğin etkiyi artırdığı ifadesi, dayandığı meta-analizde anlamlı bulunmadığı için kaldırıldı.
